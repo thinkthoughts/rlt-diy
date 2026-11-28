@@ -10,7 +10,7 @@ DIY helps authors translate scientific specifications into independently verifia
 - [Integration contract](specifications/RLT-INTEGRATION.md)
 - [Author project template](templates/PROJECT.md)
 - [Development and audit prompts](prompts/DEVELOP.md)
-- [Proposed TI pilot](pilots/TI-001/README.md)
+- [Wearable measurement research](pilots/TI-001/README.md)
 
 Status: initial methodology draft; no collaboration or endorsement is implied. Application repositories own their own models and implementation. The RLT kernel remains unchanged unless a separately reviewed general extension is justified.
 
