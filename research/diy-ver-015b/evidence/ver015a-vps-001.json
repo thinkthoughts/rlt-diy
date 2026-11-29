@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_cli_controls",
+  "commit": "b6e82f59154a3ee2df42eab3a1065fb17cee97e7",
+  "tree": "75a2896acde07d6f2d2ddb38f20d12081f8a10b6",
+  "status": "EXECUTION_BOUNDARY_CONTROLS_MATCH",
+  "passed": 5,
+  "controls": 5,
+  "cases": [
+    "CE-1",
+    "CE-2",
+    "CE-3",
+    "CE-4",
+    "CONTROL"
+  ],
+  "exit": 2,
+  "record_sha256": "239af1cd0c29c855383f918ffe5f8b8f71834a595a564e9ab89ebbe2f2185e9d",
+  "reported_sha256sum_match": true,
+  "reported_clean_checkout_including_ignored": true,
+  "acceptance": "PENDING",
+  "release_authority": false,
+  "limitations": [
+    "Raw record and logs not independently inspected.",
+    "Adapted preflight counterexamples only."
+  ]
+}
