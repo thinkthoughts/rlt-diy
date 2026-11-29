@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_regression_preflight",
+  "checkout": {
+    "commit": "088be5beaf3a34b79b762d92bcccf4a5b3e03df0",
+    "tree": "48d64593388c47fb52e398a91b0443fa177a7066"
+  },
+  "status": "REJECTED_DIRTY_CHECKOUT",
+  "exit": 1,
+  "observed_untracked": [
+    "research/diy-ver-003/__pycache__/package.cpython-310.pyc",
+    "research/diy-ver-004/__pycache__/offline.cpython-310.pyc",
+    "research/diy-ver-010a/__pycache__/reproduce.cpython-310.pyc"
+  ],
+  "tracked_diff_reported_empty": true,
+  "diagnosis": "Runner imports generate bytecode before clean check; disable bytecode writes before imports.",
+  "tests_confirmed": 0
+}

@@ -4,6 +4,7 @@ import json
 import os
 import subprocess
 import sys
+sys.dont_write_bytecode = True
 import tempfile
 from pathlib import Path
 HERE=Path(__file__).resolve().parents[1]
