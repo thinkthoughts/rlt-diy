@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-011b-VPS-001",
+  "kind": "operator_reported_execution",
+  "checkout": {
+    "commit": "f20a96e94ee57c5f149484e70571bcf9f41aeeb9",
+    "tree": "39d331496b16dd6b73967f9f2d44d2cd454659a5"
+  },
+  "github_identity_match": true,
+  "wrapper_tests": {
+    "run": 15,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": "0.003"
+  },
+  "package_anchor": "c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b",
+  "runner_sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "claims": [
+    {
+      "claim_id": "DIY-D1-002",
+      "source_commit": "8c1eff6df4dcdec7007449e6b8704de12b4d9f66",
+      "registration_sha256": "a7870ab48d7e5864c101e0e765a23dd2e15cd16b184e9aa2f40ab685ce30a348",
+      "execution_sha256": "6388ee5e35d49d29326ce35aa422513091fb60486deb677b39a950dff52865bd",
+      "tests": 11,
+      "test_stdout_sha256": "d23c842d6c56933adbe464c2268ca5b4ab9a93b6cd7505fcf6694f7c14fd3386",
+      "test_stderr_sha256": "54850419c8dfd7533e01d641dbb15b16e71e0948e9f7771e8a6f6e9a4d5504a6",
+      "gate_stdout_sha256": "f45daabea34665e3c10f9f05f4eea6c4880005fefb14058eb9dce6aba6685dc1",
+      "gate": "SYNTHETIC_MATCH",
+      "total_base_units": 23,
+      "exit": 2
+    },
+    {
+      "claim_id": "DIY-S1-002",
+      "source_commit": "5099cf7cabb073fb6fb60a2e086f78087aa366f7",
+      "registration_sha256": "90890d99475f57880582b1b7a89a01edbf16ed89fef8a5a52dce5d531f8f4973",
+      "execution_sha256": "81a255459d6e6dd27a555cdca1270cf9cd228b14d5f38d950adf8afb8c6b55e9",
+      "tests": 12,
+      "test_stdout_sha256": "a70148c28d136adfdc7ff67dd1598c19a0e188fbbf5eb8302b809392c3ef8362",
+      "test_stderr_sha256": "463b396f832d1bedbcfbf23306bc7d4402571f73fcdb3b0306386cc8f528f73e",
+      "gate_stdout_sha256": "7da415b6c1bee9f8909e232f84b996a2c8a1f0aa728995105b86986f26a586d6",
+      "gate": "SYNTHETIC_ACCOUNTING",
+      "comparison": {
+        "energy_per_work": "STRICTLY_LOWER",
+        "emissions_per_work": "STRICTLY_LOWER"
+      },
+      "exit": 2
+    }
+  ],
+  "status": "PINNED_CLAIM_EXECUTION_MATCH",
+  "acceptance": "PENDING",
+  "limitations": [
+    "Operator-reported summaries, not raw records or logs.",
+    "No independent recomputation of record digests.",
+    "No physical validation or authenticated operator."
+  ]
+}
