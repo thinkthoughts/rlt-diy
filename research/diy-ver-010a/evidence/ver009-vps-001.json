@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-009-VPS-001",
+  "kind": "operator_reported_execution",
+  "candidate_reference": "87c66477c51d3e33adee74c03ebace8bb2a136ff",
+  "observed_checkout": null,
+  "python_version": null,
+  "openssl_version": null,
+  "tests": {
+    "run": 16,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": "1.286"
+  },
+  "limitations": [
+    "Only unittest summary supplied.",
+    "Characterization tests do not repair findings.",
+    "Independent acceptance pending."
+  ]
+}
