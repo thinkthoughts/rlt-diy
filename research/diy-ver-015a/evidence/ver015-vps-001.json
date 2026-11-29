@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_isolation_execution",
+  "checkout": {
+    "commit": "3e42ebbc4fb4b112773523f919b462a84da6920b",
+    "tree": "d7bcc25682b931fc7709aa12d49f2df1418ea866"
+  },
+  "github_identity_match": true,
+  "component_tests": {
+    "run": 9,
+    "failures": 0,
+    "elapsed_seconds": "0.488"
+  },
+  "regression": {
+    "status": "REGRESSION_MATCH",
+    "tests": 262,
+    "suites": 18,
+    "sha256": "850a006f08822675bf011c2c133c72fabc29f266fb55617583689b3b12bfe719"
+  },
+  "isolation": {
+    "status": "ISOLATED_EXECUTION_MATCH",
+    "sha256": "fdaa3f78bea7d66a3ca836df562d2688e9dc9e049fa529ac15b2b76aa9838516"
+  },
+  "exit": 2,
+  "reported_sha256sum_match": true,
+  "reported_clean_checkout_including_ignored": true,
+  "acceptance": "PENDING",
+  "release_authority": false,
+  "limitations": [
+    "Raw files not independently inspected.",
+    "Positive regression only; no claim or fixture isolation run yet."
+  ]
+}
