@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-011-VPS-001",
+  "kind": "operator_reported_execution",
+  "candidate_reference": "a4743fd3262d9951f751b5b8ed0ee27ee56f001d",
+  "observed_checkout": null,
+  "tests": {
+    "run": 14,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": "0.698"
+  },
+  "limitations": [
+    "Only unittest summary supplied.",
+    "Source comparison and environment preflight mocked in suite.",
+    "Independent acceptance pending."
+  ]
+}
