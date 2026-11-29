@@ -1,0 +1,20 @@
+test_all_reports_pass_no_approval (test_consolidate.Checks.test_all_reports_pass_no_approval) ... ok
+test_applicability_omission (test_consolidate.Checks.test_applicability_omission) ... ok
+test_changed_evidence (test_consolidate.Checks.test_changed_evidence) ... ok
+test_environment_failure_propagates (test_consolidate.Checks.test_environment_failure_propagates) ... ok
+test_failure_blocks (test_consolidate.Checks.test_failure_blocks) ... ok
+test_missing_review (test_consolidate.Checks.test_missing_review) ... ok
+test_pending (test_consolidate.Checks.test_pending) ... ok
+test_policy_anchor (test_consolidate.Checks.test_policy_anchor) ... ok
+test_resolved_axis (test_consolidate.Checks.test_resolved_axis) ... ok
+test_revocation (test_consolidate.Checks.test_revocation) ... ok
+test_source_failure_propagates (test_consolidate.Checks.test_source_failure_propagates) ... ok
+test_usage (test_consolidate.Checks.test_usage) ... usage: consolidate.py REPO PACKAGE COMMITMENT INPUTS POLICY POLICY_SHA256 OLD_HISTORY OLD_CHECKPOINT OLD_CHECKPOINT_SHA256
+ok
+test_wrong_authorization_policy (test_consolidate.Checks.test_wrong_authorization_policy) ... ok
+test_wrong_stream_signature (test_consolidate.Checks.test_wrong_stream_signature) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.456s
+
+OK

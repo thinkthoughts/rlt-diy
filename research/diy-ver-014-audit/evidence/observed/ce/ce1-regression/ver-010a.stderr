@@ -1,0 +1,16 @@
+test_dirty_checkout (test_reproduce.Checks.test_dirty_checkout) ... ok
+test_exception (test_reproduce.Checks.test_exception) ... REJECT: bad input
+ok
+test_execution_failure (test_reproduce.Checks.test_execution_failure) ... ok
+test_existing_output (test_reproduce.Checks.test_existing_output) ... ok
+test_inside_repo (test_reproduce.Checks.test_inside_repo) ... ok
+test_pending_distinct (test_reproduce.Checks.test_pending_distinct) ... ok
+test_scoped_result (test_reproduce.Checks.test_scoped_result) ... ok
+test_usage_distinct (test_reproduce.Checks.test_usage_distinct) ... usage: reproduce.py reproduce REPOSITORY OUTPUT_DIRECTORY
+ok
+test_wrong_layer_status (test_reproduce.Checks.test_wrong_layer_status) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK

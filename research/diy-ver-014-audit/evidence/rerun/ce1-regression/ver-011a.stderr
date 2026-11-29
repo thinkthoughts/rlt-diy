@@ -1,0 +1,23 @@
+test_all_ten (test_axis_review.Checks.test_all_ten) ... ok
+test_author_key (test_axis_review.Checks.test_author_key) ... ok
+test_changed_evidence (test_axis_review.Checks.test_changed_evidence) ... ok
+test_missing_required_axis (test_axis_review.Checks.test_missing_required_axis) ... ok
+test_pending (test_axis_review.Checks.test_pending) ... ok
+test_revoke_key (test_axis_review.Checks.test_revoke_key) ... ok
+test_revoke_one (test_axis_review.Checks.test_revoke_one) ... ok
+test_revoked_file (test_axis_review.Checks.test_revoked_file) ... ok
+test_role_alias (test_axis_review.Checks.test_role_alias) ... ok
+test_rollback (test_axis_review.Checks.test_rollback) ... ok
+test_source_scope_pending (test_axis_review.Checks.test_source_scope_pending) ... ok
+test_supersede_one (test_axis_review.Checks.test_supersede_one) ... ok
+test_two_current (test_axis_review.Checks.test_two_current) ... ok
+test_usage (test_axis_review.Checks.test_usage) ... usage: axis_review.py sign BODY KEY OUTPUT | evaluate INPUTS POLICY ANCHOR OLD_HISTORY OLD_CHECKPOINT OLD_ANCHOR NEW_HISTORY NEW_CHECKPOINT
+ok
+test_withdraw_one (test_axis_review.Checks.test_withdraw_one) ... ok
+test_wrong_stream (test_axis_review.Checks.test_wrong_stream) ... ok
+test_wrong_supersession (test_axis_review.Checks.test_wrong_supersession) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.153s
+
+OK

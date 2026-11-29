@@ -1,0 +1,52 @@
+--- /home/claude/audit/tools/adv_build.py	2026-11-28 21:56:49.811097598 -0700
++++ research/diy-ver-014-audit/tools/adv_build.py	2026-11-28 22:22:00.055529732 -0700
+@@ -1,16 +1,18 @@
+ # Adversarial scenario builder for DIY-VER-012 integrate.py evaluate.
+ # Imports audited modules read-only from the pristine checkout; never writes inside it.
+-import json, shutil, subprocess, sys, tempfile
++import atexit, json, os, shutil, subprocess, sys, tempfile
+ from pathlib import Path
+ 
+-REPO = Path("/home/claude/audit/src/repo")
++# Configuration (defaults are the paths used in the original audit run).
++REPO = Path(os.environ.get("AUDIT_REPO", "/home/claude/audit/src/repo"))
++WORK = Path(os.environ.get("AUDIT_WORK", "/tmp"))
+ sys.path.insert(0, str(REPO / "research" / "diy-ver-012"))
+ import integrate as I
+ from integrate import review, axis_review as AR, profiles, lifecycle
+ 
+-PKG = Path("/tmp/audit-010a/package"); CM = Path("/tmp/audit-010a/commitment.json")
+-RUNS = {"DIY-D1-002": ("/tmp/audit-d1-registration.json", "/tmp/audit-d1-claim-run"),
+-        "DIY-S1-002": ("/tmp/audit-s1-registration.json", "/tmp/audit-s1-claim-run")}
++PKG = WORK / "audit-010a/package"; CM = WORK / "audit-010a/commitment.json"
++RUNS = {"DIY-D1-002": (WORK / "audit-d1-registration.json", WORK / "audit-d1-claim-run"),
++        "DIY-S1-002": (WORK / "audit-s1-registration.json", WORK / "audit-s1-claim-run")}
+ 
+ def W(p, o):
+     raw = review.canonical(o) + b"\n"; Path(p).write_bytes(raw); return raw
+@@ -41,6 +43,8 @@
+     for n, b in logs.items(): (root / n).write_bytes(b)
+     subject = reg["subject"]; stream = "adv-" + claim; c.subject = subject
+     kd = Path(keys_dir or tempfile.mkdtemp(prefix="advkeys-")); c.kd = kd
++    # Synthetic private keys are never kept: removed at interpreter exit.
++    atexit.register(shutil.rmtree, kd, True)
+     op, opub, ohash = keypair(kd, "operator"); c.ohash = ohash
+     ob = {"schema_version": 1, "operator_id": "adv-operator", "run_id": "adv-run", "subject": subject,
+           "claim_id": claim, "registration_sha256": review.digest(rr), "execution_sha256": review.digest(er)}
+--- /home/claude/audit/tools/scenarios.py	2026-11-28 21:56:49.811572907 -0700
++++ research/diy-ver-014-audit/tools/scenarios.py	2026-11-28 22:22:00.055885505 -0700
+@@ -1,11 +1,11 @@
+ # Run positive/negative/attack scenarios against the actual integrated evaluator.
+-import json, sys, shutil
++import json, os, sys, shutil
+ from pathlib import Path
+-sys.path.insert(0, "/home/claude/audit/tools")
++sys.path.insert(0, str(Path(__file__).resolve().parent))
+ import adv_build as B
+ from adv_build import review, AR, profiles
+ 
+-OUT = Path("/home/claude/audit/adv/scen"); OUT.mkdir(parents=True, exist_ok=True)
++OUT = Path(os.environ.get("AUDIT_SCEN", "/home/claude/audit/adv/scen")); OUT.mkdir(parents=True, exist_ok=True)
+ REQ_SW = sorted(profiles.MINIMUM["software"])
+ results = []
+ def run(name, expect, c, note="", **kw):

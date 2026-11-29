@@ -1,0 +1,16 @@
+{
+ "note": "Console outputs from the original audit session that were printed but not saved to files at the time; transcribed by the auditor. Lower evidentiary weight than the byte-copied files beside it; each value is reproduced as a file in evidence/rerun/.",
+ "environment": {"python": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3]", "python_path": "/usr/local/bin/python3", "git": "git version 2.43.0", "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"},
+ "checkout": {"head": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3", "tree": "29d6a6cd1dffd23ba92b1258924b7a1a92c2a261", "porcelain_ignored_entries_before": 0, "porcelain_ignored_entries_after": 0, "flagged_index_entries_after": 0},
+ "independent_anchor_output": ["c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b",
+   "14541fdc1377c31982d96d7f226a101b1fa25ba9 122b9241b2dcabb51036e5154a2e1f8ea217bce8",
+   "8c1eff6df4dcdec7007449e6b8704de12b4d9f66 63efd3743f56744799bd692e5ce875ce4f697190 ['origin/diy-d1-002']",
+   "5099cf7cabb073fb6fb60a2e086f78087aa366f7 2cb51edb51575e25fe048a26d58b496d10ec7fdb ['origin/diy-s1-002']"],
+ "ce1": {"porcelain_after_skip_worktree": "", "exit": 2, "sentinel_lines": 3431, "record_status": "REGRESSION_MATCH", "record_checkout": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3 / 29d6a6cd1dffd23ba92b1258924b7a1a92c2a261"},
+ "ce2": {"porcelain_untracked": "", "ignored": "!! research/diy-ver-013/tempfile.py", "exit": 2},
+ "ce3": {"command": "PYTHONPATH=/tmp/ce3-shadow python3 -B research/diy-ver-013/regression.py . /tmp/ce3-regression", "exit": 2, "audited_checkout_clean_after": true},
+ "ce4": {"porcelain": "?? research/diy-ver-011b/tempfile.py", "status": "PINNED_CLAIM_EXECUTION_MATCH", "exit": 2, "sentinel": "untracked shadow executed inside claim.py"},
+ "f10": "validate_gate raised AttributeError - caught by main()? False",
+ "n7b": "physical_validation evidence file deleted -> exit 2 PENDING_REQUIRED_QUORUMS",
+ "keys_cleanup": {"key_dirs": 39, "private_key_files_deleted": 120, "key_files_remaining": 0}
+}

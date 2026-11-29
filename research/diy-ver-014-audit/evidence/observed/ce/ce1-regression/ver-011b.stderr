@@ -1,0 +1,21 @@
+test_anchor (test_claim.Checks.test_anchor) ... ok
+test_d1 (test_claim.Checks.test_d1) ... ok
+test_duplicate_summary (test_claim.Checks.test_duplicate_summary) ... ok
+test_failed_exit (test_claim.Checks.test_failed_exit) ... ok
+test_gate (test_claim.Checks.test_gate) ... ok
+test_gate_no_approval (test_claim.Checks.test_gate_no_approval) ... ok
+test_gate_wrong_exit (test_claim.Checks.test_gate_wrong_exit) ... ok
+test_gate_wrong_result (test_claim.Checks.test_gate_wrong_result) ... ok
+test_registration_tamper (test_claim.Checks.test_registration_tamper) ... ok
+test_s1 (test_claim.Checks.test_s1) ... ok
+test_skips (test_claim.Checks.test_skips) ... ok
+test_summary (test_claim.Checks.test_summary) ... ok
+test_unknown (test_claim.Checks.test_unknown) ... ok
+test_usage (test_claim.Checks.test_usage) ... usage: claim.py register REPO CLAIM PACKAGE_ANCHOR OUTPUT | run REPO PACKAGE COMMITMENT PACKAGE_ANCHOR CLAIM REGISTRATION REGISTRATION_ANCHOR OUTPUT
+ok
+test_zero_tests (test_claim.Checks.test_zero_tests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK

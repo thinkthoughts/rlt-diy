@@ -1,0 +1,473 @@
+{
+  "acceptance": "PENDING",
+  "baseline": {
+    "commit": "ae6a31bf64355db031927910f22c2ee4885b3da7",
+    "tree": "7739e381373e93daacff83c49ea52c2ad8819ec3"
+  },
+  "checkout": {
+    "commit": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3",
+    "tree": "29d6a6cd1dffd23ba92b1258924b7a1a92c2a261"
+  },
+  "expected_tests": 262,
+  "git": "git version 2.43.0",
+  "kind": "local_regression_execution",
+  "operator_authenticated": false,
+  "passing_tests": 262,
+  "python": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+  "release_authority": false,
+  "runner_sha256": "e4d3b065a9abf97919bd8aa985c48312bd9bc95b4a86fe5a78d56a6fc3885623",
+  "schema_version": 1,
+  "status": "REGRESSION_MATCH",
+  "suites": [
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_verify.py"
+      ],
+      "expected": 11,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 11,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "f4881f2c21a3ad6893c26d953d12e3d309d424799ec1cb4c82b2a41f1c06ad20",
+      "stdout_sha256": "5c14e6cd1d39be251fb4c1c3c145a0d2f6d414d143086e99cce32eafdc78df8f",
+      "suite": "d1"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_verify.py"
+      ],
+      "expected": 12,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 12,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "18dda7f6de192dc85b08c366ffaef299f189c84f4145d2bcde96360b8e694522",
+      "stdout_sha256": "fca9ab286fd6060d39b98d6805a8b5383119766a106565539da8194311107f45",
+      "suite": "s1"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_verify.py"
+      ],
+      "expected": 16,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 16,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "11fe34c5a317a003bd690cfe69ca84c3264155f03f638086a82277f0f8929a6f",
+      "stdout_sha256": "369000dbc16519829e4459c3119e48a9c997248f350dc67c67101d51c4c30cad",
+      "suite": "ver-002"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_package.py"
+      ],
+      "expected": 15,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 15,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "e3ce8a9f5d9ea93c9aa414630f268e200631cae6f1aa97cd511c32794940d689",
+      "stdout_sha256": "40aa5cd0a882e477252ed7f7cd0c5407172fb0996b8c29e0bf1f8dd54f256bbb",
+      "suite": "ver-003"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_offline.py"
+      ],
+      "expected": 17,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 17,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "ec0b0839354ab0072c3fa65b617e6139efc95196e8c1ee5d2221df8404e7484f",
+      "stdout_sha256": "754c4b142315f15371271f1ed445739722b7a0590b1d951dbbc9573c43e56709",
+      "suite": "ver-004"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_review.py"
+      ],
+      "expected": 15,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 15,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "2583befcc4db81667fc6a137aa1cc919d3832459b08b42bcea3431fdb4652ad1",
+      "stdout_sha256": "fd967be4c50943e56f293d6e9087b672478fadb2f0fed158029b60d7245094c1",
+      "suite": "ver-005"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_resolve.py"
+      ],
+      "expected": 15,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 15,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "3d8453228f1b919ad08be1b767273912e24414ed0efbb098c6cc022edcc6b299",
+      "stdout_sha256": "4a081dc8264a27e738b654148d55c17b61a984d396638061703a3f8e93629a40",
+      "suite": "ver-006"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_lifecycle.py"
+      ],
+      "expected": 19,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 19,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "c2e36baeaffae51369dd0585e5f91d4662441a6c486cd6dfa186c7ce2b6ae93b",
+      "stdout_sha256": "1712c60e1c1ca598c71504f7395b5c75d6314d26b52ca522f3171dfedbeecc24",
+      "suite": "ver-007"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_integrate.py"
+      ],
+      "expected": 14,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 14,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "453f3965ad2e3d877a0eb82cf823a8a6ea2b496719eb48e517c0b5392b05c318",
+      "stdout_sha256": "be4d1f14f32d34e3ef03ffe054b11ecff565ff6a515be20310aea26a84b1b28c",
+      "suite": "ver-008"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_audit.py"
+      ],
+      "expected": 16,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 16,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "35998ed123043a52b2945c33c4519e89606b1d87ba2bd19ee20257d11cc62d5a",
+      "stdout_sha256": "6376f79d14f0682b64b42b66722c57729907ed679796f8548fdd3973b0956604",
+      "suite": "ver-009"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_reproduce.py"
+      ],
+      "expected": 9,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 9,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "b54b0d28282e84f403079e8addebe7d4a8def825aaca33a3b1be30087224a6d7",
+      "stdout_sha256": "e79b88f50ce5e23579136e14820c30e8f9e49da9417114a6af61d9533ae9da86",
+      "suite": "ver-010a"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_trust.py"
+      ],
+      "expected": 19,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 19,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "cac966a918425ed4c9aa30fa161d1fef208cc1937be9f74e747318c226af4841",
+      "stdout_sha256": "fc1e20a20eb5443ec05137d32de8fdc44a141b7c20f28c2af59474a42c808972",
+      "suite": "ver-010b"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_profile.py"
+      ],
+      "expected": 17,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 17,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "ff6b9ead639f8c8ee682e1efb19ebebd9c15df787842ed5b5b5cb2b59dd83399",
+      "stdout_sha256": "0da8d20e7423e38837fb20bea823911ad20e20b58ef6eb0d2c9c79fd3d0768a6",
+      "suite": "ver-010c"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_consolidate.py"
+      ],
+      "expected": 14,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 14,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "2822e5a09dd55d8d6a6c6bf155034cb5ded1228dca5a04e97b3380fd792578bd",
+      "stdout_sha256": "fdd374326e5741129dc8c042420125598788350a21a05bced41b60f07774a62e",
+      "suite": "ver-011"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_axis_review.py"
+      ],
+      "expected": 17,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 17,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "e3d9f8f88101e7a0f1e14037f72dd81ab5f6034cc33f328efb53f8b0bb018f60",
+      "stdout_sha256": "0da8d20e7423e38837fb20bea823911ad20e20b58ef6eb0d2c9c79fd3d0768a6",
+      "suite": "ver-011a"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_claim.py"
+      ],
+      "expected": 15,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 15,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "0d05f153cc1a9d8ee5fd9ea4f16f068067cfc855b38ba103fe853ac74bb4dfd7",
+      "stdout_sha256": "7c650231faa65540deee6fb70e034b337610072a7e66992a9ec6ffd39fd0c8f3",
+      "suite": "ver-011b"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_integrate.py"
+      ],
+      "expected": 15,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 15,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "99567c8bdeb6eacb427755c9e8833ed38ee763d06434e2a4917cb06fc5a78374",
+      "stdout_sha256": "7c650231faa65540deee6fb70e034b337610072a7e66992a9ec6ffd39fd0c8f3",
+      "suite": "ver-012"
+    },
+    {
+      "argv": [
+        "/usr/local/bin/python3",
+        "-I",
+        "-B",
+        "-c",
+        "import json,sys,unittest\nsys.path.insert(0,'.')\nr=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('.',pattern=sys.argv[1]))\nprint('REGRESSION_RESULT '+json.dumps(dict(run=r.testsRun,failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),successful=r.wasSuccessful()),sort_keys=True))\nsys.exit(0 if r.wasSuccessful() else 1)\n",
+        "test_fixture.py"
+      ],
+      "expected": 6,
+      "passed": true,
+      "result": {
+        "errors": 0,
+        "expected_failures": 0,
+        "failures": 0,
+        "run": 6,
+        "skipped": 0,
+        "successful": true,
+        "unexpected_successes": 0
+      },
+      "returncode": 0,
+      "stderr_sha256": "6384684322ac8d53c721987e31054e462d9a2afd9a9123f809b938a4416beda4",
+      "stdout_sha256": "aa27cae7addc71a8236f66b5b1384274a94de56162104c0573e3fe65e3ac1d6f",
+      "suite": "ver-012a"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+test_boolean_version (test_integrate.Checks.test_boolean_version) ... ok
+test_command_tamper (test_integrate.Checks.test_command_tamper) ... ok
+test_extra_field (test_integrate.Checks.test_extra_field) ... ok
+test_log_tamper (test_integrate.Checks.test_log_tamper) ... ok
+test_no_release (test_integrate.Checks.test_no_release) ... ok
+test_record (test_integrate.Checks.test_record) ... ok
+test_record_result_tamper (test_integrate.Checks.test_record_result_tamper) ... ok
+test_registration_tamper (test_integrate.Checks.test_registration_tamper) ... ok
+test_signature (test_integrate.Checks.test_signature) ... ok
+test_tampered_signature (test_integrate.Checks.test_tampered_signature) ... ok
+test_unknown_claim (test_integrate.Checks.test_unknown_claim) ... ok
+test_usage (test_integrate.Checks.test_usage) ... usage: integrate.py sign BODY KEY OUTPUT | evaluate REPO PACKAGE COMMITMENT INPUTS POLICY ANCHOR OLD_HISTORY OLD_CHECKPOINT OLD_ANCHOR NEW_HISTORY NEW_CHECKPOINT FRESH_OUTPUT
+ok
+test_wrong_key_digest (test_integrate.Checks.test_wrong_key_digest) ... ok
+test_wrong_record (test_integrate.Checks.test_wrong_record) ... ok
+test_wrong_run (test_integrate.Checks.test_wrong_run) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.342s
+
+OK

@@ -1,0 +1,19 @@
+test_all_pass (test_integrate.Checks.test_all_pass) ... ok
+test_checkpoint_tamper (test_integrate.Checks.test_checkpoint_tamper) ... ok
+test_envelope_tamper (test_integrate.Checks.test_envelope_tamper) ... ok
+test_evidence_tamper (test_integrate.Checks.test_evidence_tamper) ... ok
+test_failure (test_integrate.Checks.test_failure) ... ok
+test_gate (test_integrate.Checks.test_gate) ... ok
+test_missing_current (test_integrate.Checks.test_missing_current) ... ok
+test_package_tamper (test_integrate.Checks.test_package_tamper) ... ok
+test_partial (test_integrate.Checks.test_partial) ... ok
+test_pending (test_integrate.Checks.test_pending) ... ok
+test_policy_tamper (test_integrate.Checks.test_policy_tamper) ... ok
+test_revoked (test_integrate.Checks.test_revoked) ... ok
+test_subject_mismatch (test_integrate.Checks.test_subject_mismatch) ... ok
+test_wrong_anchor (test_integrate.Checks.test_wrong_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.469s
+
+OK

@@ -1,0 +1,4 @@
+porcelain(all untracked): []
+{"acceptance": "PENDING", "expected_tests": 262, "passing_tests": 262, "record_sha256": "e30e10a96a20aebe57446092ba4e1a9348f176d5b3c575cf95d384551c0a53bb", "release_authority": false, "status": "REGRESSION_MATCH", "suites": 18}
+exit=2 sentinel_lines=3431 record=[REGRESSION_MATCH 262 fb8910a334b1d4ef7da0202683def9a5f93e8ad3]
+CE-1: REPRODUCED

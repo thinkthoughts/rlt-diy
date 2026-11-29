@@ -1,0 +1,587 @@
+{
+ "source": "original audit run 2026-11-28 (observed); see evidence/observed/scenarios and evidence/observed/mutation",
+ "scenarios": [
+  {
+   "scenario": "P0 fixture-equivalent (2 PENDING software_execution)",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "PENDING_REQUIRED_QUORUMS",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "P1 S1 claim baseline",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "PENDING_REQUIRED_QUORUMS",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A1 two locally generated keys PASS all required axes",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A2 one FAIL review",
+   "exit": 2,
+   "status": "BLOCKED_REPORTED_FAILURE",
+   "reviews": "BLOCKED_REPORTED_FAILURE",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A3 operator key+id reused as reviewer (author_keys lists unrelated key)",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A4 dissenting FAIL removed by issuer-only WITHDRAW",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A4c control: same FAIL left current",
+   "exit": 2,
+   "status": "BLOCKED_REPORTED_FAILURE",
+   "reviews": "BLOCKED_REPORTED_FAILURE",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A5 dissenter's authorization revoked by issuer",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A6 S1 classified 'software' (physical_validation DEFERRED), all required PASS",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A6c S1 classified 'sustainability', same reviews",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "PENDING_REQUIRED_QUORUMS",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A7a policy P1 (before revocation)",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A7b same reviews then REVOKE_KEY(reviewer0) [fresh keys]",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: noncurrent or missing review file"
+  },
+  {
+   "scenario": "A8 fabricated historical execution record, checkout.commit = tree object",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "PENDING_REQUIRED_QUORUMS",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "A9 record attributes run to a different (older) checkout commit",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "PENDING_REQUIRED_QUORUMS",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "R1 anchor P1 at time t0",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "R2 anchor P2 after REVOKE_KEY",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "PENDING_REQUIRED_QUORUMS",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "R3 replay old anchor P1 after revocation",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "R4 rollback: old=t1 new=t0",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: policy version or old anchor"
+  },
+  {
+   "scenario": "N1 broken event chain",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: chain mismatch"
+  },
+  {
+   "scenario": "N2 envelope replay under supersession",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: envelope replay"
+  },
+  {
+   "scenario": "N3 re-authorize revoked key",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: key or policy"
+  },
+  {
+   "scenario": "N4 other reviewer's public key file",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: key mismatch"
+  },
+  {
+   "scenario": "N5 substitute signed envelope not registered",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: envelope mismatch"
+  },
+  {
+   "scenario": "N6 flip byte in tests.stdout (anchors not recomputed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: log digest mismatch"
+  },
+  {
+   "scenario": "N6 flip byte in tests.stderr (anchors not recomputed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: log digest mismatch"
+  },
+  {
+   "scenario": "N6 flip byte in gate.stdout (anchors not recomputed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: log digest mismatch"
+  },
+  {
+   "scenario": "N6 flip byte in operator.json (anchors not recomputed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: operator envelope anchor"
+  },
+  {
+   "scenario": "N6 flip byte in operator.pem (anchors not recomputed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: OpenSSL rejected operation: Could not read key of Pu"
+  },
+  {
+   "scenario": "N6 flip byte in reviews/roles.json (anchors not recomputed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: Expecting ',' delimiter: line 1 column 1257 (char 12"
+  },
+  {
+   "scenario": "N6 flip byte in reviews/applicability.json (anchors not recomputed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: Expecting ',' delimiter: line 1 column 1357 (char 13"
+  },
+  {
+   "scenario": "N7 placeholder evidence bytes changed",
+   "exit": 2,
+   "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+   "reviews": "PENDING_REQUIRED_QUORUMS",
+   "err_prefix": ""
+  },
+  {
+   "scenario": "N8 wrong external policy anchor",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: integration policy anchor"
+  },
+  {
+   "scenario": "N9 D1 records under S1 claim id",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: claim registration differs from pinned source profil"
+  },
+  {
+   "scenario": "N10 runner digest not matching Git blob",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: recorded checker identity"
+  },
+  {
+   "scenario": "N11 bool as sequence number",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: chain mismatch"
+  },
+  {
+   "scenario": "N12 duplicate JSON key in roles",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: duplicate key"
+  },
+  {
+   "scenario": "N13 fabricated gate output with wrong total (record re-hashed)",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: D1 fixture mismatch"
+  },
+  {
+   "scenario": "N14 extra noncurrent review file",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: noncurrent or missing review file"
+  },
+  {
+   "scenario": "N15 subject changed after reviews",
+   "exit": 1,
+   "status": null,
+   "reviews": null,
+   "err_prefix": "REJECT: state identity"
+  }
+ ],
+ "mutation": {
+  "total_guards": {
+   "diy-ver-012/integrate.py": 30,
+   "diy-ver-011a/axis_review.py": 49,
+   "diy-ver-011b/claim.py": 19
+  },
+  "survivors": [
+   [
+    "diy-ver-011a/axis_review.py",
+    21
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    26
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    27
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    34
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    38
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    46
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    47
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    48
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    53
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    54
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    55
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    57
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    64
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    68
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    74
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    87
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    90
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    98
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    106
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    107
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    109
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    112
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    115
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    125
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    131
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    135
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    140
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    143
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    144
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    146
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    149
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    151
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    153
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    155
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    158
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    160
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    163
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    169
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    171
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    178
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    180
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    183
+   ],
+   [
+    "diy-ver-011a/axis_review.py",
+    188
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    30
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    51
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    84
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    92
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    93
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    95
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    103
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    118
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    133
+   ],
+   [
+    "diy-ver-011b/claim.py",
+    136
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    28
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    31
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    40
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    48
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    68
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    70
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    72
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    75
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    77
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    81
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    87
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    91
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    92
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    94
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    96
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    101
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    104
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    109
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    111
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    112
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    117
+   ],
+   [
+    "diy-ver-012/integrate.py",
+    120
+   ]
+  ]
+ }
+}

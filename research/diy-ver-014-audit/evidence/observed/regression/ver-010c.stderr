@@ -1,0 +1,23 @@
+test_all_profiles (test_profile.Checks.test_all_profiles) ... ok
+test_anchor (test_profile.Checks.test_anchor) ... ok
+test_deferred (test_profile.Checks.test_deferred) ... ok
+test_deferred_no_trigger (test_profile.Checks.test_deferred_no_trigger) ... ok
+test_extra_axis (test_profile.Checks.test_extra_axis) ... ok
+test_extra_required (test_profile.Checks.test_extra_required) ... ok
+test_invalid_category (test_profile.Checks.test_invalid_category) ... ok
+test_mandatory_deferred (test_profile.Checks.test_mandatory_deferred) ... ok
+test_mandatory_inapplicable (test_profile.Checks.test_mandatory_inapplicable) ... ok
+test_mathematics (test_profile.Checks.test_mathematics) ... ok
+test_missing_rationale (test_profile.Checks.test_missing_rationale) ... ok
+test_missing_tool (test_profile.Checks.test_missing_tool) ... ok
+test_no_approval (test_profile.Checks.test_no_approval) ... ok
+test_preflight (test_profile.Checks.test_preflight) ... ok
+test_required_omission (test_profile.Checks.test_required_omission) ... ok
+test_sustainability_physical (test_profile.Checks.test_sustainability_physical) ... ok
+test_usage (test_profile.Checks.test_usage) ... usage: profile.py applicability POLICY TRUSTED_SHA256 | preflight
+ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.088s
+
+OK

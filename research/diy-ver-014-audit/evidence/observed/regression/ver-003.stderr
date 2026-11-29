@@ -1,0 +1,20 @@
+test_approval (test_package.Checks.test_approval) ... ok
+test_duplicate_key (test_package.Checks.test_duplicate_key) ... ok
+test_empty_manifest (test_package.Checks.test_empty_manifest) ... ok
+test_extra_directory (test_package.Checks.test_extra_directory) ... ok
+test_extra_manifest_entry (test_package.Checks.test_extra_manifest_entry) ... ok
+test_extra_payload (test_package.Checks.test_extra_payload) ... ok
+test_gate (test_package.Checks.test_gate) ... ok
+test_invalid_path (test_package.Checks.test_invalid_path) ... ok
+test_joint_tamper (test_package.Checks.test_joint_tamper) ... ok
+test_missing_manifest_entry (test_package.Checks.test_missing_manifest_entry) ... ok
+test_missing_payload (test_package.Checks.test_missing_payload) ... ok
+test_no_overwrite (test_package.Checks.test_no_overwrite) ... ok
+test_positive (test_package.Checks.test_positive) ... ok
+test_symlink (test_package.Checks.test_symlink) ... ok
+test_tamper_payload (test_package.Checks.test_tamper_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.434s
+
+OK

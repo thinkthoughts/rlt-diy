@@ -1,0 +1,20 @@
+test_all_pass_not_approval (test_resolve.Checks.test_all_pass_not_approval) ... ok
+test_changed_evidence (test_resolve.Checks.test_changed_evidence) ... ok
+test_changed_scope_policy (test_resolve.Checks.test_changed_scope_policy) ... ok
+test_dsc_like_mixed_result (test_resolve.Checks.test_dsc_like_mixed_result) ... ok
+test_duplicate_review_id (test_resolve.Checks.test_duplicate_review_id) ... ok
+test_gate (test_resolve.Checks.test_gate) ... ok
+test_incomplete_review (test_resolve.Checks.test_incomplete_review) ... ok
+test_missing_evidence (test_resolve.Checks.test_missing_evidence) ... ok
+test_no_reviews (test_resolve.Checks.test_no_reviews) ... ok
+test_partial_pass (test_resolve.Checks.test_partial_pass) ... ok
+test_removed_obligation (test_resolve.Checks.test_removed_obligation) ... ok
+test_reported_pending (test_resolve.Checks.test_reported_pending) ... ok
+test_signed_wrong_evidence (test_resolve.Checks.test_signed_wrong_evidence) ... ok
+test_symlink_evidence (test_resolve.Checks.test_symlink_evidence) ... ok
+test_wrong_policy_anchor (test_resolve.Checks.test_wrong_policy_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.817s
+
+OK

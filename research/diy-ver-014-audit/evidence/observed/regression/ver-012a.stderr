@@ -1,0 +1,12 @@
+test_existing_output (test_fixture.Checks.test_existing_output) ... ok
+test_inside_repo (test_fixture.Checks.test_inside_repo) ... ok
+test_keypair (test_fixture.Checks.test_keypair) ... ok
+test_unknown_claim (test_fixture.Checks.test_unknown_claim) ... ok
+test_usage (test_fixture.Checks.test_usage) ... usage: fixture.py REPO PACKAGE COMMITMENT CLAIM REGISTRATION HISTORICAL_RUN OUTPUT
+ok
+test_write (test_fixture.Checks.test_write) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.024s
+
+OK

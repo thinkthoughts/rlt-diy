@@ -1,0 +1,24 @@
+test_author_key (test_trust.Checks.test_author_key) ... ok
+test_duplicate_key (test_trust.Checks.test_duplicate_key) ... ok
+test_duplicate_review_id (test_trust.Checks.test_duplicate_review_id) ... ok
+test_duplicate_reviewer (test_trust.Checks.test_duplicate_reviewer) ... ok
+test_duplicate_vote (test_trust.Checks.test_duplicate_vote) ... ok
+test_equal_checkpoint (test_trust.Checks.test_equal_checkpoint) ... ok
+test_extension (test_trust.Checks.test_extension) ... ok
+test_failure_blocks (test_trust.Checks.test_failure_blocks) ... ok
+test_fork (test_trust.Checks.test_fork) ... ok
+test_impossible_quorum (test_trust.Checks.test_impossible_quorum) ... ok
+test_pending (test_trust.Checks.test_pending) ... ok
+test_quorum (test_trust.Checks.test_quorum) ... ok
+test_rollback (test_trust.Checks.test_rollback) ... ok
+test_signature_stream_tamper (test_trust.Checks.test_signature_stream_tamper) ... ok
+test_stream_switch (test_trust.Checks.test_stream_switch) ... ok
+test_usage (test_trust.Checks.test_usage) ... ok
+test_wrong_authorization (test_trust.Checks.test_wrong_authorization) ... ok
+test_wrong_policy_anchor (test_trust.Checks.test_wrong_policy_anchor) ... ok
+test_wrong_stream (test_trust.Checks.test_wrong_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.953s
+
+OK

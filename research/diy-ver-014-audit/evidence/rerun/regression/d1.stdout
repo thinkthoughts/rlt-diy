@@ -1,0 +1,2 @@
+{"acceptance": "PENDING", "chain_verified": false, "outputs": 2, "rows": 3, "signature_verified": false, "status": "SYNTHETIC_MATCH", "total_base_units": 23}
+REGRESSION_RESULT {"errors": 0, "expected_failures": 0, "failures": 0, "run": 11, "skipped": 0, "successful": true, "unexpected_successes": 0}

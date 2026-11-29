@@ -1,0 +1,25 @@
+{"scenario": "R1 anchor P1 at time t0", "expected": "RESOLVED", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "R2 anchor P2 after REVOKE_KEY", "expected": "PENDING", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "R3 replay old anchor P1 after revocation", "expected": "should not RESOLVE (no monotonic state)", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "R4 rollback: old=t1 new=t0", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: policy version or old anchor"]}, "note": ""}
+{"scenario": "N1 broken event chain", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: chain mismatch"]}, "note": ""}
+{"scenario": "N2 envelope replay under supersession", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: envelope replay"]}, "note": ""}
+{"scenario": "N3 re-authorize revoked key", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: key or policy"]}, "note": ""}
+{"scenario": "N4 other reviewer's public key file", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: key mismatch"]}, "note": ""}
+{"scenario": "N5 substitute signed envelope not registered", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: envelope mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in tests.stdout (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: log digest mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in tests.stderr (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: log digest mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in gate.stdout (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: log digest mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in operator.json (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: operator envelope anchor"]}, "note": ""}
+{"scenario": "N6 flip byte in operator.pem (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: OpenSSL rejected operation: Could not read key of Public Key from /tmp/tmpq8pje9mc/key"]}, "note": ""}
+{"scenario": "N6 flip byte in reviews/roles.json (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: Expecting ',' delimiter: line 1 column 1257 (char 1256)"]}, "note": ""}
+{"scenario": "N6 flip byte in reviews/applicability.json (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: Expecting ',' delimiter: line 1 column 1357 (char 1356)"]}, "note": ""}
+{"scenario": "N7 placeholder evidence bytes changed", "expected": "reject", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "N8 wrong external policy anchor", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: integration policy anchor"]}, "note": ""}
+{"scenario": "N9 D1 records under S1 claim id", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: claim registration differs from pinned source profile"]}, "note": ""}
+{"scenario": "N10 runner digest not matching Git blob", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: recorded checker identity"]}, "note": ""}
+{"scenario": "N11 bool as sequence number", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: chain mismatch"]}, "note": ""}
+{"scenario": "N12 duplicate JSON key in roles", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: duplicate key"]}, "note": ""}
+{"scenario": "N13 fabricated gate output with wrong total (record re-hashed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: D1 fixture mismatch"]}, "note": ""}
+{"scenario": "N14 extra noncurrent review file", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: noncurrent or missing review file"]}, "note": ""}
+{"scenario": "N15 subject changed after reviews", "expected": "reject (stale)", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: state identity"]}, "note": ""}

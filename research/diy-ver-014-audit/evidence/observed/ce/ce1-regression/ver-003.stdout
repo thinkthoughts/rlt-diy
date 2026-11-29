@@ -1,0 +1,2 @@
+{"acceptance": "PENDING", "checker_execution_verified": false, "independent_review": false, "payload_files": 18, "release_authority": false, "status": "PINNED_PACKAGE_MATCH"}
+REGRESSION_RESULT {"errors": 0, "expected_failures": 0, "failures": 0, "run": 15, "skipped": 0, "successful": true, "unexpected_successes": 0}

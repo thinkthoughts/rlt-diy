@@ -1,0 +1,75 @@
+{"file": "diy-ver-012/integrate.py", "line": 28, "survived": true, "code": "require(lifecycle.ident(b[\"operator_id\"]) and lifecycle.ident(b[\"run_id\"]),\"operator identity\")"}
+{"file": "diy-ver-012/integrate.py", "line": 31, "survived": true, "code": "require(all(review.hex64(b[k]) for k in (\"registration_sha256\",\"execution_sha256\")),\"record digest\")"}
+{"file": "diy-ver-012/integrate.py", "line": 40, "survived": true, "code": "sig=s.read_bytes();require(len(sig)==64,\"signature length\")"}
+{"file": "diy-ver-012/integrate.py", "line": 48, "survived": true, "code": "require(type(s) is str and len(s)==128 and all(c in \"0123456789abcdef\" for c in s),\"signature syntax\")"}
+{"file": "diy-ver-012/integrate.py", "line": 68, "survived": true, "code": "require(all(type(x) is str and len(x)==40 and all(k in \"0123456789abcdef\" for k in x)"}
+{"file": "diy-ver-012/integrate.py", "line": 70, "survived": true, "code": "require(type(e[\"python\"]) is str and e[\"python\"] and review.hex64(e[\"runner_sha256\"]),\"runtime record\")"}
+{"file": "diy-ver-012/integrate.py", "line": 72, "survived": true, "code": "require(type(rows) is list and len(rows)==2,\"execution inventory\")"}
+{"file": "diy-ver-012/integrate.py", "line": 75, "survived": true, "code": "require(row[\"stage\"]==stage,\"stage order\")"}
+{"file": "diy-ver-012/integrate.py", "line": 77, "survived": true, "code": "require(type(argv) is list and argv and type(argv[0]) is str and argv[0].startswith(\"/\"),\"argv syntax\")"}
+{"file": "diy-ver-012/integrate.py", "line": 81, "survived": true, "code": "require(digest(out)==row[\"stdout_sha256\"] and digest(err)==row[\"stderr_sha256\"],\"log digest mismatch\")"}
+{"file": "diy-ver-012/integrate.py", "line": 87, "survived": true, "code": "require(review.hex64(anchor) and digest(policy_raw)==anchor,\"integration policy anchor\")"}
+{"file": "diy-ver-012/integrate.py", "line": 91, "survived": true, "code": "require(type(p[\"schema_version\"]) is int and p[\"schema_version\"]==1,\"integration version\")"}
+{"file": "diy-ver-012/integrate.py", "line": 92, "survived": true, "code": "require(all(review.hex64(p[k]) for k in (\"package_anchor\",\"registration_sha256\",\"execution_sha256\","}
+{"file": "diy-ver-012/integrate.py", "line": 94, "survived": true, "code": "root=Path(root);require(root.is_dir() and not root.is_symlink(),\"input root\")"}
+{"file": "diy-ver-012/integrate.py", "line": 96, "survived": true, "code": "require(digest(er)==p[\"execution_sha256\"],\"execution anchor\")"}
+{"file": "diy-ver-012/integrate.py", "line": 101, "survived": true, "code": "require(digest(expected_runner)==e[\"runner_sha256\"] and"}
+{"file": "diy-ver-012/integrate.py", "line": 104, "survived": true, "code": "require(digest(opraw)==p[\"operator_envelope_sha256\"],\"operator envelope anchor\")"}
+{"file": "diy-ver-012/integrate.py", "line": 109, "survived": true, "code": "require(digest(ar)==p[\"axis_policy_sha256\"],\"axis policy anchor\")"}
+{"file": "diy-ver-012/integrate.py", "line": 111, "survived": true, "code": "require(exact(ap[\"subject\"],reg[\"subject\"]),\"axis subject mismatch\")"}
+{"file": "diy-ver-012/integrate.py", "line": 112, "survived": true, "code": "require(set(ap[\"evidence\"][\"software_execution\"])=={digest(rr),digest(er),digest(opraw)},"}
+{"file": "diy-ver-012/integrate.py", "line": 117, "survived": true, "code": "require(fresh[\"status\"]==\"PINNED_CLAIM_EXECUTION_MATCH\",\"fresh run mismatch\")"}
+{"file": "diy-ver-012/integrate.py", "line": 120, "survived": true, "code": "require(exact(axis[\"subject\"],reg[\"subject\"]),\"review result subject\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 21, "survived": true, "code": "require(type(xs) is list and xs and all(type(x) is str and x in AXES for x in xs)"}
+{"file": "diy-ver-011a/axis_review.py", "line": 26, "survived": true, "code": "require(type(h[\"schema_version\"]) is int and h[\"schema_version\"]==2 and old.ident(h[\"stream_id\"]),\"history version\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 27, "survived": true, "code": "require(type(h[\"events\"]) is list and len(h[\"events\"])<=10000,\"event limit\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 34, "survived": true, "code": "require(type(e[\"sequence\"]) is int and e[\"sequence\"]==i and e[\"previous_sha256\"]==prev,\"chain mismatch\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 38, "survived": true, "code": "require(sh not in seen_subjects,\"subject replay\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 46, "survived": true, "code": "require(subject is not None and old.ident(aid) and aid not in seen_auth and old.ident(rid),\"authorization identity\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 47, "survived": true, "code": "require(review.hex64(key) and key not in revoked_keys and review.hex64(d[\"policy_sha256\"]),\"key or policy\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 48, "survived": true, "code": "require(all(a[\"reviewer_id\"]!=rid and a[\"key_sha256\"]!=key for a in auth.values()),\"duplicate active identity/key\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 53, "survived": true, "code": "require(old.ident(rid) and rid not in records and old.ident(aid) and aid in auth,\"review or authorization identity\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 54, "survived": true, "code": "require(subject is not None and old.subject(d[\"subject\"])==subject,\"subject mismatch\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 55, "survived": true, "code": "require(type(axis) is str and axis in auth[aid][\"axes\"],\"axis authorization\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 57, "survived": true, "code": "require(review.hex64(eh) and eh not in envelopes,\"envelope replay\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 64, "survived": true, "code": "require(old.ident(rid) and rid in records and records[rid][\"state\"]==\"CURRENT\",\"not current\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 68, "survived": true, "code": "require(old.ident(aid) and aid in auth,\"inactive authorization\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 74, "survived": true, "code": "require(review.hex64(key) and key not in revoked_keys,\"invalid or repeated revocation\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 87, "survived": true, "code": "require(review.hex64(anchor) and review.digest(raw)==anchor,\"checkpoint anchor\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 90, "survived": true, "code": "require(type(cp[\"schema_version\"]) is int and cp[\"schema_version\"]==2 and"}
+{"file": "diy-ver-011a/axis_review.py", "line": 98, "survived": true, "code": "require(a[\"stream_id\"]==b[\"stream_id\"],\"stream mismatch\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 106, "survived": true, "code": "require(type(b[\"schema_version\"]) is int and b[\"schema_version\"]==1,\"body version\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 107, "survived": true, "code": "require(all(old.ident(b[k]) for k in (\"stream_id\",\"authorization_id\",\"review_id\",\"reviewer_id\")),\"identifiers\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 109, "survived": true, "code": "require(type(b[\"axis\"]) is str and b[\"axis\"] in AXES and type(b[\"decision\"]) is str and"}
+{"file": "diy-ver-011a/axis_review.py", "line": 112, "survived": true, "code": "require(type(refs) is list and 1<=len(refs)<=100 and all(review.hex64(x) for x in refs)"}
+{"file": "diy-ver-011a/axis_review.py", "line": 115, "survived": true, "code": "require(type(lim) is list and lim and len(lim)<=30 and all(type(x) is str and"}
+{"file": "diy-ver-011a/axis_review.py", "line": 125, "survived": true, "code": "sig=s.read_bytes();require(len(sig)==64,\"signature length\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 131, "survived": true, "code": "require(type(s) is str and len(s)==128 and all(c in \"0123456789abcdef\" for c in s),\"signature syntax\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 135, "survived": true, "code": "require(review.digest(review.public_der(p))==expected_key,\"key mismatch\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 140, "survived": true, "code": "require(review.hex64(anchor) and review.digest(policy_raw)==anchor,\"policy anchor\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 143, "survived": true, "code": "require(type(p[\"schema_version\"]) is int and p[\"schema_version\"]==1 and p[\"old_checkpoint_sha256\"]==oa,\"policy version or old anchor\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 144, "survived": true, "code": "require(old.ident(p[\"stream_id\"]),\"stream identity\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 146, "survived": true, "code": "root=Path(root);require(root.is_dir() and not root.is_symlink(),\"input root\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 149, "survived": true, "code": "require(state[\"subject\"]==p[\"subject\"] and state[\"stream_id\"]==p[\"stream_id\"],\"state identity\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 151, "survived": true, "code": "require(app[\"subject\"]==p[\"subject\"],\"applicability identity\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 153, "survived": true, "code": "require(review.hex64(p[\"role_policy_sha256\"]) and review.digest(roles_raw)==p[\"role_policy_sha256\"],\"role anchor\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 155, "survived": true, "code": "require(type(roles[\"schema_version\"]) is int and roles[\"schema_version\"]==1 and"}
+{"file": "diy-ver-011a/axis_review.py", "line": 158, "survived": true, "code": "require(type(authors) is list and authors and all(review.hex64(k) for k in authors) and"}
+{"file": "diy-ver-011a/axis_review.py", "line": 160, "survived": true, "code": "rs=roles[\"reviewers\"];require(type(rs) is dict and 1<=len(rs)<=100,\"reviewer inventory\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 163, "survived": true, "code": "require(old.ident(aid),\"authorization ID\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 169, "survived": true, "code": "require(type(n) is int and 1<=n<=sum(axis in a[\"axes\"] for a in rs.values()),\"quorum\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 171, "survived": true, "code": "require(type(refs) is list and refs and len(refs)<=100 and all(review.hex64(h) for h in refs) and"}
+{"file": "diy-ver-011a/axis_review.py", "line": 178, "survived": true, "code": "require(aid in rs,\"authorization outside role policy\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 180, "survived": true, "code": "require(all(a[k]==r[k] for k in (\"reviewer_id\",\"key_sha256\",\"axes\")) and"}
+{"file": "diy-ver-011a/axis_review.py", "line": 183, "survived": true, "code": "require(review.digest(raw)==state[\"records\"][rid][\"envelope_sha256\"],\"envelope mismatch\")"}
+{"file": "diy-ver-011a/axis_review.py", "line": 188, "survived": true, "code": "require(set(b[\"evidence_sha256\"])==set(evidence[axis]),\"evidence inventory mismatch\")"}
+{"file": "diy-ver-011b/claim.py", "line": 30, "survived": true, "code": "require(review.hex64(anchor),\"package anchor\")"}
+{"file": "diy-ver-011b/claim.py", "line": 51, "survived": true, "code": "require(result[\"status\"]==\"PINNED_SOURCE_AND_INTEGRITY_MATCH\",\"source result\")"}
+{"file": "diy-ver-011b/claim.py", "line": 84, "survived": true, "code": "require(x.get(\"comparability_verified\") is False and x.get(\"physical_validation\") is False"}
+{"file": "diy-ver-011b/claim.py", "line": 92, "survived": true, "code": "require(not out.exists() and not out.is_symlink(),\"output exists\")"}
+{"file": "diy-ver-011b/claim.py", "line": 93, "survived": true, "code": "require(repo.resolve() not in (out.resolve(),*out.resolve().parents),\"output inside repository\")"}
+{"file": "diy-ver-011b/claim.py", "line": 95, "survived": true, "code": "require(not reproduce.git(repo,\"status\",\"--porcelain\",\"--untracked-files=no\").strip(),\"dirty checkout\")"}
+{"file": "diy-ver-011b/claim.py", "line": 103, "survived": true, "code": "require(review.digest(raw)==s[\"sha256\"],\"source changed\")"}
+{"file": "diy-ver-011b/claim.py", "line": 118, "survived": true, "code": "require(before==reproduce.identity(repo) and not reproduce.git(repo,\"status\",\"--porcelain\",\"--untracked-files=no\").strip(),\"checkout changed\")"}
+{"file": "diy-ver-011b/claim.py", "line": 133, "survived": true, "code": "require(e[\"registration_sha256\"]==review.digest(registration_raw) and"}
+{"file": "diy-ver-011b/claim.py", "line": 136, "survived": true, "code": "require(b[\"axis\"]==\"software_execution\" and set(b[\"evidence_sha256\"])=="}

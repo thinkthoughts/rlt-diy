@@ -1,0 +1,38 @@
+test_approval (test_verify.Checks.test_approval) ... ok
+test_current_inventory (test_verify.Checks.test_current_inventory) ... ok
+test_duplicate_json_key (test_verify.Checks.test_duplicate_json_key) ... ok
+test_duplicate_record (test_verify.Checks.test_duplicate_record) ... ok
+test_evidence_reference (test_verify.Checks.test_evidence_reference) ... ok
+test_forged_execution (test_verify.Checks.test_forged_execution) ... ok
+test_frozen_tamper_and_symlink (test_verify.Checks.test_frozen_tamper_and_symlink) ... Note: switching to 'fb8910a334b1d4ef7da0202683def9a5f93e8ad3'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+ok
+test_gate (test_verify.Checks.test_gate) ... ok
+test_missing_axis (test_verify.Checks.test_missing_axis) ... ok
+test_missing_obligation (test_verify.Checks.test_missing_obligation) ... ok
+test_missing_record (test_verify.Checks.test_missing_record) ... ok
+test_nonfinite (test_verify.Checks.test_nonfinite) ... ok
+test_physical_claim (test_verify.Checks.test_physical_claim) ... ok
+test_status_promotions (test_verify.Checks.test_status_promotions) ... ok
+test_test_counts (test_verify.Checks.test_test_counts) ... ok
+test_wrong_candidate (test_verify.Checks.test_wrong_candidate) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.152s
+
+OK

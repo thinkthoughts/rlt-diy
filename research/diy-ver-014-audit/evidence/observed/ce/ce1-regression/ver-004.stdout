@@ -1,0 +1,2 @@
+{"acceptance": "PENDING", "anchor_sha256": "f3aeb2ff41d9a78aa89cdefbb6b8010f9479210e1671e015c1eeb67c9015f43e", "checker_execution_verified": false, "files": 19, "issuer_authenticated": false, "release_authority": false, "source_provenance_verified": false, "status": "OFFLINE_INTEGRITY_MATCH"}
+REGRESSION_RESULT {"errors": 0, "expected_failures": 0, "failures": 0, "run": 17, "skipped": 0, "successful": true, "unexpected_successes": 0}

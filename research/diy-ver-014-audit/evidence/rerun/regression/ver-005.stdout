@@ -1,0 +1,2 @@
+{"acceptance": "PENDING", "authorized_by_supplied_policy": true, "evidence_contents_verified": false, "independence_verified": false, "release_authority": false, "reported_decision": "PASS", "review_id": "synthetic-001", "reviewer_id": "reviewer-B", "scope": "software_execution", "signature_verified": true, "status": "SIGNED_SCOPED_REVIEW_MATCH"}
+REGRESSION_RESULT {"errors": 0, "expected_failures": 0, "failures": 0, "run": 15, "skipped": 0, "successful": true, "unexpected_successes": 0}

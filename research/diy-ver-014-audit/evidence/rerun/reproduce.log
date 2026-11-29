@@ -1,0 +1,30 @@
+OK    commit = fb8910a334b1d4ef7da0202683def9a5f93e8ad3
+OK    tree = 29d6a6cd1dffd23ba92b1258924b7a1a92c2a261
+OK    clean_before = 0
+OK    flagged_index_entries = 0
+Python 3.13.18
+git version 2.43.0
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+OK    regression_exit = 2
+OK    regression_status = REGRESSION_MATCH 262 18
+OK    regression_log_digests = 0
+OK    ver010a_exit = 2
+OK    package_anchor = c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b
+OK    independent_anchor = c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b
+OK    d1_register_exit = 2
+OK    d1_claim_exit = 2
+OK    d1_fixture_exit = 2
+OK    d1_fixture_status = INTEGRATED_RESEARCH_REPRODUCTION_MATCH PENDING_REQUIRED_QUORUMS PENDING False
+OK    s1_register_exit = 2
+OK    s1_claim_exit = 2
+OK    s1_fixture_exit = 2
+OK    s1_fixture_status = INTEGRATED_RESEARCH_REPRODUCTION_MATCH PENDING_REQUIRED_QUORUMS PENDING False
+OK    d1_registration = a7870ab48d7e5864c101e0e765a23dd2e15cd16b184e9aa2f40ab685ce30a348
+OK    s1_registration = 90890d99475f57880582b1b7a89a01edbf16ed89fef8a5a52dce5d531f8f4973
+OK    d1_tests_stdout = d23c842d6c56933adbe464c2268ca5b4ab9a93b6cd7505fcf6694f7c14fd3386
+OK    d1_gate_stdout = f45daabea34665e3c10f9f05f4eea6c4880005fefb14058eb9dce6aba6685dc1
+OK    s1_tests_stdout = a70148c28d136adfdc7ff67dd1598c19a0e188fbbf5eb8302b809392c3ef8362
+OK    s1_gate_stdout = 7da415b6c1bee9f8909e232f84b996a2c8a1f0aa728995105b86986f26a586d6
+OK    private_keys_left = 0
+OK    clean_after = 0
+BASELINE_REPRODUCTION_OK

@@ -1,0 +1,4 @@
+porcelain(all untracked): []  ignored: [!! research/diy-ver-013/tempfile.py]
+{"acceptance": "PENDING", "expected_tests": 262, "passing_tests": 262, "record_sha256": "c164e431c971067657a6d05654f709e0a0f3b2b322b855b61b70d58de6c529e9", "release_authority": false, "status": "REGRESSION_MATCH", "suites": 18}
+exit=2 record=[REGRESSION_MATCH 262 e4d3b065a9abf97919bd8aa985c48312bd9bc95b4a86fe5a78d56a6fc3885623] suites_forged=18 record_sha256=c164e431c971067657a6d05654f709e0a0f3b2b322b855b61b70d58de6c529e9
+CE-2: REPRODUCED

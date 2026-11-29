@@ -1,0 +1,17 @@
+test_bad_rows (test_verify.Checks.test_bad_rows) ... ok
+test_context_rule (test_verify.Checks.test_context_rule) ... ok
+test_duplicate_fixture (test_verify.Checks.test_duplicate_fixture) ... ok
+test_duplicate_json_key (test_verify.Checks.test_duplicate_json_key) ... ok
+test_gate (test_verify.Checks.test_gate) ... ok
+test_missing_duplicate (test_verify.Checks.test_missing_duplicate) ... ok
+test_output_totals (test_verify.Checks.test_output_totals) ... ok
+test_permutation (test_verify.Checks.test_permutation) ... ok
+test_schema (test_verify.Checks.test_schema) ... ok
+test_valid (test_verify.Checks.test_valid) ... ok
+test_zero_denominator (test_verify.Checks.test_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.004s
+
+OK
+{"acceptance": "PENDING", "chain_verified": false, "outputs": 2, "rows": 3, "signature_verified": false, "status": "SYNTHETIC_MATCH", "total_base_units": 23}

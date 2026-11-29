@@ -1,0 +1,22 @@
+test_authorization_key_mismatch (test_audit.Audit.test_authorization_key_mismatch) ... ok
+test_authorization_policy_mismatch (test_audit.Audit.test_authorization_policy_mismatch) ... ok
+test_authorization_reviewer_mismatch (test_audit.Audit.test_authorization_reviewer_mismatch) ... ok
+test_characterize_cross_stream_reuse (test_audit.Audit.test_characterize_cross_stream_reuse) ... ok
+test_characterize_exit_two_ambiguity (test_audit.Audit.test_characterize_exit_two_ambiguity) ... usage: integrate.py PACKAGE COMMITMENT REVIEWS HISTORY CHECKPOINT POLICY TRUSTED_POLICY_SHA256
+ok
+test_characterize_one_key_all_scopes (test_audit.Audit.test_characterize_one_key_all_scopes) ... ok
+test_characterize_unrelated_evidence_and_source (test_audit.Audit.test_characterize_unrelated_evidence_and_source) ... ok
+test_positive_control (test_audit.Audit.test_positive_control) ... ok
+test_revoked_key_current_files_rejected (test_audit.Audit.test_revoked_key_current_files_rejected) ... ok
+test_rollback_against_new_external_anchor (test_audit.Audit.test_rollback_against_new_external_anchor) ... ok
+test_scope_policy_inventory_omission (test_audit.Audit.test_scope_policy_inventory_omission) ... ok
+test_signature_corruption_reanchored_history (test_audit.Audit.test_signature_corruption_reanchored_history) ... ok
+test_valid_envelope_wrong_lifecycle_digest (test_audit.Audit.test_valid_envelope_wrong_lifecycle_digest) ... ok
+test_valid_envelope_wrong_review_id (test_audit.Audit.test_valid_envelope_wrong_review_id) ... ok
+test_withdrawn_files_rejected (test_audit.Audit.test_withdrawn_files_rejected) ... ok
+test_wrong_package_even_with_valid_commitment (test_audit.Audit.test_wrong_package_even_with_valid_commitment) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.876s
+
+OK

@@ -1,0 +1,3 @@
+{"status": "TEST_EXECUTION_FAIL"}
+{"status": "TEST_EXECUTION_PASS"}
+REGRESSION_RESULT {"errors": 0, "expected_failures": 0, "failures": 0, "run": 9, "skipped": 0, "successful": true, "unexpected_successes": 0}

@@ -1,0 +1,20 @@
+test_duplicate_key (test_review.Checks.test_duplicate_key) ... ok
+test_fabricated_release (test_review.Checks.test_fabricated_release) ... ok
+test_gate (test_review.Checks.test_gate) ... ok
+test_joint_policy_tamper (test_review.Checks.test_joint_policy_tamper) ... ok
+test_no_overwrite (test_review.Checks.test_no_overwrite) ... ok
+test_positive (test_review.Checks.test_positive) ... ok
+test_reviewer_denied (test_review.Checks.test_reviewer_denied) ... ok
+test_scope_denied (test_review.Checks.test_scope_denied) ... ok
+test_self_review (test_review.Checks.test_self_review) ... ok
+test_tampered_decision (test_review.Checks.test_tampered_decision) ... ok
+test_tampered_evidence (test_review.Checks.test_tampered_evidence) ... ok
+test_tampered_signature (test_review.Checks.test_tampered_signature) ... ok
+test_wrong_key (test_review.Checks.test_wrong_key) ... ok
+test_wrong_policy_anchor (test_review.Checks.test_wrong_policy_anchor) ... ok
+test_wrong_subject (test_review.Checks.test_wrong_subject) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.368s
+
+OK

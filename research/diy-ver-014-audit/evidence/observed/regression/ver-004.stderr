@@ -1,0 +1,22 @@
+test_commitment_tamper (test_offline.Checks.test_commitment_tamper) ... ok
+test_duplicate_commitment_key (test_offline.Checks.test_duplicate_commitment_key) ... ok
+test_empty_commitment (test_offline.Checks.test_empty_commitment) ... ok
+test_extra_dir (test_offline.Checks.test_extra_dir) ... ok
+test_extra_file (test_offline.Checks.test_extra_file) ... ok
+test_forged_approval (test_offline.Checks.test_forged_approval) ... ok
+test_gate (test_offline.Checks.test_gate) ... ok
+test_joint_tamper (test_offline.Checks.test_joint_tamper) ... ok
+test_malformed_anchor (test_offline.Checks.test_malformed_anchor) ... ok
+test_missing_file (test_offline.Checks.test_missing_file) ... ok
+test_payload_tamper (test_offline.Checks.test_payload_tamper) ... ok
+test_positive (test_offline.Checks.test_positive) ... ok
+test_refuse_inside_package (test_offline.Checks.test_refuse_inside_package) ... ok
+test_refuse_overwrite (test_offline.Checks.test_refuse_overwrite) ... ok
+test_reissued_commitment (test_offline.Checks.test_reissued_commitment) ... ok
+test_symlink (test_offline.Checks.test_symlink) ... ok
+test_wrong_anchor (test_offline.Checks.test_wrong_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.074s
+
+OK

@@ -1,0 +1,3 @@
+porcelain: [?? research/diy-ver-011b/tempfile.py]
+exit=2 status=PINNED_CLAIM_EXECUTION_MATCH sentinel=[untracked shadow executed inside claim.py]
+CE-4: REPRODUCED

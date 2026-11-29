@@ -1,0 +1,2 @@
+{"acceptance": "PENDING", "expected_tests": 262, "passing_tests": 262, "record_sha256": "6a8dbfd7cc34036d41976ef9830435f80859fe4488046a35d4ed942f629a5148", "release_authority": false, "status": "REGRESSION_MATCH", "suites": 18}
+exit=2

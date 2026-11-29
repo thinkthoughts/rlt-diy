@@ -1,0 +1,84 @@
+{
+  "acceptance": "PENDING",
+  "files": {
+    "d1/README.md": {
+      "bytes": 1481,
+      "sha256": "a656b8123a61685b3d27e52f2bdff7beadbbec81d26d4ffae51f470e4daf0cd0"
+    },
+    "d1/batch.json": {
+      "bytes": 683,
+      "sha256": "f134ec775a0aea1ee5c985694735e67ce1ab1cee2fa467091700567a3f499771"
+    },
+    "d1/fixture.json": {
+      "bytes": 753,
+      "sha256": "5412018008c51828c4b6756782c862df60e4e334d6a1d61fd090a7d20e8bc58b"
+    },
+    "d1/test_verify.py": {
+      "bytes": 2878,
+      "sha256": "8813ff4628e3ba87d6fc79ba1b832955e7f172f1a84888a5135c02816247a757"
+    },
+    "d1/verify.py": {
+      "bytes": 4354,
+      "sha256": "e763432050d6e5bad1a6ea6cbd80cf37bf33375f58ada4d6954f24f31af0be7a"
+    },
+    "evidence/register.json": {
+      "bytes": 4825,
+      "sha256": "d0028a41059aa6982e2a32e530e07bb3a439476de7d4b28c838efaa95ee89ec2"
+    },
+    "evidence/register.schema.json": {
+      "bytes": 4950,
+      "sha256": "4df3cd399ff37309e3c07bbe19e626f3a36d773fb9c3d9a426dc31e70d76ef56"
+    },
+    "evidence/s1-vps-001.json": {
+      "bytes": 1870,
+      "sha256": "92c64be208bc1ddb50085b005895c6c1679133f443195e9f61ffcb15c8736425"
+    },
+    "manifest.json": {
+      "bytes": 4650,
+      "sha256": "2cb617a31c30bd59ebde22f5869e4073515ea8433171de9e9bf2885819309e13"
+    },
+    "methodology/DIY-VER-001.md": {
+      "bytes": 2763,
+      "sha256": "7eb311e6cdad304cdef09836f34054461d2df6843c0496fc77928c3099cf3c37"
+    },
+    "s1/README.md": {
+      "bytes": 1986,
+      "sha256": "35e8bbc50abdd50c26e579ccca858927a01b35f58f829b80fb5b131a67ae6cf0"
+    },
+    "s1/fixture.json": {
+      "bytes": 1794,
+      "sha256": "627fae9f8760c4de80294a951979bc46ecb6d8e2318795c1239fcc13e2122d67"
+    },
+    "s1/test_verify.py": {
+      "bytes": 3024,
+      "sha256": "e4118dfa1fec5cb716ce019bfefdb32127cd6018ddea038e9f810366c7e9d2ab"
+    },
+    "s1/verify.py": {
+      "bytes": 4354,
+      "sha256": "070b17980e4e9588a266840c0f507fed427c5943061d531f8889dd83e6d61c7f"
+    },
+    "specifications/DIY-D1-001.md": {
+      "bytes": 3105,
+      "sha256": "20007dc7f7dacc9a1bff739f43f6a568fae4d0a392ae9073398bff0ad1d7dd2c"
+    },
+    "specifications/DIY-S1-001.md": {
+      "bytes": 3038,
+      "sha256": "d23302a0a6bf0e4aa587360012680a9e7d79fd38fc7651984b7c1feaa7026e8f"
+    },
+    "ver/README.md": {
+      "bytes": 1940,
+      "sha256": "c0d867c487b85b7f1214c6c72fa37707c5b1fe3f08de77cee8f47d5f016ae05b"
+    },
+    "ver/test_verify.py": {
+      "bytes": 3999,
+      "sha256": "619c83f7e8cab48684390a842577a489cbc65efcfa27c0e279aaf97815ca32a8"
+    },
+    "ver/verify.py": {
+      "bytes": 6855,
+      "sha256": "4a293359f958765570183930df87c11b118a73a250980696d09bbe49e08fb56c"
+    }
+  },
+  "profile": "DIY-VER-003-v1",
+  "purpose": "BYTE_INTEGRITY_ONLY",
+  "schema_version": 1
+}

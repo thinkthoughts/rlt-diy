@@ -1,0 +1,24 @@
+test_broken_chain (test_lifecycle.Checks.test_broken_chain) ... ok
+test_envelope_replay (test_lifecycle.Checks.test_envelope_replay) ... ok
+test_gate (test_lifecycle.Checks.test_gate) ... ok
+test_history_tamper (test_lifecycle.Checks.test_history_tamper) ... ok
+test_key_revocation (test_lifecycle.Checks.test_key_revocation) ... ok
+test_positive (test_lifecycle.Checks.test_positive) ... ok
+test_review_replay (test_lifecycle.Checks.test_review_replay) ... ok
+test_revocation (test_lifecycle.Checks.test_revocation) ... ok
+test_revoked_authorization_reuse (test_lifecycle.Checks.test_revoked_authorization_reuse) ... ok
+test_revoked_key_reauthorization (test_lifecycle.Checks.test_revoked_key_reauthorization) ... ok
+test_revoked_review (test_lifecycle.Checks.test_revoked_review) ... ok
+test_rollback_against_current_anchor (test_lifecycle.Checks.test_rollback_against_current_anchor) ... ok
+test_stale_subject (test_lifecycle.Checks.test_stale_subject) ... ok
+test_subject_change (test_lifecycle.Checks.test_subject_change) ... ok
+test_subject_replay (test_lifecycle.Checks.test_subject_replay) ... ok
+test_supersession (test_lifecycle.Checks.test_supersession) ... ok
+test_withdrawal (test_lifecycle.Checks.test_withdrawal) ... ok
+test_withdrawn_replay (test_lifecycle.Checks.test_withdrawn_replay) ... ok
+test_wrong_supersession (test_lifecycle.Checks.test_wrong_supersession) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.021s
+
+OK

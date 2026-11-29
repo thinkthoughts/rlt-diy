@@ -1,0 +1,116 @@
+{
+ "acceptance": "PENDING",
+ "base_commit": "89ed606d45d110e9c12ade43104fe406c93f6a19",
+ "class": "vps-reported",
+ "release_authority": false,
+ "source_files": [
+  {
+   "git_blob": "30f3255ac64260584edc621d9df9281507d3632a",
+   "path": "research/diy-ver-014/manifest.json"
+  },
+  {
+   "git_blob": "a69bf7d2da33f1aff18e0e4608afb16e55aa447b",
+   "path": "research/diy-ver-014/evidence/ver013-vps-002.json"
+  },
+  {
+   "git_blob": "de903f40d50b5785bafe406ae9c71cccb601f9a0",
+   "path": "research/diy-ver-013/evidence/ver012a-vps-001.json"
+  },
+  {
+   "git_blob": "9b28d03b8ee68ba687159be76349e5b9824b7ba5",
+   "path": "research/diy-ver-013/evidence/preflight-vps-001.json"
+  },
+  {
+   "git_blob": "f49647a1d657bcb6ba4fbe0ab9e0be424eb6a935",
+   "path": "research/diy-ver-012/evidence/ver011b-vps-001.json"
+  }
+ ],
+ "statement": "Operator-reported summaries from the VPS. Raw VPS regression.json, logs and result files were never available to the auditor; their integrity and authenticity are unverified. The 'observed' values come from evidence/observed/ (original audit run).",
+ "values": [
+  {
+   "item": "package_anchor_sha256",
+   "observed_original": "c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b",
+   "relation": "EXACT_MATCH (deterministic; also independently recomputed)",
+   "source": "research/diy-ver-014/manifest.json",
+   "vps_reported": "c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b"
+  },
+  {
+   "item": "regression record_sha256",
+   "observed_original": "6a8dbfd7cc34036d41976ef9830435f80859fe4488046a35d4ed942f629a5148",
+   "relation": "DIFFERS_AS_EXPECTED (interpreter string, argv path); status and 262/18 counts match",
+   "source": "research/diy-ver-014/evidence/ver013-vps-002.json",
+   "vps_reported": "855cb95b4396acd41ae571d9ef712d4162c7adec8c6d13e445cedb86b8da3461"
+  },
+  {
+   "item": "D1 registration_sha256",
+   "observed_original": "a7870ab48d7e5864c101e0e765a23dd2e15cd16b184e9aa2f40ab685ce30a348",
+   "relation": "EXACT_MATCH",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "a7870ab48d7e5864c101e0e765a23dd2e15cd16b184e9aa2f40ab685ce30a348"
+  },
+  {
+   "item": "S1 registration_sha256",
+   "observed_original": "90890d99475f57880582b1b7a89a01edbf16ed89fef8a5a52dce5d531f8f4973",
+   "relation": "EXACT_MATCH",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "90890d99475f57880582b1b7a89a01edbf16ed89fef8a5a52dce5d531f8f4973"
+  },
+  {
+   "item": "D1 test_stdout_sha256",
+   "observed_original": "d23c842d6c56933adbe464c2268ca5b4ab9a93b6cd7505fcf6694f7c14fd3386",
+   "relation": "EXACT_MATCH",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "d23c842d6c56933adbe464c2268ca5b4ab9a93b6cd7505fcf6694f7c14fd3386"
+  },
+  {
+   "item": "D1 gate_stdout_sha256",
+   "observed_original": "f45daabea34665e3c10f9f05f4eea6c4880005fefb14058eb9dce6aba6685dc1",
+   "relation": "EXACT_MATCH",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "f45daabea34665e3c10f9f05f4eea6c4880005fefb14058eb9dce6aba6685dc1"
+  },
+  {
+   "item": "S1 test_stdout_sha256",
+   "observed_original": "a70148c28d136adfdc7ff67dd1598c19a0e188fbbf5eb8302b809392c3ef8362",
+   "relation": "EXACT_MATCH",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "a70148c28d136adfdc7ff67dd1598c19a0e188fbbf5eb8302b809392c3ef8362"
+  },
+  {
+   "item": "S1 gate_stdout_sha256",
+   "observed_original": "7da415b6c1bee9f8909e232f84b996a2c8a1f0aa728995105b86986f26a586d6",
+   "relation": "EXACT_MATCH",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "7da415b6c1bee9f8909e232f84b996a2c8a1f0aa728995105b86986f26a586d6"
+  },
+  {
+   "item": "D1 execution_sha256",
+   "observed_original": "d650be00c153a01e61dd64ef6763566efce00c2345970e33f85d3198cd96fc4d",
+   "relation": "DIFFERS_AS_EXPECTED (interpreter, timing)",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "6388ee5e35d49d29326ce35aa422513091fb60486deb677b39a950dff52865bd"
+  },
+  {
+   "item": "S1 execution_sha256",
+   "observed_original": "f9b5a7ba592a2d8267a38847441416f2799cceb93f0a4ce458bf6a1a9a1d92a5",
+   "relation": "DIFFERS_AS_EXPECTED",
+   "source": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+   "vps_reported": "81a255459d6e6dd27a555cdca1270cf9cd228b14d5f38d950adf8afb8c6b55e9"
+  },
+  {
+   "item": "D1 VER-012a result_sha256 (D1_integrated_sha256)",
+   "observed_original": "6c11aba2f1907b6881e2583d89fbd881d4dc2f75d3e2d7f429e5fdb662564790",
+   "relation": "DIFFERS_AS_EXPECTED (fresh random keys)",
+   "source": "research/diy-ver-013/evidence/ver012a-vps-001.json",
+   "vps_reported": "f765c6d36a8fa65314631e4c3cd73808f73aeb91bb7205cb3950a85bdfbd15ee"
+  },
+  {
+   "item": "S1 VER-012a result_sha256 (S1_integrated_sha256)",
+   "observed_original": "d0a8ca06dab49aa6bc7dde8e49543ca59d6d5bfef1c12bc40c23b6a7c5975c65",
+   "relation": "DIFFERS_AS_EXPECTED (fresh random keys)",
+   "source": "research/diy-ver-013/evidence/ver012a-vps-001.json",
+   "vps_reported": "e8f1a5d20fc5f8623f03944359e02c851057621281a92d64b38ac0db13a30984"
+  }
+ ],
+ "verification": "NOT_INDEPENDENTLY_VERIFIED"
+}

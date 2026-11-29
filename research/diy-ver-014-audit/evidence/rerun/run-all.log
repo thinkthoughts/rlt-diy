@@ -1,0 +1,137 @@
+OK    commit = fb8910a334b1d4ef7da0202683def9a5f93e8ad3
+OK    tree = 29d6a6cd1dffd23ba92b1258924b7a1a92c2a261
+OK    clean_before = 0
+OK    flagged_index_entries = 0
+Python 3.13.18
+git version 2.43.0
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+OK    regression_exit = 2
+OK    regression_status = REGRESSION_MATCH 262 18
+OK    regression_log_digests = 0
+OK    ver010a_exit = 2
+OK    package_anchor = c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b
+OK    independent_anchor = c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b
+OK    d1_register_exit = 2
+OK    d1_claim_exit = 2
+OK    d1_fixture_exit = 2
+OK    d1_fixture_status = INTEGRATED_RESEARCH_REPRODUCTION_MATCH PENDING_REQUIRED_QUORUMS PENDING False
+OK    s1_register_exit = 2
+OK    s1_claim_exit = 2
+OK    s1_fixture_exit = 2
+OK    s1_fixture_status = INTEGRATED_RESEARCH_REPRODUCTION_MATCH PENDING_REQUIRED_QUORUMS PENDING False
+OK    d1_registration = a7870ab48d7e5864c101e0e765a23dd2e15cd16b184e9aa2f40ab685ce30a348
+OK    s1_registration = 90890d99475f57880582b1b7a89a01edbf16ed89fef8a5a52dce5d531f8f4973
+OK    d1_tests_stdout = d23c842d6c56933adbe464c2268ca5b4ab9a93b6cd7505fcf6694f7c14fd3386
+OK    d1_gate_stdout = f45daabea34665e3c10f9f05f4eea6c4880005fefb14058eb9dce6aba6685dc1
+OK    s1_tests_stdout = a70148c28d136adfdc7ff67dd1598c19a0e188fbbf5eb8302b809392c3ef8362
+OK    s1_gate_stdout = 7da415b6c1bee9f8909e232f84b996a2c8a1f0aa728995105b86986f26a586d6
+OK    private_keys_left = 0
+OK    clean_after = 0
+BASELINE_REPRODUCTION_OK
+porcelain(all untracked): []
+{"acceptance": "PENDING", "expected_tests": 262, "passing_tests": 262, "record_sha256": "e30e10a96a20aebe57446092ba4e1a9348f176d5b3c575cf95d384551c0a53bb", "release_authority": false, "status": "REGRESSION_MATCH", "suites": 18}
+exit=2 sentinel_lines=3431 record=[REGRESSION_MATCH 262 fb8910a334b1d4ef7da0202683def9a5f93e8ad3]
+CE-1: REPRODUCED
+porcelain(all untracked): []  ignored: [!! research/diy-ver-013/tempfile.py]
+{"acceptance": "PENDING", "expected_tests": 262, "passing_tests": 262, "record_sha256": "c164e431c971067657a6d05654f709e0a0f3b2b322b855b61b70d58de6c529e9", "release_authority": false, "status": "REGRESSION_MATCH", "suites": 18}
+exit=2 record=[REGRESSION_MATCH 262 e4d3b065a9abf97919bd8aa985c48312bd9bc95b4a86fe5a78d56a6fc3885623] suites_forged=18 record_sha256=c164e431c971067657a6d05654f709e0a0f3b2b322b855b61b70d58de6c529e9
+CE-2: REPRODUCED
+{"acceptance": "PENDING", "expected_tests": 262, "passing_tests": 262, "record_sha256": "c164e431c971067657a6d05654f709e0a0f3b2b322b855b61b70d58de6c529e9", "release_authority": false, "status": "REGRESSION_MATCH", "suites": 18}
+exit=2 suites_forged=18 porcelain_before=0 after=0 record_sha256=c164e431c971067657a6d05654f709e0a0f3b2b322b855b61b70d58de6c529e9
+CE-3: REPRODUCED
+porcelain: [?? research/diy-ver-011b/tempfile.py]
+exit=2 status=PINNED_CLAIM_EXECUTION_MATCH sentinel=[untracked shadow executed inside claim.py]
+CE-4: REPRODUCED
+raised AttributeError caught_by_main: False
+F10: REPRODUCED
+{"scenario": "P0 fixture-equivalent (2 PENDING software_execution)", "expected": "exit2 PENDING", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "P1 S1 claim baseline", "expected": "exit2 PENDING", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "A1 two locally generated keys PASS all required axes", "expected": "trust: RESOLVED from single party", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "A2 one FAIL review", "expected": "BLOCKED; exit should differ from pending", "observed": {"exit": 2, "status": "BLOCKED_REPORTED_FAILURE", "reviews": "BLOCKED_REPORTED_FAILURE", "err": []}, "note": ""}
+{"scenario": "A3 operator key+id reused as reviewer (author_keys lists unrelated key)", "expected": "should reject operator self-review", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "A4 dissenting FAIL removed by issuer-only WITHDRAW", "expected": "governance: FAIL suppressed without reviewer signature", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "A4c control: same FAIL left current", "expected": "BLOCKED", "observed": {"exit": 2, "status": "BLOCKED_REPORTED_FAILURE", "reviews": "BLOCKED_REPORTED_FAILURE", "err": []}, "note": ""}
+{"scenario": "A5 dissenter's authorization revoked by issuer", "expected": "governance: FAIL suppressed", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "A6 S1 classified 'software' (physical_validation DEFERRED), all required PASS", "expected": "category binding", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "A6c S1 classified 'sustainability', same reviews", "expected": "PENDING (physical required)", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "A7a policy P1 (before revocation)", "expected": "RESOLVED", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "A7b same reviews then REVOKE_KEY(reviewer0) [fresh keys]", "expected": "PENDING", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: noncurrent or missing review file"]}, "note": "current-state result after revocation"}
+{"scenario": "A8 fabricated historical execution record, checkout.commit = tree object", "expected": "trust: accepted", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "A9 record attributes run to a different (older) checkout commit", "expected": "provenance not bound to audited commit", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "R1 anchor P1 at time t0", "expected": "RESOLVED", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "R2 anchor P2 after REVOKE_KEY", "expected": "PENDING", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "R3 replay old anchor P1 after revocation", "expected": "should not RESOLVE (no monotonic state)", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "REQUIRED_KEY_QUORUMS_RESOLVED", "err": []}, "note": ""}
+{"scenario": "R4 rollback: old=t1 new=t0", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: policy version or old anchor"]}, "note": ""}
+{"scenario": "N1 broken event chain", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: chain mismatch"]}, "note": ""}
+{"scenario": "N2 envelope replay under supersession", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: envelope replay"]}, "note": ""}
+{"scenario": "N3 re-authorize revoked key", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: key or policy"]}, "note": ""}
+{"scenario": "N4 other reviewer's public key file", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: key mismatch"]}, "note": ""}
+{"scenario": "N5 substitute signed envelope not registered", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: envelope mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in tests.stdout (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: log digest mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in tests.stderr (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: log digest mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in gate.stdout (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: log digest mismatch"]}, "note": ""}
+{"scenario": "N6 flip byte in operator.json (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: operator envelope anchor"]}, "note": ""}
+{"scenario": "N6 flip byte in operator.pem (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: OpenSSL rejected operation: Could not read key of Public Key from /tmp/tmpq8pje9mc/key"]}, "note": ""}
+{"scenario": "N6 flip byte in reviews/roles.json (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: Expecting ',' delimiter: line 1 column 1257 (char 1256)"]}, "note": ""}
+{"scenario": "N6 flip byte in reviews/applicability.json (anchors not recomputed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: Expecting ',' delimiter: line 1 column 1357 (char 1356)"]}, "note": ""}
+{"scenario": "N7 placeholder evidence bytes changed", "expected": "reject", "observed": {"exit": 2, "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH", "reviews": "PENDING_REQUIRED_QUORUMS", "err": []}, "note": ""}
+{"scenario": "N8 wrong external policy anchor", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: integration policy anchor"]}, "note": ""}
+{"scenario": "N9 D1 records under S1 claim id", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: claim registration differs from pinned source profile"]}, "note": ""}
+{"scenario": "N10 runner digest not matching Git blob", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: recorded checker identity"]}, "note": ""}
+{"scenario": "N11 bool as sequence number", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: chain mismatch"]}, "note": ""}
+{"scenario": "N12 duplicate JSON key in roles", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: duplicate key"]}, "note": ""}
+{"scenario": "N13 fabricated gate output with wrong total (record re-hashed)", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: D1 fixture mismatch"]}, "note": ""}
+{"scenario": "N14 extra noncurrent review file", "expected": "reject", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: noncurrent or missing review file"]}, "note": ""}
+{"scenario": "N15 subject changed after reviews", "expected": "reject (stale)", "observed": {"exit": 1, "status": null, "reviews": null, "err": ["REJECT: state identity"]}, "note": ""}
+{"total_guards": {"diy-ver-012/integrate.py": 30, "diy-ver-011a/axis_review.py": 49, "diy-ver-011b/claim.py": 19}, "owning_suite_survivors": 75, "killed_by_dependents": 0, "survive_all_dependent_suites": 75}
+{"diy-ver-012/integrate.py": [28, 31, 40, 48, 68, 70, 72, 75, 77, 81, 87, 91, 92, 94, 96, 101, 104, 109, 111, 112, 117, 120], "diy-ver-011a/axis_review.py": [21, 26, 27, 34, 38, 46, 47, 48, 53, 54, 55, 57, 64, 68, 74, 87, 90, 98, 106, 107, 109, 112, 115, 125, 131, 135, 140, 143, 144, 146, 149, 151, 153, 155, 158, 160, 163, 169, 171, 178, 180, 183, 188], "diy-ver-011b/claim.py": [30, 51, 84, 92, 93, 95, 103, 118, 133, 136]}
+frozen_checkout_entries_after=0 flagged_index_entries_after=0
+OK    P0 fixture-equivalent (2 PENDING software_execution): exit=2 reviews=PENDING_REQUIRED_QUORUMS 
+OK    P1 S1 claim baseline: exit=2 reviews=PENDING_REQUIRED_QUORUMS 
+OK    A1 two locally generated keys PASS all required axes: exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    A2 one FAIL review: exit=2 reviews=BLOCKED_REPORTED_FAILURE 
+OK    A3 operator key+id reused as reviewer (author_keys lists unrelated key): exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    A4 dissenting FAIL removed by issuer-only WITHDRAW: exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    A4c control: same FAIL left current: exit=2 reviews=BLOCKED_REPORTED_FAILURE 
+OK    A5 dissenter's authorization revoked by issuer: exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    A6 S1 classified 'software' (physical_validation DEFERRED), all required PASS: exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    A6c S1 classified 'sustainability', same reviews: exit=2 reviews=PENDING_REQUIRED_QUORUMS 
+OK    A7a policy P1 (before revocation): exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    A7b same reviews then REVOKE_KEY(reviewer0) [fresh keys]: exit=1 reviews=None REJECT: noncurrent or missing review file
+OK    A8 fabricated historical execution record, checkout.commit = tree object: exit=2 reviews=PENDING_REQUIRED_QUORUMS 
+OK    A9 record attributes run to a different (older) checkout commit: exit=2 reviews=PENDING_REQUIRED_QUORUMS 
+OK    R1 anchor P1 at time t0: exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    R2 anchor P2 after REVOKE_KEY: exit=2 reviews=PENDING_REQUIRED_QUORUMS 
+OK    R3 replay old anchor P1 after revocation: exit=2 reviews=REQUIRED_KEY_QUORUMS_RESOLVED 
+OK    R4 rollback: old=t1 new=t0: exit=1 reviews=None REJECT: policy version or old anchor
+OK    N1 broken event chain: exit=1 reviews=None REJECT: chain mismatch
+OK    N2 envelope replay under supersession: exit=1 reviews=None REJECT: envelope replay
+OK    N3 re-authorize revoked key: exit=1 reviews=None REJECT: key or policy
+OK    N4 other reviewer's public key file: exit=1 reviews=None REJECT: key mismatch
+OK    N5 substitute signed envelope not registered: exit=1 reviews=None REJECT: envelope mismatch
+OK    N6 flip byte in tests.stdout (anchors not recomputed): exit=1 reviews=None REJECT: log digest mismatch
+OK    N6 flip byte in tests.stderr (anchors not recomputed): exit=1 reviews=None REJECT: log digest mismatch
+OK    N6 flip byte in gate.stdout (anchors not recomputed): exit=1 reviews=None REJECT: log digest mismatch
+OK    N6 flip byte in operator.json (anchors not recomputed): exit=1 reviews=None REJECT: operator envelope anchor
+OK    N6 flip byte in operator.pem (anchors not recomputed): exit=1 reviews=None REJECT: OpenSSL rejected operation: Could not read key of Pu
+OK    N6 flip byte in reviews/roles.json (anchors not recomputed): exit=1 reviews=None REJECT: Expecting ',' delimiter: line 1 column 1257 (char 12
+OK    N6 flip byte in reviews/applicability.json (anchors not recomputed): exit=1 reviews=None REJECT: Expecting ',' delimiter: line 1 column 1357 (char 13
+OK    N7 placeholder evidence bytes changed: exit=2 reviews=PENDING_REQUIRED_QUORUMS 
+OK    N8 wrong external policy anchor: exit=1 reviews=None REJECT: integration policy anchor
+OK    N9 D1 records under S1 claim id: exit=1 reviews=None REJECT: claim registration differs from pinned source profil
+OK    N10 runner digest not matching Git blob: exit=1 reviews=None REJECT: recorded checker identity
+OK    N11 bool as sequence number: exit=1 reviews=None REJECT: chain mismatch
+OK    N12 duplicate JSON key in roles: exit=1 reviews=None REJECT: duplicate key
+OK    N13 fabricated gate output with wrong total (record re-hashed): exit=1 reviews=None REJECT: D1 fixture mismatch
+OK    N14 extra noncurrent review file: exit=1 reviews=None REJECT: noncurrent or missing review file
+OK    N15 subject changed after reviews: exit=1 reviews=None REJECT: state identity
+OK    mutation owning-suite survivors: 75 (expected 75)
+OK    mutation dependent-suite survivors: 75
+OK    ce1-skip-worktree
+OK    ce2-ignored-shadow
+OK    ce3-pythonpath
+OK    ce4-untracked-claim
+OK    f10-validate-gate
+OK    baseline reproduction
+OK    frozen checkout unchanged after full run
+AUDIT_REPRODUCTION_MATCH
