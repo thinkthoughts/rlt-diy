@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-011a-VPS-001",
+  "kind": "operator_reported_execution",
+  "candidate_reference": "c457d8a665d3f0da04d9f89c2a6a4803d6015051",
+  "observed_checkout": null,
+  "tests": {
+    "run": 17,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": "1.468"
+  },
+  "limitations": [
+    "Only unittest summary supplied.",
+    "Synthetic evidence.",
+    "Independent acceptance pending."
+  ]
+}
