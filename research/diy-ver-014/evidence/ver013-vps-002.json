@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-013-VPS-002",
+  "kind": "operator_reported_regression",
+  "candidate": {
+    "repository": "https://github.com/thinkthoughts/rlt-diy",
+    "commit": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3",
+    "tree": "29d6a6cd1dffd23ba92b1258924b7a1a92c2a261"
+  },
+  "github_identity_match": true,
+  "reported_command": "python3 -B research/diy-ver-013/regression.py . /tmp/diy-ver013-regression",
+  "suites": [
+    {
+      "suite": "d1",
+      "expected": 11,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "s1",
+      "expected": 12,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-002",
+      "expected": 16,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-003",
+      "expected": 15,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-004",
+      "expected": 17,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-005",
+      "expected": 15,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-006",
+      "expected": 15,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-007",
+      "expected": 19,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-008",
+      "expected": 14,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-009",
+      "expected": 16,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-010a",
+      "expected": 9,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-010b",
+      "expected": 19,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-010c",
+      "expected": 17,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-011",
+      "expected": 14,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-011a",
+      "expected": 17,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-011b",
+      "expected": 15,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-012",
+      "expected": 15,
+      "reported_status": "PASS"
+    },
+    {
+      "suite": "ver-012a",
+      "expected": 6,
+      "reported_status": "PASS"
+    }
+  ],
+  "expected_tests": 262,
+  "passing_tests": 262,
+  "suite_count": 18,
+  "status": "REGRESSION_MATCH",
+  "exit": 2,
+  "record_sha256": "855cb95b4396acd41ae571d9ef712d4162c7adec8c6d13e445cedb86b8da3461",
+  "reported_sha256sum_match": true,
+  "reported_clean_checkout_after": true,
+  "acceptance": "PENDING",
+  "release_authority": false,
+  "limitations": [
+    "Summary and sha256sum supplied by operator; raw regression.json and raw logs not independently retrieved or hashed.",
+    "No independent audit, human operator authentication, semantic or physical validation."
+  ]
+}

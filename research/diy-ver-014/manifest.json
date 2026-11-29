@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "AUDIT_PENDING",
+  "implementation": {
+    "commit": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3",
+    "tree": "29d6a6cd1dffd23ba92b1258924b7a1a92c2a261",
+    "branch": "diy-ver-013"
+  },
+  "source_pins": {
+    "D1": "8c1eff6df4dcdec7007449e6b8704de12b4d9f66",
+    "S1": "5099cf7cabb073fb6fb60a2e086f78087aa366f7",
+    "regression_baseline": "ae6a31bf64355db031927910f22c2ee4885b3da7"
+  },
+  "reported_evidence": {
+    "package_anchor_sha256": "c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b",
+    "regression_sha256": "855cb95b4396acd41ae571d9ef712d4162c7adec8c6d13e445cedb86b8da3461",
+    "D1_integrated_sha256": "f765c6d36a8fa65314631e4c3cd73808f73aeb91bb7205cb3950a85bdfbd15ee",
+    "S1_integrated_sha256": "e8f1a5d20fc5f8623f03944359e02c851057621281a92d64b38ac0db13a30984"
+  },
+  "records": [
+    {
+      "path": "research/diy-ver-013/evidence/preflight-vps-001.json",
+      "ref": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3"
+    },
+    {
+      "path": "research/diy-ver-013/evidence/ver012a-vps-001.json",
+      "ref": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3"
+    },
+    {
+      "path": "research/diy-ver-012/evidence/ver011b-vps-001.json",
+      "ref": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3"
+    },
+    {
+      "path": "research/diy-ver-014/evidence/ver013-vps-002.json",
+      "ref": "this audit-preparation commit"
+    }
+  ],
+  "acceptance": "PENDING",
+  "release_authority": false
+}
