@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-010a-VPS-001",
+  "kind": "operator_reported_execution",
+  "checkout": {
+    "commit": "396993f601ef2a0f173d86fe07613780a56dddae",
+    "tree": "2f8aa491a43899dd75983ce4e79a52c7b8ab39cb"
+  },
+  "github_identity_match": true,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "git": "git version 2.34.1",
+  "runner_sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880",
+  "invariant": {
+    "status": "PINNED_SOURCE_AND_INTEGRITY_MATCH",
+    "anchor_sha256": "c5dfd2a937b520ae1d0e692568eb3e8539ecbc2434612c72f8d2b319d2b9d74b",
+    "payload_files": 18,
+    "package_files": 19,
+    "profile_sources": [
+      "14541fdc1377c31982d96d7f226a101b1fa25ba9",
+      "5099cf7cabb073fb6fb60a2e086f78087aa366f7",
+      "8c1eff6df4dcdec7007449e6b8704de12b4d9f66"
+    ]
+  },
+  "tests": [
+    {
+      "scope": "wrapper",
+      "run": 9,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": "0.006"
+    },
+    {
+      "scope": "d1",
+      "run": 11,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": "0.005",
+      "returncode": 0,
+      "log_sha256": "c4362e26ecd51e4296da40aecfd1187b842b60c75c21675a9002e7389ba13061"
+    },
+    {
+      "scope": "s1",
+      "run": 12,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": "0.005",
+      "returncode": 0,
+      "log_sha256": "6abdca7023f986a25a2b95a6adb6f1e07a49a20e7a9a35038fbe33679948fdde"
+    }
+  ],
+  "reproduction_exit": 2,
+  "status": "TEST_EXECUTION_PASS",
+  "acceptance": "PENDING",
+  "limitations": [
+    "Operator reported output; raw logs and package not independently obtained.",
+    "No semantic or physical validation.",
+    "S1 repeated tests not counted as new distinct methods."
+  ]
+}
