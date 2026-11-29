@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_integrated_reproduction",
+  "checkout": {
+    "commit": "ae6a31bf64355db031927910f22c2ee4885b3da7",
+    "tree": "7739e381373e93daacff83c49ea52c2ad8819ec3"
+  },
+  "github_identity_match": true,
+  "wrapper_tests": {
+    "run": 6,
+    "failures": 0,
+    "elapsed_seconds": "0.031"
+  },
+  "claims": [
+    {
+      "claim_id": "DIY-D1-002",
+      "historical_execution_sha256": "6388ee5e35d49d29326ce35aa422513091fb60486deb677b39a950dff52865bd",
+      "fresh_execution_sha256": "eb6d7b512fd4b115ae327c984732b7881736a139207bdf4f5a8c23c058bb7339",
+      "result_sha256": "f765c6d36a8fa65314631e4c3cd73808f73aeb91bb7205cb3950a85bdfbd15ee"
+    },
+    {
+      "claim_id": "DIY-S1-002",
+      "historical_execution_sha256": "81a255459d6e6dd27a555cdca1270cf9cd228b14d5f38d950adf8afb8c6b55e9",
+      "fresh_execution_sha256": "a4f267bc8f86a3085ffcd87d4b4c7603adcc341ee3281fc02cbc31fb2e6d66e4",
+      "result_sha256": "e8f1a5d20fc5f8623f03944359e02c851057621281a92d64b38ac0db13a30984"
+    }
+  ],
+  "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+  "review_status": "PENDING_REQUIRED_QUORUMS",
+  "exit": 2,
+  "synthetic_keys": true,
+  "acceptance": "PENDING",
+  "release_authority": false,
+  "limitations": [
+    "Reported summaries and digests only; raw result files and logs not independently obtained.",
+    "Synthetic operator and review keys; no independent human authorization."
+  ]
+}
