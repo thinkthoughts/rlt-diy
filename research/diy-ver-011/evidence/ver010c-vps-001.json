@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-010c-VPS-001",
+  "kind": "operator_reported_execution",
+  "candidate_reference": "baf35f1e232855aeb1d838869cf9199890be45b8",
+  "observed_checkout": null,
+  "tests": {
+    "run": 17,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": "0.115"
+  },
+  "preflight": {
+    "status": "ENVIRONMENT_PREFLIGHT_PASS",
+    "exit": 2,
+    "ed25519_roundtrip": true,
+    "platform": "linux",
+    "python": {
+      "path": "/usr/bin/python3.10",
+      "sha256": "a2f33a6e006989270f4340528eb61f8f97366e00a5d1b602ac8672ea44fc56ae",
+      "version": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]"
+    },
+    "tools": {
+      "git": {
+        "path": "/usr/bin/git",
+        "sha256": "07997209f4513fdee3e1eb151b1c37d56cfe37f9915d331ec37d688c6b9d3ce9",
+        "version": "git version 2.34.1"
+      },
+      "openssl": {
+        "path": "/usr/bin/openssl",
+        "sha256": "237c1db70a7d0cf34130a467d82823ab0e6d9d77ad5cf24358af6b7d7adef2de",
+        "version": "OpenSSL 3.0.2 15 Mar 2022 (Library: OpenSSL 3.0.2 15 Mar 2022)"
+      }
+    },
+    "dependencies_fully_pinned": false,
+    "runtime_isolation_verified": false
+  },
+  "acceptance": "PENDING",
+  "limitations": [
+    "Operator reported transcript; executable hashes not independently recomputed.",
+    "Checkout identity not supplied."
+  ]
+}
