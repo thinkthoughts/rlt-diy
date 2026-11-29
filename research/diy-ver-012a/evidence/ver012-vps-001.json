@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-012-VPS-001",
+  "kind": "operator_reported_execution",
+  "candidate_reference": "3a0a71fc7007a55236f7bc6f480614037105ef81",
+  "observed_checkout": null,
+  "tests": {
+    "run": 15,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": "0.377"
+  },
+  "limitations": [
+    "Only unittest summary supplied.",
+    "Integrated evaluator not exercised by component suite."
+  ]
+}
