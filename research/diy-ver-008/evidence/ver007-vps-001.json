@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "record_id": "DIY-VER-007-VPS-001",
+  "kind": "operator_reported_execution",
+  "candidate_reference": "d712812735e8f9781bc33cc24a3401992c45b453",
+  "observed_checkout": null,
+  "python_version": null,
+  "tests": {
+    "run": 19,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": "0.024"
+  },
+  "limitations": [
+    "Only unittest summary supplied.",
+    "Exact checkout and interpreter identity not separately captured.",
+    "Independent acceptance pending."
+  ]
+}
