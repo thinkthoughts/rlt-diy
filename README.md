@@ -29,3 +29,7 @@ DSC-004 is an initial distributed scientific computing pilot at the intersection
 ## Common evidence records
 
 [DIY-VER-001](methodology/DIY-VER-001.md) extends independent acceptance with a proposed machine-readable evidence register for D1 and S1. Both candidates remain unmerged; full acceptance pending.
+
+## Supported verification execution (migration candidate)
+
+Use [the VER-015h entrypoint](research/diy-ver-015h/README.md) for new regression, claim, fixture and provenance executions. Historical scripts are preserved for pinned reproduction; direct invocation is not the supported route for new evidence. Release remains HOLD.

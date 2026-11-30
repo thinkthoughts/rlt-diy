@@ -1,0 +1,16 @@
+{
+  "kind": "operator_reported_comparative_execution",
+  "commit": "d2aa93a837224b468d94e3eaecb6507a923bccf8",
+  "tree": "3ce27e687edfccb3f5dda2e00c666a942b0b6bc0",
+  "tests": 10,
+  "stages": 3,
+  "guard_count": 56,
+  "classifications": 168,
+  "status": "COMPARATIVE_RECORDS_MATCH",
+  "record_sha256": "512b8ea12e5d9403966493db35dcecaea67a7516a78e4a66dc3fe8780668139a",
+  "reported_digest_match": true,
+  "reported_clean_checkout": true,
+  "independent_review": false,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
