@@ -1,0 +1,11 @@
+{
+  "commit": "d3779644cf0bd4ae2a9b223e667a5eb93be0399a",
+  "tree": "dd5ad5318c91e9602556dd8c1cc8cc9218fed54a",
+  "record_sha256": "b0aca8048cf6c63511c412028d54da91b4f3b667be8080f11a3de7e3dc1f3e7e",
+  "controls": 18,
+  "passed": 18,
+  "status": "POLICY_EVIDENCE_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
