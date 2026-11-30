@@ -1,0 +1,123 @@
+[
+  {
+    "id": "016",
+    "commit": "70bb7327a0a3b728ab9c2c27a57bfc8843ca55c5",
+    "tree": "70f47478a08dc2a9fb975ded87f6b13f757a3a28",
+    "sha256": "77a35a6a53552830261fced4162ac402ab5246130214f0ab50ce9b180c140d26",
+    "status": "DECISION_EXIT_CONTROLS_MATCH",
+    "controls": 6,
+    "tests": 12,
+    "path": "diy-ver016-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "016a",
+    "commit": "573fe1ce789e26b3abfa5e6659622fb576912525",
+    "tree": "15a54e7f070c686b35478069b7e6234ab733c2a1",
+    "sha256": "d086d055a8fdf6c0b5d83b28ccfaf44a87b4c5e8a44758453e3c6ba510a9ac03",
+    "status": "DISSENT_CONTROLS_MATCH",
+    "controls": 16,
+    "tests": 10,
+    "path": "diy-ver016a-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "016b",
+    "commit": "9f559ae3f6b77c570dcf7834f71bfcba64efad21",
+    "tree": "65924dce3d8a16c7d7f2996b856533ecf8f7499d",
+    "sha256": "98a287ad011d0f8063cc6e108bd44e0f66aefa1b4557d41b4b51c75fcbea28ff",
+    "status": "OPERATOR_SEPARATION_CONTROLS_MATCH",
+    "controls": 8,
+    "tests": 8,
+    "path": "diy-ver016b-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "016c",
+    "commit": "cacbb2f8d4c324b6740e74e38dec4ec3b544e769",
+    "tree": "55e0d7898bdb1abd392194d3dbeb65c60fb8af05",
+    "sha256": "c99130c33f6f03e7b6cb0cc8bc3d4bec7d26815186a4ada6b2ea117e8ddc8b98",
+    "status": "CLAIM_CATEGORY_CONTROLS_MATCH",
+    "controls": 8,
+    "tests": 7,
+    "path": "diy-ver016c-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "016d",
+    "commit": "d00706b6c6231db9ba818bf435f8061945d87c2c",
+    "tree": "2d84d0a22f304971c8533acd12a91bf02592a47f",
+    "sha256": "0ad39726a9a1e63dd64ae4ff48f4fc45e6871c6077a488b28b4a3a7d74463025",
+    "status": "CURRENT_REFERENCE_CONTROLS_MATCH",
+    "controls": 18,
+    "tests": 10,
+    "path": "diy-ver016d-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "017",
+    "commit": "3cc317db51d48fd176fd95c27f4a73e3e827ecb7",
+    "tree": "a79be7ba61ba1d9b3e8b009eb3705f7b47f8accc",
+    "sha256": "97a1aafc8eaee063a944fe23f1b81074367fe5c7461892729b4d6887c5c2fdbe",
+    "status": "HISTORICAL_CHECKER_CONTROLS_MATCH",
+    "controls": 7,
+    "tests": 7,
+    "path": "diy-ver017-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "017a",
+    "commit": "d3779644cf0bd4ae2a9b223e667a5eb93be0399a",
+    "tree": "dd5ad5318c91e9602556dd8c1cc8cc9218fed54a",
+    "sha256": "b0aca8048cf6c63511c412028d54da91b4f3b667be8080f11a3de7e3dc1f3e7e",
+    "status": "POLICY_EVIDENCE_CONTROLS_MATCH",
+    "controls": 18,
+    "tests": 6,
+    "path": "diy-ver017a-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "017b",
+    "commit": "50871ae10180d773d5ca6b4417099ff728a2ce42",
+    "tree": "784ed9e00a1a0cf8c7ce58703170e16f7ab5a9f0",
+    "sha256": "67ae5e221e5083640cc1527b99f34e95927aafd8f3caad9e635d608331507ca7",
+    "status": "SUSTAINABILITY_GATE_CONTROLS_MATCH",
+    "controls": 15,
+    "tests": 8,
+    "path": "diy-ver017b-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "017c",
+    "commit": "151a4b71fd564d10efc5a9e139a1bd88d165d5c6",
+    "tree": "61b17c3e3fa658f8a394f7c2fc0970ceb857fe72",
+    "sha256": "5022ecca090eb4d4ced8fbdba83d5999b5288503156b8836585af7a5434ae923",
+    "status": "EXTERNAL_ANCHOR_CONTROLS_MATCH",
+    "controls": 5,
+    "tests": 6,
+    "path": "diy-ver017c-controls/controls.json",
+    "evaluator": "diy-ver-017c"
+  },
+  {
+    "id": "017d",
+    "commit": "e87d33d3ce0f904f8d181b1710c813a41795f8fa",
+    "tree": "023fe8cc49582af1e81223a47db88eb4722d635a",
+    "sha256": "0fb8f1986cafdad211bb1fdd08431a46c59eb1b705c5e431d0ef7ab8d6ca7af3",
+    "status": "VOCABULARY_CONTROLS_MATCH",
+    "controls": 14,
+    "tests": 10,
+    "path": "diy-ver017d-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  },
+  {
+    "id": "017e",
+    "commit": "6dd15e8389f78c1a05494a841ac12da7b4edc00b",
+    "tree": "60a9ad4b6297e48e7f81457fe97a30e9339240eb",
+    "sha256": "0ce5b18e6377bd95eeb0fa6cf3fb5a4dcab0f9e601827d60b0ac0b2437636756",
+    "status": "CREDENTIAL_BOUNDARY_CONTROLS_MATCH",
+    "controls": 12,
+    "tests": 8,
+    "path": "diy-ver017e-controls/controls.json",
+    "evaluator": "diy-ver-017e"
+  }
+]
