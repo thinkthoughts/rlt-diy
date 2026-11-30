@@ -33,6 +33,27 @@ def moved(old,new,line):
     reads=[n for n in ast.walk(new) if isinstance(n,ast.Assign) and dump(n)==dump(ast.parse('raw=read(h+".evidence")').body[0])]
     inv.need(len(reads)==1 and reads[0].lineno<line,"moved read correspondence")
     return nodes[0]
+def schema_guarded(old,new,tree):
+    # Locate the exact enclosing statement list, and require both immediate predecessors.
+    matches=[]
+    for n in ast.walk(tree):
+        for _,seq in ast.iter_fields(n):
+            if not isinstance(seq,list):continue
+            for i,stmt in enumerate(seq):
+                if isinstance(stmt,ast.Expr) and stmt.value is new:
+                    matches.append(seq[max(0,i-2):i])
+    expected=ast.parse('require(type(x.get("baseline")) is dict,"S1 baseline schema")\nrequire(type(x.get("candidate")) is dict,"S1 candidate schema")').body
+    inv.need(len(matches)==1 and [dump(n) for n in matches[0]]==[dump(n) for n in expected],"S1 preceding schema guards mismatch")
+    class Normalize(ast.NodeTransformer):
+        def __init__(self):self.keys=[]
+        def visit_Subscript(self,node):
+            if isinstance(node.value,ast.Name) and node.value.id=="x" and isinstance(node.slice,ast.Constant) and node.slice.value in ("baseline","candidate"):
+                self.keys.append(node.slice.value)
+                return ast.Call(func=ast.Attribute(value=ast.Name(id="x",ctx=ast.Load()),attr="get",ctx=ast.Load()),args=[copy.deepcopy(node.slice),ast.Dict(keys=[],values=[])],keywords=[])
+            return self.generic_visit(node)
+    normal=Normalize()
+    normalized=normal.visit(copy.deepcopy(new))
+    inv.need(sorted(normal.keys)==["baseline","candidate"] and dump(old)==dump(normalized),"S1 normalized predicate mismatch")
 def compare(repo,rows):
     inv.validate(repo,rows)
     cache={}
@@ -54,9 +75,11 @@ def compare(repo,rows):
                 normal=InlineReview(const);normalized=normal.visit(copy.deepcopy(new))
                 inv.need(normal.count==1 and dump(old)==dump(normalized),"normalized decision predicate mismatch")
                 status="CONSTANT_NORMALIZED_AST"
+            elif x["id"]=="M091":
+                schema_guarded(old,new,current);status="SCHEMA_GUARDED_AST"
             else:status="CHANGED_AST_REVIEW_REQUIRED"
         result.append(dict(id=x["id"],status=status,original_ast=dump(old),target_ast=dump(new)))
-    counts={s:sum(x["status"]==s for x in result) for s in ("EXACT_AST","CONSTANT_NORMALIZED_AST","RELOCATED_STRUCTURAL_MATCH","CHANGED_AST_REVIEW_REQUIRED")}
+    counts={s:sum(x["status"]==s for x in result) for s in ("EXACT_AST","CONSTANT_NORMALIZED_AST","RELOCATED_STRUCTURAL_MATCH","SCHEMA_GUARDED_AST","CHANGED_AST_REVIEW_REQUIRED")}
     return dict(schema_version=1,status="PREDICATE_CORRESPONDENCE_MATCH" if not counts["CHANGED_AST_REVIEW_REQUIRED"] else "PREDICATE_REVIEW_REQUIRED",counts=counts,original_mutations=len(result),rows=result,semantic_equivalence_verified=False,acceptance="PENDING",release_authority=False)
 def main():
     if len(sys.argv)!=4:return 64
