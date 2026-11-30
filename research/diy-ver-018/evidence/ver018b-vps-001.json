@@ -1,0 +1,15 @@
+{
+  "commit": "75d9341a9151f88a4f862239130d533fec3a0c4b",
+  "tree": "539c1ce46c267eeb3e49394bf65d27bd92f17e7f",
+  "record_sha256": "7b9410a115ccbf87fa4b1077c82e35d7ff57b666aa31c0bc46c42aa1e02e48cc",
+  "counts": {
+    "EXACT_AST": 95,
+    "CONSTANT_NORMALIZED_AST": 1,
+    "RELOCATED_STRUCTURAL_MATCH": 1,
+    "SCHEMA_GUARDED_AST": 1,
+    "CHANGED_AST_REVIEW_REQUIRED": 0
+  },
+  "status": "PREDICATE_CORRESPONDENCE_MATCH",
+  "acceptance": "PENDING",
+  "release_authority": false
+}
