@@ -1,0 +1,10 @@
+{
+  "commit": "50d3cbd781d890e822903ab168479598ef5dad86",
+  "inventory_sha256": "639299820edb883266e6fcdc293bcb04f1dbfb28d708e24097f220f879688c5d",
+  "original_mutations": 98,
+  "exact_line": 97,
+  "moved": 1,
+  "status": "ORIGINAL_MUTATION_INVENTORY_MATCH",
+  "acceptance": "PENDING",
+  "release_authority": false
+}
