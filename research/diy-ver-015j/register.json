@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_remediation_register",
+  "audit_commit": "48356e59e2a8128ed048608265ecf4cf612d096f",
+  "stages": [
+    {
+      "id": "015",
+      "commit": "3e42ebbc4fb4b112773523f919b462a84da6920b",
+      "tree": "d7bcc25682b931fc7709aa12d49f2df1418ea866"
+    },
+    {
+      "id": "015a",
+      "commit": "b6e82f59154a3ee2df42eab3a1065fb17cee97e7",
+      "tree": "75a2896acde07d6f2d2ddb38f20d12081f8a10b6"
+    },
+    {
+      "id": "015b",
+      "commit": "c4b218e51f2ea9b2d9eb598748bd3f0762361afe",
+      "tree": "9c747d20b4b77ca0cfb04d72c810df6b97fe9004"
+    },
+    {
+      "id": "015c",
+      "commit": "f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e",
+      "tree": "790279f802ff30a95ccf98d9f49e08d50bea9c51"
+    },
+    {
+      "id": "015d",
+      "commit": "9ea7953f42f86d17bea9ae1247261fbfa07458fe",
+      "tree": "2fdb75358d5dc8a0da0e9dc74854dd0a4b1ff96f"
+    },
+    {
+      "id": "015e",
+      "commit": "3470c26c499e8569c754a9b2785290c7f7f0911a",
+      "tree": "b38a3b13c1b894da4ac75192b9e6724c7fe9ab08"
+    },
+    {
+      "id": "015f",
+      "commit": "c2f0a3fd7d2d93d3837f414fe72e1e926a19dec4",
+      "tree": "43d6a1512f87d4a3d7c44ab3fd981a84f464e8b8"
+    },
+    {
+      "id": "015g",
+      "commit": "d2aa93a837224b468d94e3eaecb6507a923bccf8",
+      "tree": "3ce27e687edfccb3f5dda2e00c666a942b0b6bc0"
+    },
+    {
+      "id": "015h",
+      "commit": "a8107151e9edeeeca8dd8fb0a5f83807d3934010",
+      "tree": "cdda36a88cfe6a6d9f3d32961feddc7bcf539aad"
+    },
+    {
+      "id": "015i",
+      "commit": "d0b1e75794e88286e47858a3d486c9c98b2d1c58",
+      "tree": "4a8adfe4b26390d17faaad9de595dbb93c7ae54d"
+    },
+    {
+      "id": "015i-initial",
+      "commit": "8160589499500808060d48355d4f75732f672521",
+      "tree": "8bc47ffc5c148eaf4190730f60a869146577c97a"
+    }
+  ],
+  "records": [
+    {
+      "id": "isolation-regression",
+      "stage": "015",
+      "path": "diy-ver015-regression/isolation.json",
+      "sha256": "fdaa3f78bea7d66a3ca836df562d2688e9dc9e049fa529ac15b2b76aa9838516",
+      "verdict": "isolated_frozen_execution"
+    },
+    {
+      "id": "isolation-controls",
+      "stage": "015a",
+      "path": "diy-ver015a-controls/controls.json",
+      "sha256": "239af1cd0c29c855383f918ffe5f8b8f71834a595a564e9ab89ebbe2f2185e9d",
+      "verdict": "EXECUTION_BOUNDARY_CONTROLS_MATCH"
+    },
+    {
+      "id": "d1-isolation",
+      "stage": "015b",
+      "path": "diy-ver015b-d1/isolation.json",
+      "sha256": "10569b187accd73153595960af6623bae01074e6ef154bd17a2213fd07f4267a",
+      "verdict": "isolated_frozen_execution"
+    },
+    {
+      "id": "s1-isolation",
+      "stage": "015b",
+      "path": "diy-ver015b-s1/isolation.json",
+      "sha256": "df583caeb82b548915d6a413cad6755a9fd4228a91dbf86cdb430a53272841fc",
+      "verdict": "isolated_frozen_execution"
+    },
+    {
+      "id": "d1-fixture-isolation",
+      "stage": "015b",
+      "path": "diy-ver015b-d1-fixture/isolation.json",
+      "sha256": "62a102197a727acbd0839b8086214b713fc1fd683c8b813d8187c1fdb651202a",
+      "verdict": "isolated_frozen_execution"
+    },
+    {
+      "id": "s1-fixture-isolation",
+      "stage": "015b",
+      "path": "diy-ver015b-s1-fixture/isolation.json",
+      "sha256": "61944e6cf9dada82d0fbd95bcaca5d2be19d3f23fbc606aa58391fb020534876",
+      "verdict": "isolated_frozen_execution"
+    },
+    {
+      "id": "exact-provenance",
+      "stage": "015c",
+      "path": "diy-ver015c-provenance2/provenance.json",
+      "sha256": "161a8e455f8c0833896931e2f94d0b4d5a73822714cb4ee77b9fcfa2fd28430d",
+      "verdict": "EXACT_TEST_INVENTORY_MATCH"
+    },
+    {
+      "id": "mutation-initial",
+      "stage": "015d",
+      "path": "diy-ver015d-mutation/mutation.json",
+      "sha256": "ad9aa065cb507c0a7d1f9f672c4df5ac2fb8d0f8bf45102810d3ecd116f9e261",
+      "verdict": "MUTATION_ANALYSIS_INCONCLUSIVE"
+    },
+    {
+      "id": "mutation-expanded",
+      "stage": "015e",
+      "path": "diy-ver015e-mutation/mutation.json",
+      "sha256": "237818b3a7897c3cbf4d66c960500726b5848f9d5d7572dbfd1ee04eb0d4325d",
+      "verdict": "MUTATION_ANALYSIS_COMPLETE"
+    },
+    {
+      "id": "mutation-final",
+      "stage": "015f",
+      "path": "diy-ver015f-mutation/mutation.json",
+      "sha256": "51c71d360311a52fd5bb782ac4510b694f34f715a0a29b28f23d8c772c8754c0",
+      "verdict": "MUTATION_ANALYSIS_COMPLETE"
+    },
+    {
+      "id": "comparative",
+      "stage": "015g",
+      "path": "diy-ver015g-comparison.json",
+      "sha256": "512b8ea12e5d9403966493db35dcecaea67a7516a78e4a66dc3fe8780668139a",
+      "verdict": "COMPARATIVE_RECORDS_MATCH"
+    },
+    {
+      "id": "supported-provenance",
+      "stage": "015h",
+      "path": "diy-ver015h-provenance2/entrypoint.json",
+      "sha256": "3e322e2f37f2fb5f4c778f50259ca60c7b8103bc7e0b53f8092fcd3bed4fd1cf",
+      "verdict": "SUPPORTED_EXECUTION_MATCH"
+    },
+    {
+      "id": "supported-regression",
+      "stage": "015h",
+      "path": "diy-ver015h-regression/entrypoint.json",
+      "sha256": "160f7c09741dbd11f13315cc2c105797c31d1194eebca9f97f7d9d8f39c0a874",
+      "verdict": "SUPPORTED_EXECUTION_MATCH"
+    },
+    {
+      "id": "supported-d1",
+      "stage": "015h",
+      "path": "diy-ver015h-d1/entrypoint.json",
+      "sha256": "3102c29553087716fbec0a8bb297e96559d73d123bb183488a6e368ae9e189f1",
+      "verdict": "SUPPORTED_EXECUTION_MATCH"
+    },
+    {
+      "id": "supported-s1",
+      "stage": "015h",
+      "path": "diy-ver015h-s1/entrypoint.json",
+      "sha256": "58d37567f07f6392cfc68da9bd4e13513c345888547a2b673220e9a48c376e0f",
+      "verdict": "SUPPORTED_EXECUTION_MATCH"
+    },
+    {
+      "id": "supported-d1-fixture",
+      "stage": "015h",
+      "path": "diy-ver015h-d1-fixture/entrypoint.json",
+      "sha256": "991d7391ef1720ea315d3fffa7f87f46b27f1a32cff740a97d6f3ca049e1ccdb",
+      "verdict": "SUPPORTED_EXECUTION_MATCH"
+    },
+    {
+      "id": "supported-s1-fixture",
+      "stage": "015h",
+      "path": "diy-ver015h-s1-fixture/entrypoint.json",
+      "sha256": "5f1603b35fb416141dfe53ed7ca801de8952756298767ead1d886176d373f1c4",
+      "verdict": "SUPPORTED_EXECUTION_MATCH"
+    },
+    {
+      "id": "supported-controls-initial",
+      "stage": "015i-initial",
+      "path": "diy-ver015i-controls/controls.json",
+      "sha256": "9673dcc01ec2ff4a86239a48013e5b6e01fffa7fba2f7764677ad618762b82fb",
+      "verdict": "CONTROLS_FAIL"
+    },
+    {
+      "id": "supported-controls-final",
+      "stage": "015i",
+      "path": "diy-ver015i-controls2/controls.json",
+      "sha256": "c55c3a6deb19ff66297f4bfc6d4bfb2a70c8c2ca299204a31aeb12a8d562801f",
+      "verdict": "SUPPORTED_ENTRYPOINT_CONTROLS_MATCH"
+    }
+  ],
+  "findings": {
+    "F1": "PARTIAL_REMEDIATION_REVIEW_PENDING",
+    "F11": "PARTIAL_REMEDIATION_REVIEW_PENDING"
+  },
+  "acceptance": "PENDING",
+  "release_authority": false
+}
