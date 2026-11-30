@@ -1,0 +1,12 @@
+{
+  "commit": "5d997032662834522f56281d7180a6e9facf0c69",
+  "tree": "92b939209bf975d313097b337195ad3771a83d44",
+  "record_sha256": "3a4bcb0d6043b8dbd01798a8d08ff795ea5dac13507712a1224cbe571ed87073",
+  "controls": 56,
+  "passed": 56,
+  "historical_records": 5,
+  "status": "CUMULATIVE_DECISION_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}

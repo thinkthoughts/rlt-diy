@@ -1,0 +1,6 @@
+# DIY-VER-017 — F8 historical checker identity
+
+Integration policy now requires checker_commit equal to the frozen audited VER-013 implementation fb8910a334b1d4ef7da0202683def9a5f93e8ad3. Historical checkout must be a Git commit object, exact approved commit, and exact registered tree. Git type/tree checks use controlled no-replacement Git from VER-015b. Existing runner digest check remains. Fresh execution still uses existing claim runner; this is not a proof that the historical execution happened. The runtime string can be fabricated even with correct commit identity; an explicit control demonstrates this residual limitation. Policy schema version remains 1 with mandatory additional field in this candidate, historical policies require migration. F1/F11 authentication and provenance limitations persist. No release authority. Candidate standalone axis unchanged. Prior files unchanged.
+
+Stage A: python3 -B -m unittest discover -s research/diy-ver-017 -v (7 tests).
+Stage B: python3 -I -S -B research/diy-ver-017/controls.py EXPECTED_COMMIT NEW_OUTPUT PACKAGE COMMITMENT D1_REG D1_EXEC. Seven controls including original A8/A9, wrong policy, wrong tree and residual fabricated runtime. Expected HISTORICAL_CHECKER_CONTROLS_MATCH exit 2. Release HOLD.
