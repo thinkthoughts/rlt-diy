@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_isolated_claim_and_fixture_runs",
+  "commit": "c4b218e51f2ea9b2d9eb598748bd3f0762361afe",
+  "tree": "9c747d20b4b77ca0cfb04d72c810df6b97fe9004",
+  "component_tests": 3,
+  "component_seconds": "0.007",
+  "d1": {
+    "execution": "6f3ca69fa766d0cb5f54bdeb6bfcc9e3c6a33bac4c5a1007e3cb1129f1b8004f",
+    "isolation": "10569b187accd73153595960af6623bae01074e6ef154bd17a2213fd07f4267a",
+    "result": "03b17a7a1c3e541f8585608571c674cc988678545d1dbcf3fb2467c27eae80f1",
+    "fixture_isolation": "62a102197a727acbd0839b8086214b713fc1fd683c8b813d8187c1fdb651202a",
+    "fresh": "472c17619190be4727d57114ac1ae1338b7b3538c75ab8f24cb6e89ed1ed3774"
+  },
+  "s1": {
+    "execution": "de6283c5eed0e7cb4d196982504b4fafdba8d3862e0b245282c7f2112cc7e56f",
+    "isolation": "df583caeb82b548915d6a413cad6755a9fd4228a91dbf86cdb430a53272841fc",
+    "result": "1e332b36740c45a34733962aa590daf32a8d9ecbf19f1122f9a175e3fd208d82",
+    "fixture_isolation": "61944e6cf9dada82d0fbd95bcaca5d2be19d3f23fbc606aa58391fb020534876",
+    "fresh": "5957bc0bb59a906e04cab20a6cb3ada8a2c8df73428677a09120ff86a035d29f"
+  },
+  "reported_digest_matches": 10,
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false,
+  "limitations": [
+    "Raw records not independently inspected."
+  ]
+}
