@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported",
+  "commit": "3470c26c499e8569c754a9b2785290c7f7f0911a",
+  "tree": "b38a3b13c1b894da4ac75192b9e6724c7fe9ab08",
+  "baseline_tests": 66,
+  "counts": {
+    "DETECTED": 46,
+    "SURVIVED": 10,
+    "INCONCLUSIVE": 0
+  },
+  "surviving": [
+    "M047",
+    "M048",
+    "M049",
+    "M050",
+    "M051",
+    "M052",
+    "M053",
+    "M054",
+    "M055",
+    "M056"
+  ],
+  "record_sha256": "237818b3a7897c3cbf4d66c960500726b5848f9d5d7572dbfd1ee04eb0d4325d",
+  "reported_digest_match": true,
+  "reported_clean_checkout": true,
+  "raw_record_inspected": false,
+  "acceptance": "PENDING"
+}

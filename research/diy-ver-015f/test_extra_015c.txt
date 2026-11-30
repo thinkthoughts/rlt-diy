@@ -1,0 +1,113 @@
+import unittest
+from pathlib import Path
+import provenance as p
+class Extra(unittest.TestCase):
+    def reject(self,msg,fn):
+        try:fn()
+        except ValueError as e:self.assertEqual(str(e),msg)
+        except Exception as e:self.fail("unexpected "+type(e).__name__+": "+str(e))
+        else:self.fail("expected rejection: "+msg)
+    def row(self):
+        return dict(discovered=["a","b"],started=["a","b"],passed=["a","b"],run=2,successful=True,failures=0,errors=0,skipped=0,expected_failures=0,unexpected_successes=0)
+    def test_duplicate_expected(self):
+        r=self.row();r.update(discovered=["a","a"],started=["a","a"],passed=["a","a"])
+        self.reject("duplicate registered IDs",lambda:p.validate_ids(r,["a","a"]))
+    def test_count(self):
+        r=self.row();r["run"]=3
+        self.reject("test result",lambda:p.validate_ids(r,["a","b"]))
+    def test_missing_frame(self):
+        self.reject("provenance result inventory",lambda:p.parse_result(b""))
+    def test_nonobject(self):
+        self.reject("provenance result object",lambda:p.parse_result(b"PROVENANCE_RESULT []\n"))
+    def test_empty_snapshot(self):
+        self.reject("empty research snapshot",lambda:p.verify_modules({"modules_before":{},"modules_after":{}},{},(Path("/root"),)))
+
+import json
+import tempfile
+from types import SimpleNamespace
+from unittest.mock import patch
+from contextlib import ExitStack
+
+class RunBoundary(unittest.TestCase):
+    def reject(self,msg,fn):
+        try:fn()
+        except ValueError as e:self.assertEqual(str(e),msg)
+        except Exception as e:self.fail("unexpected "+type(e).__name__+": "+str(e))
+        else:self.fail("expected rejection: "+msg)
+    def fixture(self,fault=None):
+        # Actual run() with controlled boundary data, real temporary files.
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);repo=root/"repo";repo.mkdir()
+            here=root/"runner";here.mkdir()
+            for n in ("driver.py",):(here/n).write_bytes(b"fixture")
+            suites=[]
+            for j in range(18):
+                name="d1" if j==0 else "s1" if j==1 else "ver-%03d"%j
+                ids=["test_fixture.C.test_%02d"%k for k in range(15 if j<10 else 14)]
+                suites.append(dict(name=name,pattern="test_fixture.py",ids=ids,evidence=name+".stderr"))
+            inv=dict(origin_audit_commit=p.AUDIT,implementation_commit=p.iso.PIN,suites=suites)
+            if fault=="pin":inv["origin_audit_commit"]="wrong"
+            if fault=="size":suites.pop()
+            (here/"inventory.json").write_text(json.dumps(inv))
+            out=root/"out"
+            if fault=="output":out.mkdir()
+            if fault=="inside":out=repo/"out"
+            package_bytes=b"fixture source"
+            def git(repo_arg,*args):
+                spec=args[-1]
+                if args[0]=="show" and spec.startswith(p.AUDIT+":"):
+                    name=spec.split(":",1)[1]
+                    s=next(s for s in suites if s["evidence"]==name)
+                    ids=s["ids"]
+                    if fault=="audit":ids=ids[:-1]
+                    return ("".join(x.rsplit(".",1)[1]+" ("+x+") ... ok\n" for x in ids)).encode()
+                return b"wrong" if fault=="package_source" else package_bytes
+            def materialize(repo_arg,dst):
+                dst.mkdir()
+            current={"index":0}
+            def execute(cmd,**kw):
+                if "build" in cmd:
+                    pkg=Path(cmd[-1]);pkg.mkdir()
+                    for name in ("d1","s1"):
+                        (pkg/name).mkdir()
+                        (pkg/name/"test_fixture.py").write_bytes(package_bytes)
+                    manifest={"files":{name+"/test_fixture.py":{"commit":"pin","source":"src"} for name in ("d1","s1")}}
+                    (pkg/"manifest.json").write_text(json.dumps(manifest))
+                    return SimpleNamespace(returncode=1 if fault=="package_build" else 2,stdout=b'{"status":"PINNED_PACKAGE_MATCH"}',stderr=b"")
+                s=suites[current["index"]];current["index"]+=1
+                cwd=Path(kw["cwd"]);ids=s["ids"]
+                # For suites beyond D1/S1 use a known package module. The
+                # positive fixture checks the parent predicate, not imports.
+                pkg=cwd.parent if s["name"] in ("d1","s1") else cwd.parents[2]/"package"
+                module={"path":str(pkg/"d1/test_fixture.py"),"sha256":p.iso.sha(package_bytes)}
+                modules={"test_fixture":module}
+                if fault=="module":modules={"other":{"path":str(pkg/"d1/other.py"),"sha256":"bad"}}
+                row=dict(discovered=ids,started=ids,passed=ids,run=len(ids),successful=True,failures=0,errors=0,skipped=0,expected_failures=0,unexpected_successes=0,modules_before=modules,modules_after=modules,flags="fixture",sys_path=[])
+                return SimpleNamespace(returncode=1 if fault=="suite" else 0,stdout=("PROVENANCE_RESULT "+json.dumps(row)+"\n").encode(),stderr=b"")
+            def snapshots(row,allowed,roots):
+                if fault=="module":
+                    return {"modules_before":{"other":{"path":str(roots[1]/"other.py")}},"modules_after":{}}
+                return {"modules_before":{"test_fixture":{"path":str(roots[1]/"d1/test_fixture.py")}},"modules_after":{}}
+            calls=[]
+            def checkout(path,pin):
+                calls.append(path)
+                return {"changed":1} if fault=="checkout" and path==repo and calls.count(repo)>1 else {}
+            with ExitStack() as stack:
+                for obj,key,val in [(p,"HERE",here),(p.iso,"git",git),(p.iso,"checkout",checkout),(p.iso,"materialize",materialize),(p.iso,"inventory",lambda *a:{}),(p.subprocess,"run",execute),(p,"verify_modules",snapshots)]:
+                    stack.enter_context(patch.object(obj,key,val))
+                stack.enter_context(patch.dict(p.os.environ,{"PYTHONPATH":"bad"} if fault=="env" else {},clear=True))
+                expected={"env":"unsafe inherited environment","output":"invalid output","inside":"invalid output","pin":"inventory pin","size":"inventory size","audit":"audit inventory mismatch","package_build":"package build","package_source":"package source mismatch","suite":"suite failed: d1","module":"test module absent","checkout":"source checkout changed"}
+                fn=lambda:p.run(repo,"pin",out)
+                if fault:self.reject(expected[fault],fn)
+                else:self.assertEqual(fn()["status"],"EXACT_TEST_INVENTORY_MATCH")
+    def test_positive(self):self.fixture()
+    def test_environment(self):self.fixture("env")
+    def test_output(self):self.fixture("output")
+    def test_pin(self):self.fixture("pin")
+    def test_inventory_size(self):self.fixture("size")
+    def test_audit_ids(self):self.fixture("audit")
+    def test_package_build(self):self.fixture("package_build")
+    def test_package_source(self):self.fixture("package_source")
+    def test_suite_status(self):self.fixture("suite")
+    def test_module_presence(self):self.fixture("module")
+    def test_final_checkout(self):self.fixture("checkout")

@@ -1,0 +1,3 @@
+# DIY-VER-015f — Provenance run boundary tests
+
+Preserves VER-015e reported measurement. Same 56 mutations, unchanged pinned production source and classification policy. Adds 11 tests (one positive, ten negative) for M047–M056 to the 015c overlay. Tests call actual run() with real temporary files and mocked checkout, Git, subprocess, and module snapshots. These isolate parent guard predicates, not actual subprocess or Git integrity. Expected baseline 27 + 22 + 28 = 77 tests. The complete 56-mutant sweep remains necessary; no detection claim before reproduction. Existing overlays copied unchanged except appended tests. Run with python3 -I -S -B research/diy-ver-015f/mutate.py . EXPECTED_COMMIT NEW_OUTPUT. Release HOLD.
