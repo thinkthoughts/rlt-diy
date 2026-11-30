@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "specification_statuses": [
+    "PENDING",
+    "REPORTED_PASS",
+    "SCOPED_PASS",
+    "FAIL",
+    "UNSUPPORTED",
+    "NOT_APPLICABLE"
+  ],
+  "review_decisions": [
+    "PASS",
+    "FAIL",
+    "PENDING"
+  ],
+  "applicability": [
+    "REQUIRED",
+    "DEFERRED",
+    "INAPPLICABLE"
+  ],
+  "decision_exits": {
+    "BLOCKED_REPORTED_FAILURE": 3,
+    "PENDING_REQUIRED_QUORUMS": 2,
+    "REQUIRED_KEY_QUORUMS_RESOLVED": 0
+  },
+  "review_to_reported_status": {
+    "PASS": "REPORTED_PASS",
+    "FAIL": "FAIL",
+    "PENDING": "PENDING"
+  },
+  "not_automatically_emitted": [
+    "SCOPED_PASS",
+    "UNSUPPORTED",
+    "NOT_APPLICABLE"
+  ],
+  "acceptance": "PENDING",
+  "release_authority": false
+}

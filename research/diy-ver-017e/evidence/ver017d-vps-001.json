@@ -1,0 +1,11 @@
+{
+  "commit": "e87d33d3ce0f904f8d181b1710c813a41795f8fa",
+  "tree": "023fe8cc49582af1e81223a47db88eb4722d635a",
+  "record_sha256": "0fb8f1986cafdad211bb1fdd08431a46c59eb1b705c5e431d0ef7ab8d6ca7af3",
+  "controls": 14,
+  "passed": 14,
+  "status": "VOCABULARY_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
