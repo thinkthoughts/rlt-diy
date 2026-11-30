@@ -1,0 +1,12 @@
+{
+  "kind": "operator_reported_f5_controls",
+  "commit": "9f559ae3f6b77c570dcf7834f71bfcba64efad21",
+  "tree": "65924dce3d8a16c7d7f2996b856533ecf8f7499d",
+  "record_sha256": "98a287ad011d0f8063cc6e108bd44e0f66aefa1b4557d41b4b51c75fcbea28ff",
+  "passed": 8,
+  "controls": 8,
+  "status": "OPERATOR_SEPARATION_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
