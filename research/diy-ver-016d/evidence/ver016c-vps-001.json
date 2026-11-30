@@ -1,0 +1,12 @@
+{
+  "kind": "operator_reported_f6_controls",
+  "commit": "cacbb2f8d4c324b6740e74e38dec4ec3b544e769",
+  "tree": "55e0d7898bdb1abd392194d3dbeb65c60fb8af05",
+  "record_sha256": "c99130c33f6f03e7b6cb0cc8bc3d4bec7d26815186a4ada6b2ea117e8ddc8b98",
+  "passed": 8,
+  "controls": 8,
+  "status": "CLAIM_CATEGORY_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
