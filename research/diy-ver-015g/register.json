@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_experiment_register",
+  "implementation_commit": "f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e",
+  "implementation_tree": "790279f802ff30a95ccf98d9f49e08d50bea9c51",
+  "guard_path": "research/diy-ver-015d/guards.json",
+  "stages": [
+    {
+      "name": "015d",
+      "commit": "9ea7953f42f86d17bea9ae1247261fbfa07458fe",
+      "tree": "2fdb75358d5dc8a0da0e9dc74854dd0a4b1ff96f",
+      "record_sha256": "ad9aa065cb507c0a7d1f9f672c4df5ac2fb8d0f8bf45102810d3ecd116f9e261",
+      "tests": {
+        "015": 9,
+        "015b": 3,
+        "015c": 12
+      },
+      "counts": {
+        "DETECTED": 6,
+        "SURVIVED": 47,
+        "INCONCLUSIVE": 3
+      },
+      "reported_digest_match": true,
+      "reported_clean_checkout": true
+    },
+    {
+      "name": "015e",
+      "commit": "3470c26c499e8569c754a9b2785290c7f7f0911a",
+      "tree": "b38a3b13c1b894da4ac75192b9e6724c7fe9ab08",
+      "record_sha256": "237818b3a7897c3cbf4d66c960500726b5848f9d5d7572dbfd1ee04eb0d4325d",
+      "tests": {
+        "015": 27,
+        "015b": 22,
+        "015c": 17
+      },
+      "counts": {
+        "DETECTED": 46,
+        "SURVIVED": 10,
+        "INCONCLUSIVE": 0
+      },
+      "reported_digest_match": true,
+      "reported_clean_checkout": true
+    },
+    {
+      "name": "015f",
+      "commit": "c2f0a3fd7d2d93d3837f414fe72e1e926a19dec4",
+      "tree": "43d6a1512f87d4a3d7c44ab3fd981a84f464e8b8",
+      "record_sha256": "51c71d360311a52fd5bb782ac4510b694f34f715a0a29b28f23d8c772c8754c0",
+      "tests": {
+        "015": 27,
+        "015b": 22,
+        "015c": 28
+      },
+      "counts": {
+        "DETECTED": 56,
+        "SURVIVED": 0,
+        "INCONCLUSIVE": 0
+      },
+      "reported_digest_match": true,
+      "reported_clean_checkout": true
+    }
+  ],
+  "acceptance": "PENDING",
+  "release_authority": false
+}
