@@ -1,0 +1,52 @@
+[
+  {
+    "id": "016",
+    "commit": "70bb7327a0a3b728ab9c2c27a57bfc8843ca55c5",
+    "tree": "70f47478a08dc2a9fb975ded87f6b13f757a3a28",
+    "sha256": "77a35a6a53552830261fced4162ac402ab5246130214f0ab50ce9b180c140d26",
+    "status": "DECISION_EXIT_CONTROLS_MATCH",
+    "controls": 6,
+    "tests": 12,
+    "path": "diy-ver016-controls/controls.json"
+  },
+  {
+    "id": "016a",
+    "commit": "573fe1ce789e26b3abfa5e6659622fb576912525",
+    "tree": "15a54e7f070c686b35478069b7e6234ab733c2a1",
+    "sha256": "d086d055a8fdf6c0b5d83b28ccfaf44a87b4c5e8a44758453e3c6ba510a9ac03",
+    "status": "DISSENT_CONTROLS_MATCH",
+    "controls": 16,
+    "tests": 10,
+    "path": "diy-ver016a-controls/controls.json"
+  },
+  {
+    "id": "016b",
+    "commit": "9f559ae3f6b77c570dcf7834f71bfcba64efad21",
+    "tree": "65924dce3d8a16c7d7f2996b856533ecf8f7499d",
+    "sha256": "98a287ad011d0f8063cc6e108bd44e0f66aefa1b4557d41b4b51c75fcbea28ff",
+    "status": "OPERATOR_SEPARATION_CONTROLS_MATCH",
+    "controls": 8,
+    "tests": 8,
+    "path": "diy-ver016b-controls/controls.json"
+  },
+  {
+    "id": "016c",
+    "commit": "cacbb2f8d4c324b6740e74e38dec4ec3b544e769",
+    "tree": "55e0d7898bdb1abd392194d3dbeb65c60fb8af05",
+    "sha256": "c99130c33f6f03e7b6cb0cc8bc3d4bec7d26815186a4ada6b2ea117e8ddc8b98",
+    "status": "CLAIM_CATEGORY_CONTROLS_MATCH",
+    "controls": 8,
+    "tests": 7,
+    "path": "diy-ver016c-controls/controls.json"
+  },
+  {
+    "id": "016d",
+    "commit": "d00706b6c6231db9ba818bf435f8061945d87c2c",
+    "tree": "2d84d0a22f304971c8533acd12a91bf02592a47f",
+    "sha256": "0ad39726a9a1e63dd64ae4ff48f4fc45e6871c6077a488b28b4a3a7d74463025",
+    "status": "CURRENT_REFERENCE_CONTROLS_MATCH",
+    "controls": 18,
+    "tests": 10,
+    "path": "diy-ver016d-controls/controls.json"
+  }
+]

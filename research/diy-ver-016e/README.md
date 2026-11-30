@@ -1,0 +1,7 @@
+# DIY-VER-016e — Cumulative decision controls
+
+Preserve original five candidate commits and trees, 47 operator-reported component tests and 56 CLI outcomes, with exact control record digests. Verify historical record and raw stdout/stderr identities before replay. Replay all 56 cases with fresh synthetic signatures and independently constructed test reference files against unchanged VER-016d evaluator source, adding the required reference to F3–F6 invocations. Match exact scenario inventory and verdicts; check F7 reference flags plus F5/F6 flags on successful integrated F3–F6 cases. F7 includes deliberate successful old-reference replay when that reference is trusted again. No independent authority is deployed. Historical record identity is not execution authenticity. No release authority. F4 compromised-key recovery, F5 human independence and dedicated historical CLI cases, F6 physical validation, F7 monotonic trust store and supported interface migration remain open. This is cumulative scenario replay, not an exhaustive interaction matrix or independent audit.
+
+Stage A: python3 -B -m unittest discover -s research/diy-ver-016e -v (8 tests).
+Stage B: python3 -I -S -B research/diy-ver-016e/run.py EXPECTED_COMMIT NEW_OUTPUT HISTORICAL_ROOT PACKAGE COMMITMENT D1_REG D1_EXEC S1_REG S1_EXEC
+Expected 5 historical records, 56 replay controls, CUMULATIVE_DECISION_CONTROLS_MATCH, exit 2. Original directories under historical root must remain intact. No candidate production modifications. Release HOLD.
