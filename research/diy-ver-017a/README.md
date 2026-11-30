@@ -1,0 +1,6 @@
+# DIY-VER-017a — F9 anchored evidence integrity
+
+Verify every digest referenced by the policy's ten axes after policy, role and applicability validation, before counting votes. Required and deferred axes are treated alike. Shared references are read once during this check. Missing, corrupt, nonregular or over-limit referenced inputs reject. Existing signed current evidence inventory comparison and historical review evidence checks remain. Output exposes policy_evidence_integrity_verified and counts by axis; this is byte integrity, not review coverage or semantic validity. Unreferenced evidence files are not inventoried or rejected. Trusted stable filesystem is assumed; no concurrent filesystem mutation guarantee. Earlier candidates remain unchanged.
+
+Stage A: python3 -B -m unittest discover -s research/diy-ver-017a -v (6 tests).
+Stage B: python3 -I -S -B research/diy-ver-017a/controls.py EXPECTED_COMMIT NEW_OUTPUT PACKAGE COMMITMENT D1_REG D1_EXEC. Nine scenarios on both CLIs (18 controls): no votes, pending, resolved, N7/N7b, reviewed corruption, no-vote missing, symlink, resolved deferred corruption. Expect POLICY_EVIDENCE_CONTROLS_MATCH exit 2. No independent review or release authority.

@@ -1,0 +1,11 @@
+{
+  "commit": "3cc317db51d48fd176fd95c27f4a73e3e827ecb7",
+  "tree": "a79be7ba61ba1d9b3e8b009eb3705f7b47f8accc",
+  "record_sha256": "97a1aafc8eaee063a944fe23f1b81074367fe5c7461892729b4d6887c5c2fdbe",
+  "controls": 7,
+  "passed": 7,
+  "status": "HISTORICAL_CHECKER_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
