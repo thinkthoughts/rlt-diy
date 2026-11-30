@@ -1,0 +1,12 @@
+{
+  "commit": "151a4b71fd564d10efc5a9e139a1bd88d165d5c6",
+  "tree": "61b17c3e3fa658f8a394f7c2fc0970ceb857fe72",
+  "record_sha256": "5022ecca090eb4d4ced8fbdba83d5999b5288503156b8836585af7a5434ae923",
+  "controls": 5,
+  "passed": 5,
+  "status": "EXTERNAL_ANCHOR_CONTROLS_MATCH",
+  "checkout_cleanliness_checked_by_harness": true,
+  "separate_status_output_not_supplied": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
