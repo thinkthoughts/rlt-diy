@@ -1,0 +1,12 @@
+{
+  "kind": "operator_reported_f3_controls",
+  "commit": "70bb7327a0a3b728ab9c2c27a57bfc8843ca55c5",
+  "tree": "70f47478a08dc2a9fb975ded87f6b13f757a3a28",
+  "record_sha256": "77a35a6a53552830261fced4162ac402ab5246130214f0ab50ce9b180c140d26",
+  "passed": 6,
+  "controls": 6,
+  "status": "DECISION_EXIT_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
