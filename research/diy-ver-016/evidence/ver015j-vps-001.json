@@ -1,0 +1,13 @@
+{
+  "kind": "operator_reported_remediation",
+  "commit": "5890ed235adbee520e41c88478513f959e5b1b54",
+  "tree": "86d2b380b001a1517c73fa5bd3c8c64beff0daf8",
+  "record_sha256": "b5487e2e9a84fb7f5d413ac7ea2a9cdd72ed5a8ec7b9b5ad8dbd9864640c4306",
+  "records": 19,
+  "stages": 11,
+  "status": "REMEDIATION_RECORDS_MATCH",
+  "reported_digest_match": true,
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
