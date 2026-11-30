@@ -1,0 +1,23 @@
+import unittest
+from pathlib import Path
+import provenance as p
+class Extra(unittest.TestCase):
+    def reject(self,msg,fn):
+        try:fn()
+        except ValueError as e:self.assertEqual(str(e),msg)
+        except Exception as e:self.fail("unexpected "+type(e).__name__+": "+str(e))
+        else:self.fail("expected rejection: "+msg)
+    def row(self):
+        return dict(discovered=["a","b"],started=["a","b"],passed=["a","b"],run=2,successful=True,failures=0,errors=0,skipped=0,expected_failures=0,unexpected_successes=0)
+    def test_duplicate_expected(self):
+        r=self.row();r.update(discovered=["a","a"],started=["a","a"],passed=["a","a"])
+        self.reject("duplicate registered IDs",lambda:p.validate_ids(r,["a","a"]))
+    def test_count(self):
+        r=self.row();r["run"]=3
+        self.reject("test result",lambda:p.validate_ids(r,["a","b"]))
+    def test_missing_frame(self):
+        self.reject("provenance result inventory",lambda:p.parse_result(b""))
+    def test_nonobject(self):
+        self.reject("provenance result object",lambda:p.parse_result(b"PROVENANCE_RESULT []\n"))
+    def test_empty_snapshot(self):
+        self.reject("empty research snapshot",lambda:p.verify_modules({"modules_before":{},"modules_after":{}},{},(Path("/root"),)))

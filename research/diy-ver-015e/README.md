@@ -1,0 +1,3 @@
+# DIY-VER-015e — Mutation-guided test overlay
+
+Preserves initial 56-guard experiment. Same implementation bytes, mutation IDs and classification rule. Adds 42 targeted tests (18 + 19 + 5), replaces three original negative test expectations with explicit exception diagnostics. Test overlays are applied only to disposable copies and hashed in record. Mocked boundary tests are not full CLI tests. Unrelated errors still inconclusive. Raw original tracebacks not inspected; reported exception categories preserved. Expected unmutated suite counts 27, 22, 17 (66 total). No execution claimed. Run with python3 -I -S -B research/diy-ver-015e/mutate.py . EXPECTED_COMMIT NEW_OUTPUT. Exit 2 indicates complete classifications, not release approval.

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported",
+  "commit": "9ea7953f42f86d17bea9ae1247261fbfa07458fe",
+  "tree": "2fdb75358d5dc8a0da0e9dc74854dd0a4b1ff96f",
+  "harness_tests": 8,
+  "counts": {
+    "DETECTED": 6,
+    "SURVIVED": 47,
+    "INCONCLUSIVE": 3
+  },
+  "detected": [
+    "M005",
+    "M010",
+    "M039",
+    "M041",
+    "M043",
+    "M045"
+  ],
+  "inconclusive": [
+    "M004",
+    "M033",
+    "M042"
+  ],
+  "diagnostic": {
+    "M004": "test_isolate.Checks.test_wrong_pin error",
+    "M033": "test_isolate.Dispatch.test_wrong_claim_arity error",
+    "M042": "test_provenance.Checks.test_missing_result error and test_duplicate_result failure"
+  },
+  "record_sha256": "ad9aa065cb507c0a7d1f9f672c4df5ac2fb8d0f8bf45102810d3ecd116f9e261",
+  "reported_digest_match": true,
+  "reported_clean_checkout": true,
+  "raw_tracebacks_inspected": false,
+  "acceptance": "PENDING"
+}
