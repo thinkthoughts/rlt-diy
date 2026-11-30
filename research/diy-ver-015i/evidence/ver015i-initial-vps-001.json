@@ -1,0 +1,17 @@
+{
+  "kind": "operator_reported",
+  "commit": "8160589499500808060d48355d4f75732f672521",
+  "tree": "8bc47ffc5c148eaf4190730f60a869146577c97a",
+  "harness_tests": 9,
+  "passed": 18,
+  "controls": 19,
+  "status": "CONTROLS_FAIL",
+  "exit": 1,
+  "record_sha256": "9673dcc01ec2ff4a86239a48013e5b6e01fffa7fba2f7764677ad618762b82fb",
+  "failed_case": "C19-other-checkout",
+  "expected": "REJECT: invoke from intended checkout",
+  "reported_stderr": "REJECT: output inside repository",
+  "raw_record_inspected": false,
+  "acceptance": "PENDING",
+  "release_authority": false
+}

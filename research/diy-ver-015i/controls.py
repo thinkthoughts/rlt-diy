@@ -47,6 +47,11 @@ def snapshot(p):
     if p.is_dir():
         return {"directory":{str(x.relative_to(p)):("symlink:"+os.readlink(x) if x.is_symlink() else sha(x.read_bytes()) if x.is_file() else "directory") for x in sorted(p.rglob("*"))}}
     return {"file":sha(p.read_bytes())}
+def other_checkout(work):
+    target=work/"other-checkout";target.mkdir()
+    output=work/"output"
+    need(target not in (output.resolve(),*output.resolve().parents),"C19 setup: output overlaps supplied repository")
+    return target,output
 def case_run(repo,out,case):
     with tempfile.TemporaryDirectory() as t:
         work=Path(t);dest=work/"repo";clone(repo,dest)
@@ -82,7 +87,7 @@ def case_run(repo,out,case):
                 iso.git(dest,"add",dependency)
                 iso.git(dest,"-c","user.name=Control","-c","user.email=control@example.invalid","-c","commit.gpgsign=false","commit","-qm","Synthetic dependency modification")
                 pin=iso.git(dest,"rev-parse","HEAD").decode().strip()
-        elif case=="C19-other-checkout":target=work
+        elif case=="C19-other-checkout":target,output=other_checkout(work)
         else:need(False,"unknown case")
         actual=output if output.is_absolute() else dest/output
         before=snapshot(actual)

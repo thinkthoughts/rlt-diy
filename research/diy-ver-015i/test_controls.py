@@ -17,4 +17,11 @@ class Checks(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t)/"out";p.symlink_to(Path(t)/"missing")
             self.assertIn("symlink",c.snapshot(p))
+    def test_other_checkout_setup(self):
+        with tempfile.TemporaryDirectory() as t:
+            work=Path(t);target,output=c.other_checkout(work)
+            self.assertTrue(target.is_dir())
+            self.assertNotEqual(target,work/"repo")
+            self.assertNotIn(target,(output.resolve(),*output.resolve().parents))
+            self.assertFalse(output.exists())
 if __name__=="__main__":unittest.main()
