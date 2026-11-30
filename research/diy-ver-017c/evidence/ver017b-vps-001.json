@@ -1,0 +1,11 @@
+{
+  "commit": "50871ae10180d773d5ca6b4417099ff728a2ce42",
+  "tree": "784ed9e00a1a0cf8c7ce58703170e16f7ab5a9f0",
+  "record_sha256": "67ae5e221e5083640cc1527b99f34e95927aafd8f3caad9e635d608331507ca7",
+  "controls": 15,
+  "passed": 15,
+  "status": "SUSTAINABILITY_GATE_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
