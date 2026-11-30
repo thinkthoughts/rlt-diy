@@ -40,9 +40,11 @@ def classify(rc,row,expected,folder):
             stdout=(folder/(x["case"]+".stdout")).read_bytes()
             stderr=(folder/(x["case"]+".stderr")).read_bytes()
             need(b"Traceback (most recent call last)" not in stderr,"unexpected traceback")
-            need(x["actual_exit"] in (0,1,2,3),"unexpected exit")
+            need(x["actual_exit"] in (0,1,2,3,64),"unexpected exit")
             if x["actual_exit"]==1:
                 need(not stdout and stderr.startswith(b"REJECT: "),"unstructured rejection")
+            elif x["actual_exit"]==64:
+                need(x["expected_exit"]==64 and x["case"] in ("missing-reference-axis","missing-reference-integrated") and not stdout and stderr.startswith(b"usage: "),"unexpected usage exit")
             else:
                 parsed=json.loads(stdout)
                 need(isinstance(parsed,dict),"unstructured result")
@@ -52,7 +54,8 @@ def classify(rc,row,expected,folder):
         need(row["passed"]==row["controls"]-len(failed),"passed count")
         if not failed and rc==2 and row["status"]==expected["status"]:return "SURVIVED",[]
         if failed and rc==1 and row["status"]=="CONTROLS_FAIL":return "DETECTED",failed
-    except (ValueError,OSError,KeyError,TypeError):pass
+    except (ValueError,OSError,KeyError,TypeError) as e:
+        print("classification rejected: "+str(e),file=sys.stderr)
     return "INCONCLUSIVE",[]
 def load_reference(folder,pin):
     raw=(folder/"cumulative.json").read_bytes()

@@ -24,4 +24,18 @@ class Checks(unittest.TestCase):
             self.assertEqual(m.classify(1,row,expected,p),("DETECTED",["a"]))
             (p/"a.stderr").write_bytes(b"Traceback (most recent call last)")
             self.assertEqual(m.classify(1,row,expected,p),("INCONCLUSIVE",[]))
+    def test_registered_usage_exit(self):
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t);label="missing-reference-axis";stderr=b"usage: axis_review.py evaluate ...\n"
+            (p/(label+".stdout")).write_bytes(b"")
+            (p/(label+".stderr")).write_bytes(stderr)
+            case=dict(case=label,expected_exit=64,actual_exit=64,expected_status=None,actual_status=None,passed=True,stdout_sha256=m.sha(b""),stderr_sha256=m.sha(stderr))
+            row=dict(acceptance="PENDING",release_authority=False,checkout="pin",evaluator="candidate",controls=1,passed=1,cases=[case],status="MATCH")
+            self.assertEqual(m.classify(2,row,row,p),("SURVIVED",[]))
+            case["expected_exit"]=2
+            self.assertEqual(m.classify(2,row,row,p),("INCONCLUSIVE",[]))
+            case["expected_exit"]=64
+            (p/(label+".stderr")).write_bytes(b"arbitrary error")
+            case["stderr_sha256"]=m.sha(b"arbitrary error")
+            self.assertEqual(m.classify(2,row,row,p),("INCONCLUSIVE",[]))
 if __name__=="__main__":unittest.main()
