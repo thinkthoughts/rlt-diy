@@ -39,4 +39,15 @@ class Checks(unittest.TestCase):
     def test_duplicate(self):
         r=json.dumps(self.result()).encode()
         with self.assertRaisesRegex(ValueError,"result inventory"):v.validate_result("provenance",r+b"\n"+r,self.out)
+    def test_child_environment(self):
+        self.assertFalse(any(k.startswith(("PYTHON","GIT_","LD_","DYLD_")) for k in v.CHILD_ENV))
+        self.assertEqual(v.CHILD_ENV,{"PATH":"/usr/bin:/bin","LANG":"C.UTF-8","LC_ALL":"C.UTF-8"})
+    def test_actual_child_environment(self):
+        import subprocess,sys
+        p=subprocess.run([sys.executable,"-I","-S","-B","-c","import os,sys;sys.exit(int(any(k.startswith(('PYTHON','GIT_','LD_','DYLD_')) for k in os.environ)))"],env=v.CHILD_ENV,capture_output=True)
+        self.assertEqual(p.returncode,0,p.stderr)
+    def test_git_environment_retained(self):
+        self.assertEqual(v.ENV["GIT_NO_REPLACE_OBJECTS"],"1")
+        self.assertEqual(v.ENV["GIT_CONFIG_NOSYSTEM"],"1")
+        self.assertEqual(v.ENV["GIT_CONFIG_GLOBAL"],"/dev/null")
 if __name__=="__main__":unittest.main()

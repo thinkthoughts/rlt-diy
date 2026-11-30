@@ -7,6 +7,8 @@ Argument order after output:
 - claim: PACKAGE COMMITMENT ANCHOR CLAIM_ID REGISTRATION REGISTRATION_SHA256
 - fixture: PACKAGE COMMITMENT CLAIM_ID REGISTRATION EXECUTION_DIRECTORY
 
-Stage A: python3 -B -m unittest discover -s research/diy-ver-015h -v (14 tests expected).
+Stage A: python3 -B -m unittest discover -s research/diy-ver-015h -v (17 tests expected).
 Stage B: python3 -I -S -B scripts/verify.py . EXPECTED_COMMIT provenance /tmp/diy-ver015h-provenance
 Expected SUPPORTED_EXECUTION_MATCH, exit 2. Other routes require separate reproduction. No new execution claimed.
+
+Stage B repair: outer Git commands retain their controlled Git environment; boundary Python children receive only PATH, LANG and LC_ALL. Previously the child rejected the outer launcher's GIT_ variables. The inner runner applies its own Git controls. Historical implementation bytes remain unchanged. Reported initial Stage A 14/14; Stage B rejected exit 1. Repaired tests and routes pending.

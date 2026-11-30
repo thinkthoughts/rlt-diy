@@ -8,6 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 PIN="f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e"
 TREE="790279f802ff30a95ccf98d9f49e08d50bea9c51"
 ENV={"PATH":"/usr/bin:/bin","LANG":"C.UTF-8","LC_ALL":"C.UTF-8","GIT_CONFIG_NOSYSTEM":"1","GIT_CONFIG_GLOBAL":"/dev/null","GIT_NO_REPLACE_OBJECTS":"1"}
+CHILD_ENV={k:v for k,v in ENV.items() if not k.startswith("GIT_")}
 ROUTES={"regression":("research/diy-ver-015b/isolate.py",0,"ISOLATED_EXECUTION_MATCH","isolation.json"),
 "claim":("research/diy-ver-015b/isolate.py",6,"ISOLATED_EXECUTION_MATCH","isolation.json"),
 "fixture":("research/diy-ver-015b/isolate.py",5,"ISOLATED_EXECUTION_MATCH","isolation.json"),
@@ -60,7 +61,7 @@ def run(repo,pin,action,out,args):
     need(not any(k.startswith(("PYTHON","GIT_","LD_","DYLD_")) for k in os.environ),"unsafe inherited environment")
     cmd=plan(repo,pin,action,out,args)
     check_boundary(repo,pin)
-    p=subprocess.run(cmd,cwd=repo,env=ENV,capture_output=True,timeout=1200)
+    p=subprocess.run(cmd,cwd=repo,env=CHILD_ENV,capture_output=True,timeout=1200)
     sys.stderr.buffer.write(p.stderr)
     need(p.returncode==2,"boundary execution rejected")
     check_boundary(repo,pin)
