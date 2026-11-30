@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "operator_reported_exact_test_provenance",
+  "commit": "f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e",
+  "tree": "790279f802ff30a95ccf98d9f49e08d50bea9c51",
+  "component_tests": 12,
+  "component_seconds": "0.002",
+  "tests": 262,
+  "suites": 18,
+  "status": "EXACT_TEST_INVENTORY_MATCH",
+  "exit": 2,
+  "record_sha256": "161a8e455f8c0833896931e2f94d0b4d5a73822714cb4ee77b9fcfa2fd28430d",
+  "reported_digest_match": true,
+  "reported_clean_checkout": true,
+  "raw_record_inspected": false,
+  "acceptance": "PENDING",
+  "release_authority": false
+}

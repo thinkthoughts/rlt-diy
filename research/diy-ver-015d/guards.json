@@ -1,0 +1,450 @@
+[
+  {
+    "id": "M001",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 27,
+    "original": "    need(git(repo,\"cat-file\",\"-t\",pin).strip()==b\"commit\",\"not a commit\")",
+    "mutation": "    need(True or git(repo,\"cat-file\",\"-t\",pin).strip()==b\"commit\",\"not a commit\")",
+    "suite": "015"
+  },
+  {
+    "id": "M002",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 33,
+    "original": "        need(mode in (b\"100644\",b\"100755\") and kind==b\"blob\",\"nonregular tracked path\")",
+    "mutation": "        need(True or mode in (b\"100644\",b\"100755\") and kind==b\"blob\",\"nonregular tracked path\")",
+    "suite": "015"
+  },
+  {
+    "id": "M003",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 34,
+    "original": "        need(all(x not in (\"\",\".\",\"..\",\".git\") for x in p.split(\"/\")),\"unsafe path\")",
+    "mutation": "        need(True or all(x not in (\"\",\".\",\"..\",\".git\") for x in p.split(\"/\")),\"unsafe path\")",
+    "suite": "015"
+  },
+  {
+    "id": "M004",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 38,
+    "original": "    need(git(repo,\"rev-parse\",\"HEAD\").decode().strip()==pin,\"checkout pin mismatch\")",
+    "mutation": "    need(True or git(repo,\"rev-parse\",\"HEAD\").decode().strip()==pin,\"checkout pin mismatch\")",
+    "suite": "015"
+  },
+  {
+    "id": "M005",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 39,
+    "original": "    need(not git(repo,\"status\",\"--porcelain=v1\",\"-z\",\"--untracked-files=all\",\"--ignored\"),\"dirty or ignored checkout\")",
+    "mutation": "    need(True or not git(repo,\"status\",\"--porcelain=v1\",\"-z\",\"--untracked-files=all\",\"--ignored\"),\"dirty or ignored checkout\")",
+    "suite": "015"
+  },
+  {
+    "id": "M006",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 45,
+    "original": "        need(p.is_file() and not p.is_symlink() and all(not q.is_symlink() for q in p.parents if q!=repo.parent),\"nonregular checkout path\")",
+    "mutation": "        need(True or p.is_file() and not p.is_symlink() and all(not q.is_symlink() for q in p.parents if q!=repo.parent),\"nonregular checkout path\")",
+    "suite": "015"
+  },
+  {
+    "id": "M007",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 47,
+    "original": "        need(raw==git(repo,\"cat-file\",\"blob\",oid),\"checkout bytes differ: \"+name)",
+    "mutation": "        need(True or raw==git(repo,\"cat-file\",\"blob\",oid),\"checkout bytes differ: \"+name)",
+    "suite": "015"
+  },
+  {
+    "id": "M008",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 55,
+    "original": "    need(git(dest,\"rev-parse\",PIN+\"^{tree}\").decode().strip()==TREE,\"frozen tree mismatch\")",
+    "mutation": "    need(True or git(dest,\"rev-parse\",PIN+\"^{tree}\").decode().strip()==TREE,\"frozen tree mismatch\")",
+    "suite": "015"
+  },
+  {
+    "id": "M009",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 59,
+    "original": "    need(sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode,\"isolated launcher required\")",
+    "mutation": "    need(True or sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode,\"isolated launcher required\")",
+    "suite": "015"
+  },
+  {
+    "id": "M010",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 60,
+    "original": "    need(not any(k.startswith((\"PYTHON\",\"GIT_\",\"LD_\",\"DYLD_\")) for k in os.environ),\"unsafe inherited environment\")",
+    "mutation": "    need(True or not any(k.startswith((\"PYTHON\",\"GIT_\",\"LD_\",\"DYLD_\")) for k in os.environ),\"unsafe inherited environment\")",
+    "suite": "015"
+  },
+  {
+    "id": "M011",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 61,
+    "original": "    need(not out.exists() and not out.is_symlink(),\"output exists\")",
+    "mutation": "    need(True or not out.exists() and not out.is_symlink(),\"output exists\")",
+    "suite": "015"
+  },
+  {
+    "id": "M012",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 62,
+    "original": "    need(repo not in (out.resolve(),*out.resolve().parents),\"output inside repository\")",
+    "mutation": "    need(True or repo not in (out.resolve(),*out.resolve().parents),\"output inside repository\")",
+    "suite": "015"
+  },
+  {
+    "id": "M013",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 64,
+    "original": "    need(action in (\"regression\",\"claim\",\"fixture\"),\"unknown action\")",
+    "mutation": "    need(True or action in (\"regression\",\"claim\",\"fixture\"),\"unknown action\")",
+    "suite": "015"
+  },
+  {
+    "id": "M014",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 72,
+    "original": "            need(not args,\"regression takes no extra arguments\")",
+    "mutation": "            need(True or not args,\"regression takes no extra arguments\")",
+    "suite": "015"
+  },
+  {
+    "id": "M015",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 75,
+    "original": "            need(len(args)==(7 if action==\"claim\" else 5),\"argument count\")",
+    "mutation": "            need(True or len(args)==(7 if action==\"claim\" else 5),\"argument count\")",
+    "suite": "015"
+  },
+  {
+    "id": "M016",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 81,
+    "original": "        need(p.returncode==2,\"inner execution rejected\")",
+    "mutation": "        need(True or p.returncode==2,\"inner execution rejected\")",
+    "suite": "015"
+  },
+  {
+    "id": "M017",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 83,
+    "original": "        need(len(rows)==1,\"inner verdict inventory\")",
+    "mutation": "        need(True or len(rows)==1,\"inner verdict inventory\")",
+    "suite": "015"
+  },
+  {
+    "id": "M018",
+    "path": "research/diy-ver-015/isolate.py",
+    "line": 86,
+    "original": "        need(result.get(\"status\")==expected[action] and result.get(\"acceptance\")==\"PENDING\" and result.get(\"release_authority\") is False,\"inner verdict mismatch\")",
+    "mutation": "        need(True or result.get(\"status\")==expected[action] and result.get(\"acceptance\")==\"PENDING\" and result.get(\"release_authority\") is False,\"inner verdict mismatch\")",
+    "suite": "015"
+  },
+  {
+    "id": "M019",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 27,
+    "original": "    need(git(repo,\"cat-file\",\"-t\",pin).strip()==b\"commit\",\"not a commit\")",
+    "mutation": "    need(True or git(repo,\"cat-file\",\"-t\",pin).strip()==b\"commit\",\"not a commit\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M020",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 33,
+    "original": "        need(mode in (b\"100644\",b\"100755\") and kind==b\"blob\",\"nonregular tracked path\")",
+    "mutation": "        need(True or mode in (b\"100644\",b\"100755\") and kind==b\"blob\",\"nonregular tracked path\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M021",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 34,
+    "original": "        need(all(x not in (\"\",\".\",\"..\",\".git\") for x in p.split(\"/\")),\"unsafe path\")",
+    "mutation": "        need(True or all(x not in (\"\",\".\",\"..\",\".git\") for x in p.split(\"/\")),\"unsafe path\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M022",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 38,
+    "original": "    need(git(repo,\"rev-parse\",\"HEAD\").decode().strip()==pin,\"checkout pin mismatch\")",
+    "mutation": "    need(True or git(repo,\"rev-parse\",\"HEAD\").decode().strip()==pin,\"checkout pin mismatch\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M023",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 39,
+    "original": "    need(not git(repo,\"status\",\"--porcelain=v1\",\"-z\",\"--untracked-files=all\",\"--ignored\"),\"dirty or ignored checkout\")",
+    "mutation": "    need(True or not git(repo,\"status\",\"--porcelain=v1\",\"-z\",\"--untracked-files=all\",\"--ignored\"),\"dirty or ignored checkout\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M024",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 45,
+    "original": "        need(p.is_file() and not p.is_symlink() and all(not q.is_symlink() for q in p.parents if q!=repo.parent),\"nonregular checkout path\")",
+    "mutation": "        need(True or p.is_file() and not p.is_symlink() and all(not q.is_symlink() for q in p.parents if q!=repo.parent),\"nonregular checkout path\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M025",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 47,
+    "original": "        need(raw==git(repo,\"cat-file\",\"blob\",oid),\"checkout bytes differ: \"+name)",
+    "mutation": "        need(True or raw==git(repo,\"cat-file\",\"blob\",oid),\"checkout bytes differ: \"+name)",
+    "suite": "015b"
+  },
+  {
+    "id": "M026",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 55,
+    "original": "    need(git(dest,\"rev-parse\",PIN+\"^{tree}\").decode().strip()==TREE,\"frozen tree mismatch\")",
+    "mutation": "    need(True or git(dest,\"rev-parse\",PIN+\"^{tree}\").decode().strip()==TREE,\"frozen tree mismatch\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M027",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 59,
+    "original": "    need(sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode,\"isolated launcher required\")",
+    "mutation": "    need(True or sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode,\"isolated launcher required\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M028",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 60,
+    "original": "    need(not any(k.startswith((\"PYTHON\",\"GIT_\",\"LD_\",\"DYLD_\")) for k in os.environ),\"unsafe inherited environment\")",
+    "mutation": "    need(True or not any(k.startswith((\"PYTHON\",\"GIT_\",\"LD_\",\"DYLD_\")) for k in os.environ),\"unsafe inherited environment\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M029",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 61,
+    "original": "    need(not out.exists() and not out.is_symlink(),\"output exists\")",
+    "mutation": "    need(True or not out.exists() and not out.is_symlink(),\"output exists\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M030",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 62,
+    "original": "    need(repo not in (out.resolve(),*out.resolve().parents),\"output inside repository\")",
+    "mutation": "    need(True or repo not in (out.resolve(),*out.resolve().parents),\"output inside repository\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M031",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 64,
+    "original": "    need(action in (\"regression\",\"claim\",\"fixture\"),\"unknown action\")",
+    "mutation": "    need(True or action in (\"regression\",\"claim\",\"fixture\"),\"unknown action\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M032",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 72,
+    "original": "            need(not args,\"regression takes no extra arguments\")",
+    "mutation": "            need(True or not args,\"regression takes no extra arguments\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M033",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 75,
+    "original": "            need(len(args)==(6 if action==\"claim\" else 5),\"argument count\")",
+    "mutation": "            need(True or len(args)==(6 if action==\"claim\" else 5),\"argument count\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M034",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 77,
+    "original": "            need(all(Path(args[i]).is_absolute() for i in indices),\"absolute input paths required\")",
+    "mutation": "            need(True or all(Path(args[i]).is_absolute() for i in indices),\"absolute input paths required\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M035",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 83,
+    "original": "        need(p.returncode==2,\"inner execution rejected\")",
+    "mutation": "        need(True or p.returncode==2,\"inner execution rejected\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M036",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 85,
+    "original": "        need(len(rows)==1,\"inner verdict inventory\")",
+    "mutation": "        need(True or len(rows)==1,\"inner verdict inventory\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M037",
+    "path": "research/diy-ver-015b/isolate.py",
+    "line": 88,
+    "original": "        need(result.get(\"status\")==expected[action] and result.get(\"acceptance\")==\"PENDING\" and result.get(\"release_authority\") is False,\"inner verdict mismatch\")",
+    "mutation": "        need(True or result.get(\"status\")==expected[action] and result.get(\"acceptance\")==\"PENDING\" and result.get(\"release_authority\") is False,\"inner verdict mismatch\")",
+    "suite": "015b"
+  },
+  {
+    "id": "M038",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 14,
+    "original": "    need(len(set(expected))==len(expected),\"duplicate registered IDs\")",
+    "mutation": "    need(True or len(set(expected))==len(expected),\"duplicate registered IDs\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M039",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 16,
+    "original": "        need(type(row[k]) is list and sorted(row[k])==sorted(expected),\"test identity mismatch: \"+k)",
+    "mutation": "        need(True or type(row[k]) is list and sorted(row[k])==sorted(expected),\"test identity mismatch: \"+k)",
+    "suite": "015c"
+  },
+  {
+    "id": "M040",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 17,
+    "original": "    need(type(row[\"run\"]) is int and row[\"run\"]==len(expected) and row[\"successful\"] is True,\"test result\")",
+    "mutation": "    need(True or type(row[\"run\"]) is int and row[\"run\"]==len(expected) and row[\"successful\"] is True,\"test result\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M041",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 19,
+    "original": "        need(type(row[k]) is int and row[k]==0,\"nonpassing tests: \"+k)",
+    "mutation": "        need(True or type(row[k]) is int and row[k]==0,\"nonpassing tests: \"+k)",
+    "suite": "015c"
+  },
+  {
+    "id": "M042",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 23,
+    "original": "    need(len(lines)==1,\"provenance result inventory\")",
+    "mutation": "    need(True or len(lines)==1,\"provenance result inventory\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M043",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 27,
+    "original": "            need(k not in obj,\"duplicate result key\")",
+    "mutation": "            need(True or k not in obj,\"duplicate result key\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M044",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 31,
+    "original": "    need(type(row) is dict,\"provenance result object\")",
+    "mutation": "    need(True or type(row) is dict,\"provenance result object\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M045",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 40,
+    "original": "                need(str(p) in allowed and m[\"sha256\"]==allowed[str(p)],\"module bytes mismatch: \"+str(p))",
+    "mutation": "                need(True or str(p) in allowed and m[\"sha256\"]==allowed[str(p)],\"module bytes mismatch: \"+str(p))",
+    "suite": "015c"
+  },
+  {
+    "id": "M046",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 42,
+    "original": "        need(current,\"empty research snapshot\");observed[phase]=current",
+    "mutation": "        need(True or current,\"empty research snapshot\");observed[phase]=current",
+    "suite": "015c"
+  },
+  {
+    "id": "M047",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 45,
+    "original": "    need(not any(k.startswith((\"PYTHON\",\"GIT_\",\"LD_\",\"DYLD_\")) for k in os.environ),\"unsafe inherited environment\")",
+    "mutation": "    need(True or not any(k.startswith((\"PYTHON\",\"GIT_\",\"LD_\",\"DYLD_\")) for k in os.environ),\"unsafe inherited environment\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M048",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 47,
+    "original": "    need(not out.exists() and not out.is_symlink() and repo not in (out.resolve(),*out.resolve().parents),\"invalid output\")",
+    "mutation": "    need(True or not out.exists() and not out.is_symlink() and repo not in (out.resolve(),*out.resolve().parents),\"invalid output\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M049",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 49,
+    "original": "    need(inv[\"origin_audit_commit\"]==AUDIT and inv[\"implementation_commit\"]==iso.PIN,\"inventory pin\")",
+    "mutation": "    need(True or inv[\"origin_audit_commit\"]==AUDIT and inv[\"implementation_commit\"]==iso.PIN,\"inventory pin\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M050",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 51,
+    "original": "    need(len(suites)==18 and len({s[\"name\"] for s in suites})==18 and sum(len(s[\"ids\"]) for s in suites)==262,\"inventory size\")",
+    "mutation": "    need(True or len(suites)==18 and len({s[\"name\"] for s in suites})==18 and sum(len(s[\"ids\"]) for s in suites)==262,\"inventory size\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M051",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 55,
+    "original": "        need(ids==s[\"ids\"],\"audit inventory mismatch\")",
+    "mutation": "        need(True or ids==s[\"ids\"],\"audit inventory mismatch\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M052",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 61,
+    "original": "        need(p.returncode==2 and json.loads(p.stdout)[\"status\"]==\"PINNED_PACKAGE_MATCH\",\"package build\")",
+    "mutation": "        need(True or p.returncode==2 and json.loads(p.stdout)[\"status\"]==\"PINNED_PACKAGE_MATCH\",\"package build\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M053",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 67,
+    "original": "                need(raw==(pkg/n).read_bytes(),\"package source mismatch\")",
+    "mutation": "                need(True or raw==(pkg/n).read_bytes(),\"package source mismatch\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M054",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 74,
+    "original": "            need(p.returncode==0,\"suite failed: \"+name)",
+    "mutation": "            need(True or p.returncode==0,\"suite failed: \"+name)",
+    "suite": "015c"
+  },
+  {
+    "id": "M055",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 80,
+    "original": "            need(any(Path(m[\"path\"]).name==s[\"pattern\"] for m in observed[\"modules_before\"].values()),\"test module absent\")",
+    "mutation": "            need(True or any(Path(m[\"path\"]).name==s[\"pattern\"] for m in observed[\"modules_before\"].values()),\"test module absent\")",
+    "suite": "015c"
+  },
+  {
+    "id": "M056",
+    "path": "research/diy-ver-015c/provenance.py",
+    "line": 85,
+    "original": "    need(before==iso.checkout(repo,pin),\"source checkout changed\")",
+    "mutation": "    need(True or before==iso.checkout(repo,pin),\"source checkout changed\")",
+    "suite": "015c"
+  }
+]
