@@ -1,0 +1,12 @@
+{
+  "kind": "operator_reported_f4_controls",
+  "commit": "573fe1ce789e26b3abfa5e6659622fb576912525",
+  "tree": "15a54e7f070c686b35478069b7e6234ab733c2a1",
+  "record_sha256": "d086d055a8fdf6c0b5d83b28ccfaf44a87b4c5e8a44758453e3c6ba510a9ac03",
+  "passed": 16,
+  "controls": 16,
+  "status": "DISSENT_CONTROLS_MATCH",
+  "reported_clean_checkout": true,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
