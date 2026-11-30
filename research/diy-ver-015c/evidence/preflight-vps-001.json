@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "commit": "40ec26fe3c867b902571e14152ea15eec9468973",
+  "component_tests": 8,
+  "component_seconds": "0.001",
+  "full_run": {
+    "exit": 1,
+    "stderr": "REJECT: Extra data: line 2 column 1 (char 158)"
+  },
+  "classification": "operator_reported",
+  "raw_logs_inspected": false,
+  "acceptance": "PENDING",
+  "release_authority": false
+}

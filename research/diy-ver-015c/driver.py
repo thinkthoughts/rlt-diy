@@ -23,5 +23,5 @@ suite=unittest.defaultTestLoader.discover(".",pattern=sys.argv[1])
 ids=[t.id() for t in flatten(suite)]
 before=snapshot()
 r=unittest.TextTestRunner(verbosity=2,resultclass=Result).run(suite)
-print(json.dumps(dict(discovered=ids,started=r.started,passed=r.passed,run=r.testsRun,successful=r.wasSuccessful(),failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),modules_before=before,modules_after=snapshot(),flags=repr(sys.flags),sys_path=sys.path),sort_keys=True))
+print("PROVENANCE_RESULT "+json.dumps(dict(discovered=ids,started=r.started,passed=r.passed,run=r.testsRun,successful=r.wasSuccessful(),failures=len(r.failures),errors=len(r.errors),skipped=len(r.skipped),expected_failures=len(r.expectedFailures),unexpected_successes=len(r.unexpectedSuccesses),modules_before=before,modules_after=snapshot(),flags=repr(sys.flags),sys_path=sys.path),sort_keys=True))
 sys.exit(0 if r.wasSuccessful() else 1)

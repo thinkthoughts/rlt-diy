@@ -17,6 +17,19 @@ def validate_ids(row,expected):
     need(type(row["run"]) is int and row["run"]==len(expected) and row["successful"] is True,"test result")
     for k in ("failures","errors","skipped","expected_failures","unexpected_successes"):
         need(type(row[k]) is int and row[k]==0,"nonpassing tests: "+k)
+def parse_result(raw):
+    prefix=b"PROVENANCE_RESULT "
+    lines=[line[len(prefix):] for line in raw.splitlines() if line.startswith(prefix)]
+    need(len(lines)==1,"provenance result inventory")
+    def pairs(items):
+        obj={}
+        for k,v in items:
+            need(k not in obj,"duplicate result key")
+            obj[k]=v
+        return obj
+    row=json.loads(lines[0],object_pairs_hook=pairs)
+    need(type(row) is dict,"provenance result object")
+    return row
 def verify_modules(row,allowed,roots):
     observed={}
     for phase in ("modules_before","modules_after"):
@@ -59,7 +72,10 @@ def run(repo,pin,out):
             p=subprocess.run(cmd,cwd=cwd,env=iso.ENV,capture_output=True,timeout=180)
             (out/(name+".stdout")).write_bytes(p.stdout);(out/(name+".stderr")).write_bytes(p.stderr)
             need(p.returncode==0,"suite failed: "+name)
-            row=json.loads(p.stdout);validate_ids(row,s["ids"])
+            try:
+                row=parse_result(p.stdout);validate_ids(row,s["ids"])
+            except (ValueError,KeyError,TypeError) as e:
+                raise ValueError(name+": "+str(e)) from e
             observed=verify_modules(row,allowed,(dst,pkg))
             need(any(Path(m["path"]).name==s["pattern"] for m in observed["modules_before"].values()),"test module absent")
             rows.append({"name":name,"test_ids":row["passed"],"research_modules":observed,"stdout_sha256":iso.sha(p.stdout),"stderr_sha256":iso.sha(p.stderr),"argv":cmd,"flags":row["flags"],"sys_path":row["sys_path"]})

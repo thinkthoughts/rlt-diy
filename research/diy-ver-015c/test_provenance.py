@@ -26,4 +26,12 @@ class Checks(unittest.TestCase):
     def test_unknown_module(self):
         m={"x":{"path":"/root/b.py","sha256":"x"}}
         with self.assertRaises(ValueError):p.verify_modules({"modules_before":m,"modules_after":m},{"/root/a.py":"x"},(Path("/root"),))
+    def test_mixed_stdout(self):
+        self.assertEqual(p.parse_result(b'{"gate":"pending"}\nPROVENANCE_RESULT {"run":2}\n'),{"run":2})
+    def test_missing_result(self):
+        with self.assertRaises(ValueError):p.parse_result(b'{"run":2}\n')
+    def test_duplicate_result(self):
+        with self.assertRaises(ValueError):p.parse_result(b'PROVENANCE_RESULT {}\nPROVENANCE_RESULT {}\n')
+    def test_duplicate_result_key(self):
+        with self.assertRaises(ValueError):p.parse_result(b'PROVENANCE_RESULT {"run":1,"run":2}\n')
 if __name__=="__main__":unittest.main()

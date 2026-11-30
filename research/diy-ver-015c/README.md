@@ -14,3 +14,7 @@ Then run with independently pinned checkout identity and new output directory:
     python3 -I -S -B research/diy-ver-015c/provenance.py . EXPECTED_COMMIT /tmp/diy-ver015c-provenance
 
 Expected EXACT_TEST_INVENTORY_MATCH, 262 tests, 18 suites, exit 2.
+
+## Output framing repair
+
+The first VPS full run rejected with JSON Extra data, exit 1, after eight component tests passed. Frozen tests invoke CLI functions that print JSON to stdout; the driver now frames its own result with PROVENANCE_RESULT and the parent requires exactly one framed JSON object with no duplicate keys. Raw stdout/stderr remain preserved. Four framing tests added. Exact failing suite not confirmed from raw VPS logs. Use a new output directory for the rerun. Twelve component tests expected; no new execution claimed.
