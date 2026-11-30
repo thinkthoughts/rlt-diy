@@ -17,8 +17,8 @@ def run(pin,out,pkg,cm,reg,execution):
     need(out.is_absolute() and not out.exists() and not out.is_symlink() and ROOT not in out.resolve().parents,"invalid output")
     before=iso.checkout(ROOT,pin)
     os.environ["AUDIT_REPO"]=str(ROOT)
-    sys.path.insert(0,str(ROOT/"research/diy-ver-014-audit/tools"))
-    import adv_build as B
+    sys.path.insert(0,str(TARGET))
+    import builder as B
     B.PKG=pkg;B.CM=cm;B.RUNS["DIY-D1-002"]=(reg,execution)
     out.mkdir();rows=[]
     required=sorted(B.profiles.MINIMUM["software"])

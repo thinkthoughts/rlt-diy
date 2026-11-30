@@ -32,4 +32,14 @@ class Checks(unittest.TestCase):
     def test_replay_evaluator(self):
         self.r["evaluator"]="new"
         self.assertEqual(check(json.dumps(self.r).encode(),dict(status="MATCH",controls=1,evaluator="new"),"a",True)["evaluator"],"new")
+    def test_current_builder_for_all_evaluator_replays(self):
+        from pathlib import Path
+        root=Path(__file__).resolve().parent
+        for name in ("016","016a","016b","016c","016d","017","017a","017b","017d","017e"):
+            with self.subTest(name=name):
+                s=(root/("replay_"+name+".py")).read_text()
+                self.assertIn('TARGET=ROOT/"research/diy-ver-017e"',s)
+                self.assertIn("import builder as B",s)
+                self.assertIn("sys.path.insert(0,str(TARGET))",s)
+                self.assertNotIn("import adv_build as B",s)
 if __name__=="__main__":unittest.main()
