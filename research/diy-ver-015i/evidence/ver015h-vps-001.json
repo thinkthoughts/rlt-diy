@@ -1,0 +1,19 @@
+{
+  "kind": "operator_reported_supported_execution",
+  "commit": "a8107151e9edeeeca8dd8fb0a5f83807d3934010",
+  "tree": "cdda36a88cfe6a6d9f3d32961feddc7bcf539aad",
+  "component_tests": 17,
+  "records": {
+    "provenance": "3e322e2f37f2fb5f4c778f50259ca60c7b8103bc7e0b53f8092fcd3bed4fd1cf",
+    "regression": "160f7c09741dbd11f13315cc2c105797c31d1194eebca9f97f7d9d8f39c0a874",
+    "d1": "3102c29553087716fbec0a8bb297e96559d73d123bb183488a6e368ae9e189f1",
+    "s1": "58d37567f07f6392cfc68da9bd4e13513c345888547a2b673220e9a48c376e0f",
+    "d1_fixture": "991d7391ef1720ea315d3fffa7f87f46b27f1a32cff740a97d6f3ca049e1ccdb",
+    "s1_fixture": "5f1603b35fb416141dfe53ed7ca801de8952756298767ead1d886176d373f1c4"
+  },
+  "reported_digest_match": true,
+  "reported_clean_checkout": true,
+  "raw_records_inspected": false,
+  "acceptance": "PENDING",
+  "release_authority": false
+}
