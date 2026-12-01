@@ -1,0 +1,20 @@
+{
+  "commit": "a95946338c939031d66a10f84c7961dfc9abf393",
+  "tree": "9c2eea78a744521a731497f8c3cc0505aabdecfa",
+  "record_sha256": "0ce779f83541aef591d4e485607839acae5085632ccfc8d41a178a5c430682e5",
+  "status": "CUMULATIVE_COMPONENT_MUTATION_COMPLETE",
+  "component_counts": {
+    "DETECTED": 97,
+    "SURVIVED": 1,
+    "INCONCLUSIVE": 0
+  },
+  "combined_counts": {
+    "DETECTED": 98,
+    "SURVIVED": 0,
+    "INCONCLUSIVE": 0
+  },
+  "component_survivor": "M091",
+  "tests_per_mutant": 129,
+  "acceptance": "PENDING",
+  "release_authority": false
+}

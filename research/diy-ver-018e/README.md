@@ -25,3 +25,6 @@ Eight targeted negatives M051–M058 and two positive controls. Actual canonical
 
 ## 018f — Full cumulative component replay
 All 98 original mutations, eight isolated component suites, 129 exact test IDs per mutant and baseline (12,771 scheduled tests). Tests and evaluator dependencies loaded from the same disposable Git-blob overlay. Historical baseline IDs and pinned CLI record retained; CLI is not rerun in this experiment. Component errors remain inconclusive even when earlier CLI evidence detected the mutant. Exit 2 requires no inconclusive outcomes and no combined survivors. Component-only and combined scores reported separately. No release authority or semantic correctness claim.
+
+## 018f1 — Direct S1 component coverage
+Five negative controls, one per conjunct of M091, and one positive fixture control. No mocked dependencies or production changes. Targeted M091 replay requires component detection; historical CLI detection cannot substitute. A separate full replay runner adds the six tests to the earlier 129 (135 total; 13,365 scheduled executions). Exit 2 requires all 98 component detections, zero survivors/errors, and exact execution count. The previous 018f runner and evidence remain intact. Synthetic fixture correspondence is not physical validation.
