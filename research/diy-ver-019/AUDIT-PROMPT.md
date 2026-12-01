@@ -33,3 +33,6 @@ Reproduce all original F1–F14 cases where applicable, including D1 and S1 full
 
 ## Deliverables
 Per-finding disposition (confirmed remediation, partial, unresolved, not reproduced, or new finding), severity and minimal reproducible counterexample; raw artifact manifest; independent verdict HOLD or merge recommendation with conditions. Preserve acceptance PENDING and release_authority false absent separate authorized decision. Explicitly list tests not run and unavailable evidence. No automatic release.
+
+## VER-019b evidence handoff
+Use HANDOFF.md and archive-receipt.json for the pinned archive transfer and verifier. The five principal raw record directories are available on the VPS; delivery to the auditor remains pending. Distinguish archive integrity verification from independent execution. The archive verifier lives in a later tooling checkout, not the frozen candidate.

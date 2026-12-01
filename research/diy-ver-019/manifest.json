@@ -38,5 +38,8 @@
   "acceptance": "PENDING",
   "release_authority": false,
   "release_decision": "HOLD",
-  "independent_audit_complete": false
+  "independent_audit_complete": false,
+  "archive_receipt": "archive-receipt.json",
+  "audit_handoff": "HANDOFF.md",
+  "audit_handoff_status": "PREPARED_TRANSFER_PENDING"
 }
