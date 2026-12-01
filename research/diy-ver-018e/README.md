@@ -10,3 +10,6 @@ Preserve initial 98-mutation result (19 component detections, 20 combined, 75 co
 
 ## 018e3 — Claim survivor controls
 Nine targeted rejection tests and two positive controls. Mock external source, process, and signature dependencies explicitly; this is component predicate coverage, not end-to-end proof of those dependencies. All nine original surviving claim IDs replayed against the new 11-test suite, with exact IDs and original mutation bytes checked. Prior migrated and CLI suites remain unchanged; cumulative rerun still required.
+
+## 018e4 — Integrated survivor controls
+22 exact rejection tests plus one positive integration control. External dependencies mocked for integration-specific predicates; historical record validation uses actual synthetic log bytes. No evaluator changes. Targeted replay checks all 22 original surviving integrated mutation bytes, exact 23 test IDs, and baseline. No full-population score claimed before cumulative replay.

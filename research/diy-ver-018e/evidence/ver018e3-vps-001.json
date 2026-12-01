@@ -1,0 +1,19 @@
+{
+  "commit": "cc66a2aa4789112e6901940196239fbb3b46f409",
+  "tree": "86974b6bde647da9913f3c9d19998752034a9d50",
+  "record_sha256": "ed3e20e47d9885409457f515d8374e1f48798466f63cf18f5aa78d2907495517",
+  "status": "TARGETED_COMPONENT_MUTATION_COMPLETE",
+  "detected": [
+    "M081",
+    "M084",
+    "M092",
+    "M093",
+    "M094",
+    "M095",
+    "M096",
+    "M097",
+    "M098"
+  ],
+  "acceptance": "PENDING",
+  "release_authority": false
+}
