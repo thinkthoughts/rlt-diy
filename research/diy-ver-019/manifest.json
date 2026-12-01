@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "candidate_commit": "41caeb93c627b9fda8eb1660f1fe528e193961ec",
+  "candidate_tree": "c59c7f94bb602766d7453916e737b9d2f9bc31b9",
+  "original_audit_commit": "48356e59e2a8128ed048608265ecf4cf612d096f",
+  "original_audited_commit": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3",
+  "original_report": "research/diy-ver-014-audit/REPORT.md",
+  "mutation_inventory_sha256": "639299820edb883266e6fcdc293bcb04f1dbfb28d708e24097f220f879688c5d",
+  "operator_reported_records": [
+    {
+      "name": "historical component baseline",
+      "sha256": "c5374a710fdf6d76fef70d52569fb7ddafef3965e13b7be1ccf7f80b11164db4"
+    },
+    {
+      "name": "historical CLI full",
+      "sha256": "aeb5d19a2a961467147a313b07af37aea5fd34c714d7051ae519bbefeccf9ca2"
+    },
+    {
+      "name": "018f cumulative",
+      "sha256": "0ce779f83541aef591d4e485607839acae5085632ccfc8d41a178a5c430682e5"
+    },
+    {
+      "name": "018f1 targeted",
+      "sha256": "b1b5cb1b6263ce394b3749ce097a8a223b8eda591dee7c6aae6b3343dc4e6e0b"
+    },
+    {
+      "name": "018f1 cumulative",
+      "sha256": "770baf03a230a516d746a025ab011d91b28ba3563349e464f7732633e5b0808d"
+    }
+  ],
+  "reported_mutation_counts": {
+    "DETECTED": 98,
+    "SURVIVED": 0,
+    "INCONCLUSIVE": 0
+  },
+  "tests_per_mutant": 135,
+  "reported_executed_tests": 13365,
+  "acceptance": "PENDING",
+  "release_authority": false,
+  "release_decision": "HOLD",
+  "independent_audit_complete": false
+}

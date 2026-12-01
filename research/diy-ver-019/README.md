@@ -1,0 +1,27 @@
+# DIY-VER-019 — Independent audit preparation
+Frozen implementation candidate: `41caeb93c627b9fda8eb1660f1fe528e193961ec`, tree `c59c7f94bb602766d7453916e737b9d2f9bc31b9`. This package is a subsequent documentation commit, not the candidate itself. Audit the candidate in a detached fresh checkout. Original audit: `48356e59e2a8128ed048608265ecf4cf612d096f`, report at `research/diy-ver-014-audit/REPORT.md`.
+ 
+## Finding correspondence (developer assessment, not independent closure)
+
+| ID | Original severity | Remediation / evidence | Remaining audit obligation |
+|---|---|---|---|
+| F1 | High | 015b/015h/015i isolation, supported scripts/verify.py, pinned boundary bytes, ignored/index/env checks and negative CLI controls | Re-run CE1–4 and new bypasses on supported interface; historical direct scripts are not hardened; inspect parent and dependency trust boundary |
+| F2 | Medium | 018a–f1 original 98 guard correspondence and mutation replay; reported 98/98 component detection, 135 tests per mutant | Independently inspect mutation bytes, test meaning, exact IDs and raw logs; add new mutants and real CLI controls; mocks do not prove end-to-end behavior |
+| F3 | Medium | 016 distinct blocked/pending/resolved exit codes | Real CLI and downstream consumers |
+| F4 | Medium | 016a retained dissent and signed supersession | Withdrawal/revoke/key rotation and archive tampering; compromised-key recovery not established |
+| F5 | Medium | 016b operator credential separation | ID/key aliases and role-policy binding; human independence unproved |
+| F6 | Medium | 016c claim-category binding | S1 category downgrade and required physical axes |
+| F7 | Medium | 016d external current-reference binding | Reproduce stale reference replay; trusted reference distribution and persistent rollback protection remain external |
+| F8 | Low | 017 historical commit type and pinned checker provenance | Tree-ID and older-commit substitutions; execution authenticity remains false |
+| F9 | Low | 017a complete policy evidence byte inventory | Unreviewed/deferred evidence, missing and symlink objects |
+| F10 | Low | 017b S1 baseline/candidate schema guards; 018f1 direct fixture controls | Malformed historical and fresh gate input, reject without traceback |
+| F11 | Low | 015c exact test IDs and repository module snapshots; 015h/i supported execution | Partial: unsigned operator records, transient/native/subprocess code and runtime authenticity not established |
+| F12 | Info | 017c externally expected package anchor | Independent recomputation and anchor origin; issuer authentication not established |
+| F13 | Info | 017d separate review, applicability and evidence vocabulary | Mapping fidelity; reported PASS is not semantic proof |
+| F14 | Info | 017e credential-only quorum assessment | Two keys held by one party remain possible; no human independence or acceptance claim |
+
+## Reproduction
+See AUDIT-PROMPT.md. Historical VPS digests in manifest.json are operator-reported, not independently authenticated. Raw logs reside outside Git on the VPS. Request a read-only copy or reproduce independently. New run-specific digests can differ due to paths, timing and keys. Do not rewrite the original audit or its evidence.
+ 
+## Status
+HOLD / PENDING / release_authority false. No merge recommendation from development team. F1 and F11 retain partial scope; F7 depends on external current reference. No physical validity, semantic validity, authenticated human independence or historical execution authenticity established.
