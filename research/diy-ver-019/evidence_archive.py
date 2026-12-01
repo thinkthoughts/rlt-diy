@@ -6,7 +6,6 @@ import hashlib,json,os,tarfile,tempfile,subprocess
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
-PIN="4ef3a0f025f23a467dd73e334d4fbd482b21cab3"
 CANDIDATE="41caeb93c627b9fda8eb1660f1fe528e193961ec"
 TREE="c59c7f94bb602766d7453916e737b9d2f9bc31b9"
 SOURCES={
@@ -29,21 +28,29 @@ def safe(s):
 def logs(folder,row,label):
     for ext in ("stdout","stderr"):check(folder/(safe(label)+"."+ext),row[ext+"_sha256"])
 def verify_record(folder,kind):
-    _,name,d=SOURCES[kind];r=json.loads(check(folder/name,d))
+    selected=set()
+    def bound(p,d):
+        raw=check(p,d)
+        need(not any(b"-----BEGIN "+tag in raw for tag in (b"PRIVATE KEY-----",b"ENCRYPTED PRIVATE KEY-----",b"RSA PRIVATE KEY-----",b"EC PRIVATE KEY-----",b"OPENSSH PRIVATE KEY-----",b"DSA PRIVATE KEY-----")),"private key marker in record-bound file: "+str(p))
+        selected.add(p.relative_to(folder).as_posix());return raw
+    def bound_logs(p,row,label):
+        for ext in ("stdout","stderr"):bound(p/(safe(label)+"."+ext),row[ext+"_sha256"])
+    _,name,d=SOURCES[kind];r=json.loads(bound(folder/name,d))
     need(r["acceptance"]=="PENDING" and r["release_authority"] is False,"authority")
     if kind=="baseline":
-        for s,x in r["suites"].items():logs(folder,x,s)
-        return
+        for s,x in r["suites"].items():bound_logs(folder,x,s)
+        return selected
     for label,runs in [("baseline",r["baseline"])]+[(x["id"],x["runs"]) for x in r["mutations"]]:
         for x in runs:
             if kind=="cli":
                 p=folder/safe(label)/safe(x["stage"])
-                check(p/"adapter.py",x["adapter_sha256"]);logs(p,x,"adapter")
-                c=p/"controls";row=json.loads(check(c/"controls.json",x["controls_sha256"]))
-                for case in row["cases"]:logs(c,case,case["case"])
-            else:logs(folder/safe(label),x,x["suite"])
+                bound(p/"adapter.py",x["adapter_sha256"]);bound_logs(p,x,"adapter")
+                c=p/"controls";row=json.loads(bound(c/"controls.json",x["controls_sha256"]))
+                for case in row["cases"]:bound_logs(c,case,case["case"])
+            else:bound_logs(folder/safe(label),x,x["suite"])
     if kind=="final":
         need(r["component_counts"]=={"DETECTED":98,"SURVIVED":0,"INCONCLUSIVE":0} and r["executed_tests"]==13365,"final result")
+    return selected
 def snapshot(folder):
     need(folder.is_dir() and not folder.is_symlink(),"missing directory: "+str(folder))
     result={}
@@ -55,8 +62,12 @@ def snapshot(folder):
         result[p.relative_to(folder).as_posix()]=sha(read(p))
     return result
 def validate(root):
-    for k in SOURCES:verify_record(root/k,k)
-    return {k:snapshot(root/k) for k in SOURCES}
+    result={}
+    for k in SOURCES:
+        expected=verify_record(root/k,k)
+        result[k]=snapshot(root/k)
+        need(set(result[k])==expected,"unexpected or missing record-bound file")
+    return result
 def dump(x):return (json.dumps(x,sort_keys=True,indent=2)+"\n").encode()
 def pack(src,out):
     need(out.is_absolute() and not out.exists() and not out.is_symlink() and ROOT not in (out,*out.parents),"fresh external output required")
@@ -69,14 +80,15 @@ def pack(src,out):
     with tempfile.TemporaryDirectory(prefix="diy019a-") as tmp:
         root=Path(tmp)
         for k,(dirname,_,_) in SOURCES.items():
-            original=src/dirname;verify_record(original,k);before=snapshot(original)
+            original=src/dirname;selected=verify_record(original,k)
+            before={n:sha(read(original/n)) for n in sorted(selected)}
             for n,d in before.items():
                 p=root/k/n;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(check(original/n,d))
-            need(before==snapshot(original),"source changed")
+            need(selected==verify_record(original,k) and before=={n:sha(read(original/n)) for n in selected},"source changed")
         inventory=validate(root)
-        index=dict(schema_version=1,candidate_commit=CANDIDATE,candidate_tree=TREE,files=inventory,acceptance="PENDING",release_authority=False,historical_execution_authenticity_verified=False)
+        index=dict(schema_version=2,scope="RECORD_BOUND_FILES_ONLY",candidate_commit=CANDIDATE,candidate_tree=TREE,files=inventory,acceptance="PENDING",release_authority=False,historical_execution_authenticity_verified=False)
         (root/"inventory.json").write_bytes(dump(index))
-        with out.open("xb") as f:
+        with os.fdopen(os.open(out,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600),"wb") as f:
             with tarfile.open(fileobj=f,mode="w:gz") as t:
                 for p in sorted(root.rglob("*")):
                     if p.is_file():t.add(p,arcname=p.relative_to(root).as_posix(),recursive=False)
@@ -93,6 +105,7 @@ def verify(archive,expected):
                 seen.add(m.name);p=root.joinpath(*parts);p.parent.mkdir(parents=True,exist_ok=True)
                 with p.open("xb") as f:f.write(t.extractfile(m).read())
         index=json.loads(read(root/"inventory.json"))
+        need(index["schema_version"]==2 and index["scope"]=="RECORD_BOUND_FILES_ONLY","archive scope")
         need(index["candidate_commit"]==CANDIDATE and index["candidate_tree"]==TREE and index["acceptance"]=="PENDING" and index["release_authority"] is False and index["historical_execution_authenticity_verified"] is False,"index identity")
         need(index["files"]==validate(root),"archive inventory mismatch")
         need(seen=={"inventory.json"}|{k+"/"+n for k,rows in index["files"].items() for n in rows},"member inventory")
