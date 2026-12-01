@@ -19,3 +19,6 @@ Nine targeted rejection tests and two positive controls. Mock external source, p
 
 ## 018e5b — Signed review validation
 Eight targeted negatives M051–M058 and two positive controls. Actual canonical review bodies and real Ed25519 signing/verification for key identity and positive signature roundtrip. Mock backend only for short-signature and syntax boundary controls to isolate the guards from downstream rejection. Exact test inventory, mutation-byte correspondence and clean baseline retained. No production changes or full-population claim.
+
+## 018e5c — Axis policy and evidence controls
+18 targeted negatives M059–M079 excluding M070, M076, M078; one positive policy evaluation. Actual policy, role and evidence bytes and inventories; lifecycle extension, applicability and signature dependencies mocked to isolate policy predicates. Missing-role lookup after guard bypass is an explicit assertion failure. No production changes; final cumulative replay required.
