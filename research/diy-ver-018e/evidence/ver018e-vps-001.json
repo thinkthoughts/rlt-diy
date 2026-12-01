@@ -1,0 +1,9 @@
+{
+  "commit": "e12d49f1b30ade82297f6ffb5838a08da9d8ea76",
+  "tree": "434e088c0207675e8d5989ee6abb9c071c5c3fe8",
+  "record_sha256": "c5374a710fdf6d76fef70d52569fb7ddafef3965e13b7be1ccf7f80b11164db4",
+  "tests": 47,
+  "status": "MIGRATED_COMPONENT_BASELINE_MATCH",
+  "acceptance": "PENDING",
+  "release_authority": false
+}
