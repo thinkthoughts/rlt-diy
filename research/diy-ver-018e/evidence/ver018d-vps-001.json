@@ -1,0 +1,20 @@
+{
+  "commit": "981eaf5636173b56a63a5a04d69fb65c88bd3205",
+  "tree": "c6194a840d6d9a937d53ea806a1032e83625b32c",
+  "record_sha256": "aeb5d19a2a961467147a313b07af37aea5fd34c714d7051ae519bbefeccf9ca2",
+  "status": "MUTATION_REPLAY_COMPLETE",
+  "executed": 98,
+  "controls_per_mutant": 122,
+  "counts": {
+    "DETECTED": 3,
+    "SURVIVED": 95,
+    "INCONCLUSIVE": 0
+  },
+  "detected": [
+    "M070",
+    "M078",
+    "M091"
+  ],
+  "acceptance": "PENDING",
+  "release_authority": false
+}
