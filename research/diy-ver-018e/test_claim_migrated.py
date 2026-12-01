@@ -14,14 +14,18 @@ class Checks(unittest.TestCase):
         r=self.registration("DIY-S1-002");self.assertEqual(r["expected_test_count"],12)
         self.assertEqual(len(r["sources"]),5)
     def test_unknown(self):
-        with self.assertRaises(ValueError):self.registration("other")
+        try:
+            with self.assertRaisesRegex(ValueError,"^unknown claim$"):self.registration("other")
+        except KeyError as e:
+            self.fail("unknown claim reached lookup: "+str(e))
     def test_registration_tamper(self):
         r=self.registration();r["subject"]["commit"]="f"*40;raw=review.canonical(r)
-        with patch.object(c.reproduce.pack,"blob",return_value=b"pinned"):
-            with self.assertRaises(ValueError):c.bind(None,None,None,"a"*64,"DIY-D1-002",raw,review.digest(raw))
+        with patch.object(c.reproduce.pack,"blob",return_value=b"pinned"), patch.object(c.reproduce,"source_check",side_effect=AssertionError("registration mismatch reached source check")):
+            with self.assertRaisesRegex(ValueError,"^claim registration differs from pinned source profile$"):c.bind(None,None,None,"a"*64,"DIY-D1-002",raw,review.digest(raw))
     def test_anchor(self):
         raw=review.canonical(self.registration())
-        with self.assertRaises(ValueError):c.bind(None,None,None,"a"*64,"DIY-D1-002",raw,"0"*64)
+        with patch.object(c.reproduce.pack,"blob",side_effect=AssertionError("invalid registration anchor reached blob lookup")):
+            with self.assertRaisesRegex(ValueError,"^registration anchor mismatch$"):c.bind(None,None,None,"a"*64,"DIY-D1-002",raw,"0"*64)
     def summary(self,n=11,**kw):
         d={"run":n,"failures":0,"errors":0,"skipped":0,"expected_failures":0,"unexpected_successes":0,"successful":True}
         d.update(kw);return b"DIY_TEST_RESULT "+review.canonical(d)+b"\n"

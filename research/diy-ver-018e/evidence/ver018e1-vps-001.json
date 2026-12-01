@@ -1,0 +1,22 @@
+{
+  "commit": "4d40ac27e0337aa59b64198229f77db1d358458f",
+  "record_sha256": "2c59e40781ba7d5833265721f60fbd36345075f9a5e334cf968130ad35c4e9de",
+  "status": "COMPONENT_MUTATION_INCONCLUSIVE",
+  "component_counts": {
+    "DETECTED": 19,
+    "INCONCLUSIVE": 3,
+    "SURVIVED": 76
+  },
+  "combined_counts": {
+    "DETECTED": 20,
+    "INCONCLUSIVE": 3,
+    "SURVIVED": 75
+  },
+  "inconclusive": [
+    "M080",
+    "M082",
+    "M083"
+  ],
+  "acceptance": "PENDING",
+  "release_authority": false
+}
