@@ -22,3 +22,6 @@ Eight targeted negatives M051–M058 and two positive controls. Actual canonical
 
 ## 018e5c — Axis policy and evidence controls
 18 targeted negatives M059–M079 excluding M070, M076, M078; one positive policy evaluation. Actual policy, role and evidence bytes and inventories; lifecycle extension, applicability and signature dependencies mocked to isolate policy predicates. Missing-role lookup after guard bypass is an explicit assertion failure. No production changes; final cumulative replay required.
+
+## 018f — Full cumulative component replay
+All 98 original mutations, eight isolated component suites, 129 exact test IDs per mutant and baseline (12,771 scheduled tests). Tests and evaluator dependencies loaded from the same disposable Git-blob overlay. Historical baseline IDs and pinned CLI record retained; CLI is not rerun in this experiment. Component errors remain inconclusive even when earlier CLI evidence detected the mutant. Exit 2 requires no inconclusive outcomes and no combined survivors. Component-only and combined scores reported separately. No release authority or semantic correctness claim.
