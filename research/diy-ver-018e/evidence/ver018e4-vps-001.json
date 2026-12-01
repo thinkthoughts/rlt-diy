@@ -1,0 +1,9 @@
+{
+  "commit": "358502fe526641901b5e7163c545345416aa2580",
+  "tree": "2d3146a3f21b9612f7b84ecc92834f7da907a84c",
+  "record_sha256": "fd6600733205602cf7934421f65bb9bdba6492ee28b728264e5044edb5a367be",
+  "status": "TARGETED_COMPONENT_MUTATION_COMPLETE",
+  "detected": 22,
+  "acceptance": "PENDING",
+  "release_authority": false
+}

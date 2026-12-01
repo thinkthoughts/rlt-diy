@@ -13,3 +13,6 @@ Nine targeted rejection tests and two positive controls. Mock external source, p
 
 ## 018e4 — Integrated survivor controls
 22 exact rejection tests plus one positive integration control. External dependencies mocked for integration-specific predicates; historical record validation uses actual synthetic log bytes. No evaluator changes. Targeted replay checks all 22 original surviving integrated mutation bytes, exact 23 test IDs, and baseline. No full-population score claimed before cumulative replay.
+
+## 018e5a — Axis lifecycle and checkpoint controls
+18 targeted negative controls for M031–M050 excluding already detected M043 and M050, plus a positive extension control. Real canonical history/checkpoint bytes; no external mocks. Known downstream KeyError at retired-slot or absent-authorization operations explicitly fails the rejection contract. Original evaluator unchanged; no new population score before execution.
