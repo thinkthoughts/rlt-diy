@@ -16,3 +16,6 @@ Nine targeted rejection tests and two positive controls. Mock external source, p
 
 ## 018e5a — Axis lifecycle and checkpoint controls
 18 targeted negative controls for M031–M050 excluding already detected M043 and M050, plus a positive extension control. Real canonical history/checkpoint bytes; no external mocks. Known downstream KeyError at retired-slot or absent-authorization operations explicitly fails the rejection contract. Original evaluator unchanged; no new population score before execution.
+
+## 018e5b — Signed review validation
+Eight targeted negatives M051–M058 and two positive controls. Actual canonical review bodies and real Ed25519 signing/verification for key identity and positive signature roundtrip. Mock backend only for short-signature and syntax boundary controls to isolate the guards from downstream rejection. Exact test inventory, mutation-byte correspondence and clean baseline retained. No production changes or full-population claim.
