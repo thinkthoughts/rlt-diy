@@ -1,0 +1,13 @@
+{
+  "commit": "b5d49dad57ba074c0e7696127b701292e5f7a9ad",
+  "tree": "49c304af04a9ba329f899cfee3423d3998dc64ad",
+  "record_sha256": "1ca14468df35258aedb0bd3c1cf8b3e135e9ac7ab127f613f2377cba9fcc292f",
+  "status": "TARGETED_COMPONENT_MUTATION_COMPLETE",
+  "detected": [
+    "M080",
+    "M082",
+    "M083"
+  ],
+  "acceptance": "PENDING",
+  "release_authority": false
+}
