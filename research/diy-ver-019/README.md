@@ -25,3 +25,6 @@ See AUDIT-PROMPT.md. Historical VPS digests in manifest.json are operator-report
  
 ## Status
 HOLD / PENDING / release_authority false. No merge recommendation from development team. F1 and F11 retain partial scope; F7 depends on external current reference. No physical validity, semantic validity, authenticated human independence or historical execution authenticity established.
+
+## 019a — Portable raw evidence
+Run `python3 -I -S -B research/diy-ver-019/evidence_archive.py pack /tmp /tmp/diy-ver019a-evidence.tar.gz` on the VPS, then `python3 -I -S -B research/diy-ver-019/evidence_archive.py verify /tmp/diy-ver019a-evidence.tar.gz <reported archive SHA-256>`. Both expect exit 2. Archive includes the five manifest-pinned record directories and their raw logs, checks referenced log digests and all packaged file bytes, rejects symlinks and unexpected key files, and uses safe member-by-member extraction. Intermediate targeted experiments other than S1 and earlier VER-015–017 raw records are outside this bounded package; their Git summaries remain available. Review contents before sharing; logs may contain local paths. Archive integrity is not execution authenticity. No candidate changes.
