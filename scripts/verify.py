@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 PIN="f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e"
 TREE="790279f802ff30a95ccf98d9f49e08d50bea9c51"
-ENV={"PATH":"/usr/bin:/bin","LANG":"C.UTF-8","LC_ALL":"C.UTF-8","GIT_CONFIG_NOSYSTEM":"1","GIT_CONFIG_GLOBAL":"/dev/null","GIT_NO_REPLACE_OBJECTS":"1"}
+ENV={"PATH":"/usr/bin:/bin","LANG":"C.UTF-8","LC_ALL":"C.UTF-8","GIT_CONFIG_NOSYSTEM":"1","GIT_CONFIG_GLOBAL":"/dev/null","GIT_NO_REPLACE_OBJECTS":"1","GIT_ATTR_NOSYSTEM":"1"}
 CHILD_ENV={k:v for k,v in ENV.items() if not k.startswith("GIT_")}
 ROUTES={"regression":("research/diy-ver-015b/isolate.py",0,"ISOLATED_EXECUTION_MATCH","isolation.json"),
 "claim":("research/diy-ver-015b/isolate.py",6,"ISOLATED_EXECUTION_MATCH","isolation.json"),
@@ -19,6 +19,42 @@ def need(ok,msg):
 def sha(b):return hashlib.sha256(b).hexdigest()
 def git(repo,*args):
     return subprocess.run(["/usr/bin/git","--no-replace-objects","-c","core.fsmonitor=false","-c","core.hooksPath=/dev/null","-C",str(repo),*args],env=ENV,check=True,capture_output=True,timeout=120).stdout
+# DIY-VER-020b: repository-local metadata preflight. Runs before any Git command touches the
+# checkout, because status and the pinned boundary children can execute repository-configured commands.
+CONFIG_KEYS=re.compile(r"core\.(repositoryformatversion|filemode|bare|logallrefupdates|ignorecase|precomposeunicode|symlinks)|remote\..+\.(url|fetch)|branch\..+\.(remote|merge)|user\.(name|email)")
+FORBIDDEN_METADATA=("commondir","gitdir","config.worktree","shallow","modules","info/grafts","objects/info/alternates","objects/info/http-alternates")
+def regular(p,name):need(p.is_file() and not p.is_symlink(),"repository metadata: nonregular "+name)
+def preflight(repo):
+    g=repo/".git"
+    need(g.is_dir() and not g.is_symlink(),"repository metadata: .git must be a directory")
+    for n in ("","info","objects","objects/info"):
+        d=g/n if n else g
+        if d.exists() or d.is_symlink():
+            need(d.is_dir() and not d.is_symlink(),"repository metadata: nonregular "+(n or ".git"))
+            need(not any(x.is_symlink() for x in d.iterdir()),"repository metadata: symlink in "+(n or ".git"))
+    for n in FORBIDDEN_METADATA:need(not os.path.lexists(g/n),"repository metadata: "+n)
+    regular(g/"config","config");fingerprint={"config":sha((g/"config").read_bytes()),"info/attributes":None}
+    a=g/"info"/"attributes"
+    if os.path.lexists(a):
+        regular(a,"info/attributes");raw=a.read_bytes()
+        need(all(not x.strip() or x.lstrip().startswith(b"#") for x in raw.splitlines()),"repository metadata: info/attributes")
+        fingerprint["info/attributes"]=sha(raw)
+    listing=subprocess.run(["/usr/bin/git","config","--file",str(g/"config"),"--no-includes","--null","--list"],cwd="/",env=ENV,check=True,capture_output=True,timeout=120).stdout
+    values={}
+    for item in listing.split(b"\0"):
+        if not item:continue
+        key,_,value=item.partition(b"\n");key=key.decode("utf-8")
+        need(CONFIG_KEYS.fullmatch(key) is not None,"repository config key: "+key)
+        values.setdefault(key,[]).append(value)
+    need(values.get("core.repositoryformatversion",[b"0"])[-1] in (b"0",b"1"),"repository config value: core.repositoryformatversion")
+    need(all(v.lower() in (b"false",b"no",b"off",b"0") for v in values.get("core.bare",[])),"repository config value: core.bare")
+    need(git(repo,"rev-parse","--absolute-git-dir").decode().strip()==str(g),"git directory redirected")
+    need(git(repo,"rev-parse","--show-toplevel").decode().strip()==str(repo),"worktree redirected")
+    for row in git(repo,"ls-files","-s","-z").split(b"\0"):
+        if row:
+            mode,_,stage=row.split(b"\t",1)[0].split()
+            need(mode!=b"160000" and stage==b"0","index gitlink or unmerged entry")
+    return fingerprint
 def plan(repo,pin,action,out,args):
     need(re.fullmatch("[0-9a-f]{40}",pin) is not None,"full checkout commit required")
     need(action in ROUTES,"unsupported action")
@@ -33,6 +69,7 @@ def plan(repo,pin,action,out,args):
     return cmd+[str(out),*args]
 def check_boundary(repo,pin):
     need(repo==ROOT,"invoke from intended checkout")
+    fingerprint=preflight(repo)
     need(git(repo,"cat-file","-t",pin).strip()==b"commit","checkout not commit")
     need(git(repo,"rev-parse","HEAD").decode().strip()==pin,"checkout pin mismatch")
     need(not git(repo,"status","--porcelain=v1","-z","--untracked-files=all","--ignored"),"dirty or ignored checkout")
@@ -42,6 +79,7 @@ def check_boundary(repo,pin):
         p=repo/n
         need(p.is_file() and not p.is_symlink() and all(not q.is_symlink() for q in p.parents),"nonregular boundary file")
         need(p.read_bytes()==git(repo,"show",PIN+":"+n),"boundary bytes mismatch: "+n)
+    return fingerprint
 def validate_result(action,raw,out):
     script,count,status,record=ROUTES[action]
     rows=[json.loads(line) for line in raw.splitlines() if line.startswith(b"{")]
@@ -60,11 +98,11 @@ def run(repo,pin,action,out,args):
     need(sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode,"isolated invocation required")
     need(not any(k.startswith(("PYTHON","GIT_","LD_","DYLD_")) for k in os.environ),"unsafe inherited environment")
     cmd=plan(repo,pin,action,out,args)
-    check_boundary(repo,pin)
+    fingerprint=check_boundary(repo,pin)
     p=subprocess.run(cmd,cwd=repo,env=CHILD_ENV,capture_output=True,timeout=1200)
     sys.stderr.buffer.write(p.stderr)
     need(p.returncode==2,"boundary execution rejected")
-    check_boundary(repo,pin)
+    need(check_boundary(repo,pin)==fingerprint,"repository metadata changed")
     digest=validate_result(action,p.stdout,out)
     record={"schema_version":1,"status":"SUPPORTED_EXECUTION_MATCH","action":action,"checkout":pin,"boundary_commit":PIN,"boundary_tree":TREE,"boundary_record_sha256":digest,"stdout_sha256":sha(p.stdout),"stderr_sha256":sha(p.stderr),"entrypoint_sha256":sha(Path(__file__).read_bytes()),"acceptance":"PENDING","release_authority":False}
     raw=(json.dumps(record,sort_keys=True,indent=2)+"\n").encode()
