@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "source": "User-provided VER-019 auditor evidence, checked in ChatGPT execution environment",
+  "candidate_commit": "41caeb93c627b9fda8eb1660f1fe528e193961ec",
+  "candidate_tree": "c59c7f94bb602766d7453916e737b9d2f9bc31b9",
+  "assignment_commit": "d0f7b6b2541c449020c8cfe6908e7e8371d19b1c",
+  "auditor": {
+    "name": "Claude",
+    "model_reported": "Opus 5.5",
+    "identity_authenticated": false
+  },
+  "archive": {
+    "filename": "diy-ver-019-audit-evidence.tar.gz",
+    "bytes": 305170,
+    "sha256": "d26e90967e2977d384005e0960e0e998c9a69216a76ec067f9ec75b3e772275d",
+    "manifest_path": "evidence019/MANIFEST.sha256",
+    "manifest_sha256": "7da6449e98b02a0b2282401988590d690e851bc395587306e982138f8b699baa",
+    "manifest_files": 291,
+    "regular_files_including_manifest": 292,
+    "total_members": 326,
+    "manifest_digest_mismatches": 0,
+    "unlisted_regular_files": [
+      "evidence019/MANIFEST.sha256"
+    ],
+    "duplicate_member_names": 0,
+    "unsafe_member_paths_or_types": 0,
+    "detected_key_file_names": 0,
+    "detected_private_key_pem_markers": 0,
+    "archive_bytes_stored_in_git": false
+  },
+  "reports": [
+    {
+      "path": "REPORT-ARCHIVED.md",
+      "origin": "archive member evidence019/REPORT.md",
+      "sha256": "13ec730f25912c149ae84183b83f07a58d36cd3d50c80a96dec771f07a0a5477",
+      "git_blob_sha1": "8488de964400e80bbea99374e625b0e2c9efb3ea",
+      "bytes": 17664
+    },
+    {
+      "path": "REPORT-UPLOADED.md",
+      "origin": "separate user-uploaded Markdown export",
+      "sha256": "b9dd7e547440ca1d067275d1d2716c7b13ab5a469fbb27448ce9d3a0fb23a7ed",
+      "git_blob_sha1": "746044a48a652b2fc5f8e45b6c910860804d0e3b",
+      "bytes": 17741
+    }
+  ],
+  "auditor_result_records": [
+    {
+      "path": "evidence019/mutation/mut98-result.json",
+      "sha256": "e3390abae5aa845ff057e337667168918568394b9b9838c79624cb2555685a44",
+      "population": 98,
+      "tests_per_mutant": 135,
+      "executions": 13365,
+      "counts": {
+        "DETECTED": 98,
+        "SURVIVED": 0,
+        "INCONCLUSIVE": 0
+      }
+    },
+    {
+      "path": "evidence019/mutation/mutext-component-result.json",
+      "sha256": "3ca9637ed564d6d4eb4e6c680204ee9810dca1fa944190f6f1948495c5ad6aca",
+      "population": 68,
+      "executions": 9315,
+      "counts": {
+        "DETECTED": 5,
+        "SURVIVED": 61,
+        "INCONCLUSIVE": 2
+      }
+    },
+    {
+      "path": "evidence019/mutation/mutext-cli-result.json",
+      "sha256": "b59960b22831d9bc57c50f699fac66ac9c940ed9e2b70d05de9f6d70fb4812c6",
+      "population": 63,
+      "counts": {
+        "DETECTED": 37,
+        "SURVIVED": 26,
+        "INCONCLUSIVE": 0
+      }
+    }
+  ],
+  "archive_integrity_checked": true,
+  "execution_reproduced_by_developer_here": false,
+  "auditor_received_vps_archive": false,
+  "independent_audit_report_received": true,
+  "release_decision": "HOLD",
+  "acceptance": "PENDING",
+  "release_authority": false
+}
