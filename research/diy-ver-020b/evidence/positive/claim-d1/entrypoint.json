@@ -1,0 +1,14 @@
+{
+  "acceptance": "PENDING",
+  "action": "claim",
+  "boundary_commit": "f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e",
+  "boundary_record_sha256": "40bed9d3040db5bc067b8160d1f6b01b042b050602796471f8686b6512088c5f",
+  "boundary_tree": "790279f802ff30a95ccf98d9f49e08d50bea9c51",
+  "checkout": "29f08ab6f48b0212baf6536f963020be3cb4bbaf",
+  "entrypoint_sha256": "32fb5e6062a8796be69bf927eb17e21c2a1d001872d2a35a2168f9546f30a644",
+  "release_authority": false,
+  "schema_version": 1,
+  "status": "SUPPORTED_EXECUTION_MATCH",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "876fac02d72945b0db8cce03f4ebc7cd0ff46024bde008327471e948a894c9aa"
+}

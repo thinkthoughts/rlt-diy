@@ -1,0 +1,14 @@
+{
+  "acceptance": "PENDING",
+  "action": "fixture",
+  "boundary_commit": "f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e",
+  "boundary_record_sha256": "57edc8d121b88f5abf6e64ae373575445ca465e407458b286031c733dbb12093",
+  "boundary_tree": "790279f802ff30a95ccf98d9f49e08d50bea9c51",
+  "checkout": "29f08ab6f48b0212baf6536f963020be3cb4bbaf",
+  "entrypoint_sha256": "32fb5e6062a8796be69bf927eb17e21c2a1d001872d2a35a2168f9546f30a644",
+  "release_authority": false,
+  "schema_version": 1,
+  "status": "SUPPORTED_EXECUTION_MATCH",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "e427d876ba50e77d285da7a0e8d5e99178251af3cb2d69199e40c9feb77fccf7"
+}

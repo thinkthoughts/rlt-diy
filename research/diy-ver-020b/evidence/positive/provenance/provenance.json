@@ -1,0 +1,1544 @@
+{
+  "acceptance": "PENDING",
+  "checkout": "29f08ab6f48b0212baf6536f963020be3cb4bbaf",
+  "driver_sha256": "86d7ec75a7655e0fac8447c87edd587801c3df99f97068c1a428bde442e695d4",
+  "environment": {
+    "GIT_CONFIG_GLOBAL": "/dev/null",
+    "GIT_CONFIG_NOSYSTEM": "1",
+    "GIT_NO_REPLACE_OBJECTS": "1",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PATH": "/usr/bin:/bin"
+  },
+  "implementation_commit": "fb8910a334b1d4ef7da0202683def9a5f93e8ad3",
+  "implementation_tree": "29d6a6cd1dffd23ba92b1258924b7a1a92c2a261",
+  "interpreter": "/usr/bin/python3",
+  "inventory_sha256": "4e18e4cdafe41ad6aa3b52deb1092d0ef515a2869b7d3111453c31bd5756fdaa",
+  "operator_authenticated": false,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "release_authority": false,
+  "runner_sha256": "8b9325b30880ddab1a951542a3f5304ede120ffa1405121f33633444be15d3d4",
+  "schema_version": 1,
+  "status": "EXACT_TEST_INVENTORY_MATCH",
+  "suites": [
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_verify.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "d1",
+      "research_modules": {
+        "modules_after": {
+          "test_verify": {
+            "path": "/tmp/tmpe60wzo5s/package/d1/test_verify.py",
+            "sha256": "8813ff4628e3ba87d6fc79ba1b832955e7f172f1a84888a5135c02816247a757"
+          },
+          "verify": {
+            "path": "/tmp/tmpe60wzo5s/package/d1/verify.py",
+            "sha256": "e763432050d6e5bad1a6ea6cbd80cf37bf33375f58ada4d6954f24f31af0be7a"
+          }
+        },
+        "modules_before": {
+          "test_verify": {
+            "path": "/tmp/tmpe60wzo5s/package/d1/test_verify.py",
+            "sha256": "8813ff4628e3ba87d6fc79ba1b832955e7f172f1a84888a5135c02816247a757"
+          },
+          "verify": {
+            "path": "/tmp/tmpe60wzo5s/package/d1/verify.py",
+            "sha256": "e763432050d6e5bad1a6ea6cbd80cf37bf33375f58ada4d6954f24f31af0be7a"
+          }
+        }
+      },
+      "stderr_sha256": "ab312a154a9bd69ed451e48a400835648fdc041f417351dd94546e7609c95781",
+      "stdout_sha256": "1de68274e6714ea0f04ebd446826145ae9ff14dfe28f8bef67de2e93e00fd30c",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/package/d1",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_verify.Checks.test_bad_rows",
+        "test_verify.Checks.test_context_rule",
+        "test_verify.Checks.test_duplicate_fixture",
+        "test_verify.Checks.test_duplicate_json_key",
+        "test_verify.Checks.test_gate",
+        "test_verify.Checks.test_missing_duplicate",
+        "test_verify.Checks.test_output_totals",
+        "test_verify.Checks.test_permutation",
+        "test_verify.Checks.test_schema",
+        "test_verify.Checks.test_valid",
+        "test_verify.Checks.test_zero_denominator"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_verify.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "s1",
+      "research_modules": {
+        "modules_after": {
+          "test_verify": {
+            "path": "/tmp/tmpe60wzo5s/package/s1/test_verify.py",
+            "sha256": "e4118dfa1fec5cb716ce019bfefdb32127cd6018ddea038e9f810366c7e9d2ab"
+          },
+          "verify": {
+            "path": "/tmp/tmpe60wzo5s/package/s1/verify.py",
+            "sha256": "070b17980e4e9588a266840c0f507fed427c5943061d531f8889dd83e6d61c7f"
+          }
+        },
+        "modules_before": {
+          "test_verify": {
+            "path": "/tmp/tmpe60wzo5s/package/s1/test_verify.py",
+            "sha256": "e4118dfa1fec5cb716ce019bfefdb32127cd6018ddea038e9f810366c7e9d2ab"
+          },
+          "verify": {
+            "path": "/tmp/tmpe60wzo5s/package/s1/verify.py",
+            "sha256": "070b17980e4e9588a266840c0f507fed427c5943061d531f8889dd83e6d61c7f"
+          }
+        }
+      },
+      "stderr_sha256": "1ba9417bb9633e2dfffe44124aa1852747dfbf25399925f7462b38a0c512a5b1",
+      "stdout_sha256": "8e6b6706b2a8d3594c8d49c4bd54e30f028d86b428e6b472af190e1170319faf",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/package/s1",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_verify.Checks.test_duplicate_json_key",
+        "test_verify.Checks.test_duplicate_run",
+        "test_verify.Checks.test_exact_decimal",
+        "test_verify.Checks.test_gate",
+        "test_verify.Checks.test_interval_continuity",
+        "test_verify.Checks.test_invalid_decimal",
+        "test_verify.Checks.test_inverted",
+        "test_verify.Checks.test_missing_data",
+        "test_verify.Checks.test_overlap_and_touch",
+        "test_verify.Checks.test_positive_work",
+        "test_verify.Checks.test_uncertain_work",
+        "test_verify.Checks.test_valid"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_verify.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-002",
+      "research_modules": {
+        "modules_after": {
+          "test_verify": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-002/test_verify.py",
+            "sha256": "619c83f7e8cab48684390a842577a489cbc65efcfa27c0e279aaf97815ca32a8"
+          },
+          "verify": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-002/verify.py",
+            "sha256": "4a293359f958765570183930df87c11b118a73a250980696d09bbe49e08fb56c"
+          }
+        },
+        "modules_before": {
+          "test_verify": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-002/test_verify.py",
+            "sha256": "619c83f7e8cab48684390a842577a489cbc65efcfa27c0e279aaf97815ca32a8"
+          },
+          "verify": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-002/verify.py",
+            "sha256": "4a293359f958765570183930df87c11b118a73a250980696d09bbe49e08fb56c"
+          }
+        }
+      },
+      "stderr_sha256": "3f9550d3f229388b1f866aed135fcd2515dc566c8d7fb07db130bc7a24d5955f",
+      "stdout_sha256": "ca3a37aaaab601bfa8f0ab6d3aa9c0ab4752777725c14677fcd27e1809a68dbf",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-002",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_verify.Checks.test_approval",
+        "test_verify.Checks.test_current_inventory",
+        "test_verify.Checks.test_duplicate_json_key",
+        "test_verify.Checks.test_duplicate_record",
+        "test_verify.Checks.test_evidence_reference",
+        "test_verify.Checks.test_forged_execution",
+        "test_verify.Checks.test_frozen_tamper_and_symlink",
+        "test_verify.Checks.test_gate",
+        "test_verify.Checks.test_missing_axis",
+        "test_verify.Checks.test_missing_obligation",
+        "test_verify.Checks.test_missing_record",
+        "test_verify.Checks.test_nonfinite",
+        "test_verify.Checks.test_physical_claim",
+        "test_verify.Checks.test_status_promotions",
+        "test_verify.Checks.test_test_counts",
+        "test_verify.Checks.test_wrong_candidate"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_package.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-003",
+      "research_modules": {
+        "modules_after": {
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "test_package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/test_package.py",
+            "sha256": "3453cbd2a285463666435b79467028185e6e47e27963238abdbdf6cd5973cb46"
+          }
+        },
+        "modules_before": {
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "test_package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/test_package.py",
+            "sha256": "3453cbd2a285463666435b79467028185e6e47e27963238abdbdf6cd5973cb46"
+          }
+        }
+      },
+      "stderr_sha256": "434e215f46710043090979052a1486dfa7e9b4394f0cf1e949ba1d337c4bd215",
+      "stdout_sha256": "bf4fd2103a7f64966c0dce3d8ee6b764622994478ddad385e3e95edc1af87827",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_package.Checks.test_approval",
+        "test_package.Checks.test_duplicate_key",
+        "test_package.Checks.test_empty_manifest",
+        "test_package.Checks.test_extra_directory",
+        "test_package.Checks.test_extra_manifest_entry",
+        "test_package.Checks.test_extra_payload",
+        "test_package.Checks.test_gate",
+        "test_package.Checks.test_invalid_path",
+        "test_package.Checks.test_joint_tamper",
+        "test_package.Checks.test_missing_manifest_entry",
+        "test_package.Checks.test_missing_payload",
+        "test_package.Checks.test_no_overwrite",
+        "test_package.Checks.test_positive",
+        "test_package.Checks.test_symlink",
+        "test_package.Checks.test_tamper_payload"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_offline.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-004",
+      "research_modules": {
+        "modules_after": {
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "test_offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/test_offline.py",
+            "sha256": "3775ef0d3d1e428a1d284f2af966752c21fc53c5d18901dc3cefc1dcad4bf92a"
+          }
+        },
+        "modules_before": {
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "test_offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/test_offline.py",
+            "sha256": "3775ef0d3d1e428a1d284f2af966752c21fc53c5d18901dc3cefc1dcad4bf92a"
+          }
+        }
+      },
+      "stderr_sha256": "2962c4b2b788982448d8758846b0ff6bd4f33aa49c0144c49f70618e9079ef22",
+      "stdout_sha256": "ae0e8f0b3120101ac999cb2c6be3a161c07570b927951c33595e21c3fd792467",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_offline.Checks.test_commitment_tamper",
+        "test_offline.Checks.test_duplicate_commitment_key",
+        "test_offline.Checks.test_empty_commitment",
+        "test_offline.Checks.test_extra_dir",
+        "test_offline.Checks.test_extra_file",
+        "test_offline.Checks.test_forged_approval",
+        "test_offline.Checks.test_gate",
+        "test_offline.Checks.test_joint_tamper",
+        "test_offline.Checks.test_malformed_anchor",
+        "test_offline.Checks.test_missing_file",
+        "test_offline.Checks.test_payload_tamper",
+        "test_offline.Checks.test_positive",
+        "test_offline.Checks.test_refuse_inside_package",
+        "test_offline.Checks.test_refuse_overwrite",
+        "test_offline.Checks.test_reissued_commitment",
+        "test_offline.Checks.test_symlink",
+        "test_offline.Checks.test_wrong_anchor"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_review.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-005",
+      "research_modules": {
+        "modules_after": {
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/test_review.py",
+            "sha256": "7a975ba254d45e4a5a382e5d0f937c46dbec8dce38e6bb09b30534fd40e4edf6"
+          }
+        },
+        "modules_before": {
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/test_review.py",
+            "sha256": "7a975ba254d45e4a5a382e5d0f937c46dbec8dce38e6bb09b30534fd40e4edf6"
+          }
+        }
+      },
+      "stderr_sha256": "86c82d62be84987ec514e1f0bc5481dc1066eea7726eda6a10e61b54c09e68ff",
+      "stdout_sha256": "b83fbee8a443387a4589f3eeadf659b6fe5cab391b8d7815fee713bf2c21006a",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_review.Checks.test_duplicate_key",
+        "test_review.Checks.test_fabricated_release",
+        "test_review.Checks.test_gate",
+        "test_review.Checks.test_joint_policy_tamper",
+        "test_review.Checks.test_no_overwrite",
+        "test_review.Checks.test_positive",
+        "test_review.Checks.test_reviewer_denied",
+        "test_review.Checks.test_scope_denied",
+        "test_review.Checks.test_self_review",
+        "test_review.Checks.test_tampered_decision",
+        "test_review.Checks.test_tampered_evidence",
+        "test_review.Checks.test_tampered_signature",
+        "test_review.Checks.test_wrong_key",
+        "test_review.Checks.test_wrong_policy_anchor",
+        "test_review.Checks.test_wrong_subject"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_resolve.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-006",
+      "research_modules": {
+        "modules_after": {
+          "resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/resolve.py",
+            "sha256": "d8a5858f69d355dedf17ee7773f1a71436a463d9d39ff6d7b757aa15e05feeed"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/test_resolve.py",
+            "sha256": "0df7ea506265f1849d15316d22afefef999975fd89c5e27723bee944da356f90"
+          }
+        },
+        "modules_before": {
+          "resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/resolve.py",
+            "sha256": "d8a5858f69d355dedf17ee7773f1a71436a463d9d39ff6d7b757aa15e05feeed"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/test_resolve.py",
+            "sha256": "0df7ea506265f1849d15316d22afefef999975fd89c5e27723bee944da356f90"
+          }
+        }
+      },
+      "stderr_sha256": "750545b339db460d5af7bfc4980cc549a5d52d209ca5e5661dc92eab4ac23de8",
+      "stdout_sha256": "998293e1f1b606c2e1b27bb3b05846dc25b8f8ae4e402c266535848de8af4f63",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_resolve.Checks.test_all_pass_not_approval",
+        "test_resolve.Checks.test_changed_evidence",
+        "test_resolve.Checks.test_changed_scope_policy",
+        "test_resolve.Checks.test_dsc_like_mixed_result",
+        "test_resolve.Checks.test_duplicate_review_id",
+        "test_resolve.Checks.test_gate",
+        "test_resolve.Checks.test_incomplete_review",
+        "test_resolve.Checks.test_missing_evidence",
+        "test_resolve.Checks.test_no_reviews",
+        "test_resolve.Checks.test_partial_pass",
+        "test_resolve.Checks.test_removed_obligation",
+        "test_resolve.Checks.test_reported_pending",
+        "test_resolve.Checks.test_signed_wrong_evidence",
+        "test_resolve.Checks.test_symlink_evidence",
+        "test_resolve.Checks.test_wrong_policy_anchor"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_lifecycle.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-007",
+      "research_modules": {
+        "modules_after": {
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "test_lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/test_lifecycle.py",
+            "sha256": "70cd17cd49b2c2e29f871efb33b60a80b4723ae1537beea5ed444eb68631079c"
+          }
+        },
+        "modules_before": {
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "test_lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/test_lifecycle.py",
+            "sha256": "70cd17cd49b2c2e29f871efb33b60a80b4723ae1537beea5ed444eb68631079c"
+          }
+        }
+      },
+      "stderr_sha256": "d9c1d441e6e3d68936cdac4c2cbec5a737a415273f1095354e0a239e17b520b5",
+      "stdout_sha256": "7f30a98e2dbf592a5d04a170d277a2e19b46f9bbb34d8153dc1b3cbead385a01",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_lifecycle.Checks.test_broken_chain",
+        "test_lifecycle.Checks.test_envelope_replay",
+        "test_lifecycle.Checks.test_gate",
+        "test_lifecycle.Checks.test_history_tamper",
+        "test_lifecycle.Checks.test_key_revocation",
+        "test_lifecycle.Checks.test_positive",
+        "test_lifecycle.Checks.test_review_replay",
+        "test_lifecycle.Checks.test_revocation",
+        "test_lifecycle.Checks.test_revoked_authorization_reuse",
+        "test_lifecycle.Checks.test_revoked_key_reauthorization",
+        "test_lifecycle.Checks.test_revoked_review",
+        "test_lifecycle.Checks.test_rollback_against_current_anchor",
+        "test_lifecycle.Checks.test_stale_subject",
+        "test_lifecycle.Checks.test_subject_change",
+        "test_lifecycle.Checks.test_subject_replay",
+        "test_lifecycle.Checks.test_supersession",
+        "test_lifecycle.Checks.test_withdrawal",
+        "test_lifecycle.Checks.test_withdrawn_replay",
+        "test_lifecycle.Checks.test_wrong_supersession"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_integrate.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-008",
+      "research_modules": {
+        "modules_after": {
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/integrate.py",
+            "sha256": "f37be5a3d5d0ae8886b13470e7cc99bee2aa85cc960c76dc4ac242bdb1595142"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/resolve.py",
+            "sha256": "d8a5858f69d355dedf17ee7773f1a71436a463d9d39ff6d7b757aa15e05feeed"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/test_integrate.py",
+            "sha256": "b5dd7dfabd3a36661fb9f505654bf660706d46f790c44f3484d35acb0514ac9a"
+          }
+        },
+        "modules_before": {
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/integrate.py",
+            "sha256": "f37be5a3d5d0ae8886b13470e7cc99bee2aa85cc960c76dc4ac242bdb1595142"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/resolve.py",
+            "sha256": "d8a5858f69d355dedf17ee7773f1a71436a463d9d39ff6d7b757aa15e05feeed"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/test_integrate.py",
+            "sha256": "b5dd7dfabd3a36661fb9f505654bf660706d46f790c44f3484d35acb0514ac9a"
+          }
+        }
+      },
+      "stderr_sha256": "24fd8d1ae9a2d805064220652e6180329b2f4e35bfde5121696e532a1b67c7f5",
+      "stdout_sha256": "05a54e12e8b6cb1b8e4efdfb693c3c6199bba71925722611fe45ec818c0d3089",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_integrate.Checks.test_all_pass",
+        "test_integrate.Checks.test_checkpoint_tamper",
+        "test_integrate.Checks.test_envelope_tamper",
+        "test_integrate.Checks.test_evidence_tamper",
+        "test_integrate.Checks.test_failure",
+        "test_integrate.Checks.test_gate",
+        "test_integrate.Checks.test_missing_current",
+        "test_integrate.Checks.test_package_tamper",
+        "test_integrate.Checks.test_partial",
+        "test_integrate.Checks.test_pending",
+        "test_integrate.Checks.test_policy_tamper",
+        "test_integrate.Checks.test_revoked",
+        "test_integrate.Checks.test_subject_mismatch",
+        "test_integrate.Checks.test_wrong_anchor"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_audit.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-009",
+      "research_modules": {
+        "modules_after": {
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/integrate.py",
+            "sha256": "f37be5a3d5d0ae8886b13470e7cc99bee2aa85cc960c76dc4ac242bdb1595142"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/resolve.py",
+            "sha256": "d8a5858f69d355dedf17ee7773f1a71436a463d9d39ff6d7b757aa15e05feeed"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_audit": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-009/test_audit.py",
+            "sha256": "0b07285100d19ce7130e2ff384ae34181769b79644f7255555eb71a8eadb162c"
+          },
+          "test_integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/test_integrate.py",
+            "sha256": "b5dd7dfabd3a36661fb9f505654bf660706d46f790c44f3484d35acb0514ac9a"
+          }
+        },
+        "modules_before": {
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/integrate.py",
+            "sha256": "f37be5a3d5d0ae8886b13470e7cc99bee2aa85cc960c76dc4ac242bdb1595142"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "resolve": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006/resolve.py",
+            "sha256": "d8a5858f69d355dedf17ee7773f1a71436a463d9d39ff6d7b757aa15e05feeed"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_audit": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-009/test_audit.py",
+            "sha256": "0b07285100d19ce7130e2ff384ae34181769b79644f7255555eb71a8eadb162c"
+          },
+          "test_integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008/test_integrate.py",
+            "sha256": "b5dd7dfabd3a36661fb9f505654bf660706d46f790c44f3484d35acb0514ac9a"
+          }
+        }
+      },
+      "stderr_sha256": "4c3c28e6ce87945228cf0275562b5a1253857576857d243c8b873a3c5377e093",
+      "stdout_sha256": "978ada7eb6a0d61a3968c10679ebbf566ac4967fc97e90d53a62baa0a2ea19f6",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-006",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-008",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-009",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_audit.Audit.test_authorization_key_mismatch",
+        "test_audit.Audit.test_authorization_policy_mismatch",
+        "test_audit.Audit.test_authorization_reviewer_mismatch",
+        "test_audit.Audit.test_characterize_cross_stream_reuse",
+        "test_audit.Audit.test_characterize_exit_two_ambiguity",
+        "test_audit.Audit.test_characterize_one_key_all_scopes",
+        "test_audit.Audit.test_characterize_unrelated_evidence_and_source",
+        "test_audit.Audit.test_positive_control",
+        "test_audit.Audit.test_revoked_key_current_files_rejected",
+        "test_audit.Audit.test_rollback_against_new_external_anchor",
+        "test_audit.Audit.test_scope_policy_inventory_omission",
+        "test_audit.Audit.test_signature_corruption_reanchored_history",
+        "test_audit.Audit.test_valid_envelope_wrong_lifecycle_digest",
+        "test_audit.Audit.test_valid_envelope_wrong_review_id",
+        "test_audit.Audit.test_withdrawn_files_rejected",
+        "test_audit.Audit.test_wrong_package_even_with_valid_commitment"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_reproduce.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-010a",
+      "research_modules": {
+        "modules_after": {
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "test_reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/test_reproduce.py",
+            "sha256": "16719c7fb796faa1f2ffe147d0d9c03bc4356392b31e5c659b0f9483683c6199"
+          }
+        },
+        "modules_before": {
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "test_reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/test_reproduce.py",
+            "sha256": "16719c7fb796faa1f2ffe147d0d9c03bc4356392b31e5c659b0f9483683c6199"
+          }
+        }
+      },
+      "stderr_sha256": "9c5b7cd66900c6dd810d70e9e6bbdc63fb07536773fbd55784239db71529761b",
+      "stdout_sha256": "569fd76bf2d304d8fa3ee0ac91c7678eb826def60dd3477dfe2e1603e45c9345",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_reproduce.Checks.test_dirty_checkout",
+        "test_reproduce.Checks.test_exception",
+        "test_reproduce.Checks.test_execution_failure",
+        "test_reproduce.Checks.test_existing_output",
+        "test_reproduce.Checks.test_inside_repo",
+        "test_reproduce.Checks.test_pending_distinct",
+        "test_reproduce.Checks.test_scoped_result",
+        "test_reproduce.Checks.test_usage_distinct",
+        "test_reproduce.Checks.test_wrong_layer_status"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_trust.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-010b",
+      "research_modules": {
+        "modules_after": {
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_trust": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b/test_trust.py",
+            "sha256": "394050ec65f49f286a355d1437b9fdd0cc729cbace2c86076e0b679f3439bcc2"
+          },
+          "trust": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b/trust.py",
+            "sha256": "34292825b3ed744343463525c72b68c96035c91cdf37857c108c97114e6f5986"
+          }
+        },
+        "modules_before": {
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_trust": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b/test_trust.py",
+            "sha256": "394050ec65f49f286a355d1437b9fdd0cc729cbace2c86076e0b679f3439bcc2"
+          },
+          "trust": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b/trust.py",
+            "sha256": "34292825b3ed744343463525c72b68c96035c91cdf37857c108c97114e6f5986"
+          }
+        }
+      },
+      "stderr_sha256": "f8eb45615a81f5235d4ee7c4099c560faca1f6bf2881095ba6ce23b82512890e",
+      "stdout_sha256": "103136fb89d75408a237c0930f22a26a1c57ec5e0aaf3815f77dd95a80edcba1",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_trust.Checks.test_author_key",
+        "test_trust.Checks.test_duplicate_key",
+        "test_trust.Checks.test_duplicate_review_id",
+        "test_trust.Checks.test_duplicate_reviewer",
+        "test_trust.Checks.test_duplicate_vote",
+        "test_trust.Checks.test_equal_checkpoint",
+        "test_trust.Checks.test_extension",
+        "test_trust.Checks.test_failure_blocks",
+        "test_trust.Checks.test_fork",
+        "test_trust.Checks.test_impossible_quorum",
+        "test_trust.Checks.test_pending",
+        "test_trust.Checks.test_quorum",
+        "test_trust.Checks.test_rollback",
+        "test_trust.Checks.test_signature_stream_tamper",
+        "test_trust.Checks.test_stream_switch",
+        "test_trust.Checks.test_usage",
+        "test_trust.Checks.test_wrong_authorization",
+        "test_trust.Checks.test_wrong_policy_anchor",
+        "test_trust.Checks.test_wrong_stream"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_profile.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-010c",
+      "research_modules": {
+        "modules_after": {
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_profile": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/test_profile.py",
+            "sha256": "cbb106f6747933ab70147a016b7f76932eacf6ec0a80f0a6c7dee9ec9fff4d31"
+          }
+        },
+        "modules_before": {
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_profile": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/test_profile.py",
+            "sha256": "cbb106f6747933ab70147a016b7f76932eacf6ec0a80f0a6c7dee9ec9fff4d31"
+          }
+        }
+      },
+      "stderr_sha256": "feaac3ef8447430c34bc718996eed6dfa4ef247f1ffc998a5aba631a38160b18",
+      "stdout_sha256": "0dac7078d6816e26be1c9160ec21a86a887d4da5f2b4bd2a66418e33aeccfc70",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_profile.Checks.test_all_profiles",
+        "test_profile.Checks.test_anchor",
+        "test_profile.Checks.test_deferred",
+        "test_profile.Checks.test_deferred_no_trigger",
+        "test_profile.Checks.test_extra_axis",
+        "test_profile.Checks.test_extra_required",
+        "test_profile.Checks.test_invalid_category",
+        "test_profile.Checks.test_mandatory_deferred",
+        "test_profile.Checks.test_mandatory_inapplicable",
+        "test_profile.Checks.test_mathematics",
+        "test_profile.Checks.test_missing_rationale",
+        "test_profile.Checks.test_missing_tool",
+        "test_profile.Checks.test_no_approval",
+        "test_profile.Checks.test_preflight",
+        "test_profile.Checks.test_required_omission",
+        "test_profile.Checks.test_sustainability_physical",
+        "test_profile.Checks.test_usage"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_consolidate.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-011",
+      "research_modules": {
+        "modules_after": {
+          "consolidate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011/consolidate.py",
+            "sha256": "82a09233506e493307bed378c8df8269eed7c5efdc3f8d2225fb59089d852cbd"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_consolidate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011/test_consolidate.py",
+            "sha256": "e7da7d7d30cd4f095bf43f9ba0832646a243c3e5e2ad0f8ac3782f70c23a7d56"
+          },
+          "trust": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b/trust.py",
+            "sha256": "34292825b3ed744343463525c72b68c96035c91cdf37857c108c97114e6f5986"
+          }
+        },
+        "modules_before": {
+          "consolidate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011/consolidate.py",
+            "sha256": "82a09233506e493307bed378c8df8269eed7c5efdc3f8d2225fb59089d852cbd"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_consolidate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011/test_consolidate.py",
+            "sha256": "e7da7d7d30cd4f095bf43f9ba0832646a243c3e5e2ad0f8ac3782f70c23a7d56"
+          },
+          "trust": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b/trust.py",
+            "sha256": "34292825b3ed744343463525c72b68c96035c91cdf37857c108c97114e6f5986"
+          }
+        }
+      },
+      "stderr_sha256": "7bd53de996b1d222d22b592ef327b67d4779b682879dc9a11a82dcefee38552d",
+      "stdout_sha256": "692b9bc194997875252f024c396bed5f6b6931ff5d96c8c41661b12814b3dfdf",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010b",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_consolidate.Checks.test_all_reports_pass_no_approval",
+        "test_consolidate.Checks.test_applicability_omission",
+        "test_consolidate.Checks.test_changed_evidence",
+        "test_consolidate.Checks.test_environment_failure_propagates",
+        "test_consolidate.Checks.test_failure_blocks",
+        "test_consolidate.Checks.test_missing_review",
+        "test_consolidate.Checks.test_pending",
+        "test_consolidate.Checks.test_policy_anchor",
+        "test_consolidate.Checks.test_resolved_axis",
+        "test_consolidate.Checks.test_revocation",
+        "test_consolidate.Checks.test_source_failure_propagates",
+        "test_consolidate.Checks.test_usage",
+        "test_consolidate.Checks.test_wrong_authorization_policy",
+        "test_consolidate.Checks.test_wrong_stream_signature"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_axis_review.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-011a",
+      "research_modules": {
+        "modules_after": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/test_axis_review.py",
+            "sha256": "c590e2c9d7673305d54412d8d79be2f940ca363ae9b4e7561560c124d2ef1bea"
+          }
+        },
+        "modules_before": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/test_axis_review.py",
+            "sha256": "c590e2c9d7673305d54412d8d79be2f940ca363ae9b4e7561560c124d2ef1bea"
+          }
+        }
+      },
+      "stderr_sha256": "09cd0e1a4b18c3c534752e9542f359b82689044be1facd6585982d9d3c2e9525",
+      "stdout_sha256": "2744c2c198bcedf4254b346e5d3ed85ab5700781c2f889168c8c31053d48f654",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_axis_review.Checks.test_all_ten",
+        "test_axis_review.Checks.test_author_key",
+        "test_axis_review.Checks.test_changed_evidence",
+        "test_axis_review.Checks.test_missing_required_axis",
+        "test_axis_review.Checks.test_pending",
+        "test_axis_review.Checks.test_revoke_key",
+        "test_axis_review.Checks.test_revoke_one",
+        "test_axis_review.Checks.test_revoked_file",
+        "test_axis_review.Checks.test_role_alias",
+        "test_axis_review.Checks.test_rollback",
+        "test_axis_review.Checks.test_source_scope_pending",
+        "test_axis_review.Checks.test_supersede_one",
+        "test_axis_review.Checks.test_two_current",
+        "test_axis_review.Checks.test_usage",
+        "test_axis_review.Checks.test_withdraw_one",
+        "test_axis_review.Checks.test_wrong_stream",
+        "test_axis_review.Checks.test_wrong_supersession"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_claim.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-011b",
+      "research_modules": {
+        "modules_after": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/claim.py",
+            "sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/test_claim.py",
+            "sha256": "3d86dfd52766293d7d39f2fc41e334dd80488ebe6b2eab20442e869deb87b685"
+          }
+        },
+        "modules_before": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/claim.py",
+            "sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/test_claim.py",
+            "sha256": "3d86dfd52766293d7d39f2fc41e334dd80488ebe6b2eab20442e869deb87b685"
+          }
+        }
+      },
+      "stderr_sha256": "17143d6c6c2306317d77055abffd9018fbeaf73bedbd15dcb613576487c3afe9",
+      "stdout_sha256": "cc19ff23c7cc48687c8a368817092d9eeb47804d00b1f266392b2b57e5749666",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_claim.Checks.test_anchor",
+        "test_claim.Checks.test_d1",
+        "test_claim.Checks.test_duplicate_summary",
+        "test_claim.Checks.test_failed_exit",
+        "test_claim.Checks.test_gate",
+        "test_claim.Checks.test_gate_no_approval",
+        "test_claim.Checks.test_gate_wrong_exit",
+        "test_claim.Checks.test_gate_wrong_result",
+        "test_claim.Checks.test_registration_tamper",
+        "test_claim.Checks.test_s1",
+        "test_claim.Checks.test_skips",
+        "test_claim.Checks.test_summary",
+        "test_claim.Checks.test_unknown",
+        "test_claim.Checks.test_usage",
+        "test_claim.Checks.test_zero_tests"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_integrate.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-012",
+      "research_modules": {
+        "modules_after": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/claim.py",
+            "sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a"
+          },
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012/integrate.py",
+            "sha256": "f8fdd950409975b67ae0bd0e7314fdc8ce0549fececaca1615d20e918d4b593b"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012/test_integrate.py",
+            "sha256": "9e53e57fd0a1b9e6081b56a39b2014d70dd417531d5434c3eed2e6539ea99681"
+          }
+        },
+        "modules_before": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/claim.py",
+            "sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a"
+          },
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012/integrate.py",
+            "sha256": "f8fdd950409975b67ae0bd0e7314fdc8ce0549fececaca1615d20e918d4b593b"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012/test_integrate.py",
+            "sha256": "9e53e57fd0a1b9e6081b56a39b2014d70dd417531d5434c3eed2e6539ea99681"
+          }
+        }
+      },
+      "stderr_sha256": "48615ef8372e2cf1e7661ccd09fdf69ec994ee8c05eb6ac9c59e265a7a384415",
+      "stdout_sha256": "6056a7b54c38763dd3db35f6fd0411c12192344aadb041ef29c8f5f8ff127a47",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_integrate.Checks.test_boolean_version",
+        "test_integrate.Checks.test_command_tamper",
+        "test_integrate.Checks.test_extra_field",
+        "test_integrate.Checks.test_log_tamper",
+        "test_integrate.Checks.test_no_release",
+        "test_integrate.Checks.test_record",
+        "test_integrate.Checks.test_record_result_tamper",
+        "test_integrate.Checks.test_registration_tamper",
+        "test_integrate.Checks.test_signature",
+        "test_integrate.Checks.test_tampered_signature",
+        "test_integrate.Checks.test_unknown_claim",
+        "test_integrate.Checks.test_usage",
+        "test_integrate.Checks.test_wrong_key_digest",
+        "test_integrate.Checks.test_wrong_record",
+        "test_integrate.Checks.test_wrong_run"
+      ]
+    },
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "/home/claude/work/impl/research/diy-ver-015c/driver.py",
+        "test_fixture.py"
+      ],
+      "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=1, no_user_site=1, no_site=1, ignore_environment=1, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=1, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=True, int_max_str_digits=4300)",
+      "name": "ver-012a",
+      "research_modules": {
+        "modules_after": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/claim.py",
+            "sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a"
+          },
+          "fixture": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012a/fixture.py",
+            "sha256": "ff988990c75fe99f0351a5b2c5bb8418ebda4d15bf4728f8fbc121d255b21201"
+          },
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012/integrate.py",
+            "sha256": "f8fdd950409975b67ae0bd0e7314fdc8ce0549fececaca1615d20e918d4b593b"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_fixture": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012a/test_fixture.py",
+            "sha256": "73bad5dfbdf30e2b5c92ba4ca437e509b81d9093499cb74e36c7bb4e3cc57422"
+          }
+        },
+        "modules_before": {
+          "axis_review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a/axis_review.py",
+            "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+          },
+          "claim": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b/claim.py",
+            "sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a"
+          },
+          "fixture": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012a/fixture.py",
+            "sha256": "ff988990c75fe99f0351a5b2c5bb8418ebda4d15bf4728f8fbc121d255b21201"
+          },
+          "integrate": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012/integrate.py",
+            "sha256": "f8fdd950409975b67ae0bd0e7314fdc8ce0549fececaca1615d20e918d4b593b"
+          },
+          "lifecycle": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007/lifecycle.py",
+            "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+          },
+          "offline": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004/offline.py",
+            "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+          },
+          "package": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003/package.py",
+            "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+          },
+          "profile_check": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c/profile_check.py",
+            "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+          },
+          "reproduce": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a/reproduce.py",
+            "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+          },
+          "review": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005/review.py",
+            "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+          },
+          "test_fixture": {
+            "path": "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012a/test_fixture.py",
+            "sha256": "73bad5dfbdf30e2b5c92ba4ca437e509b81d9093499cb74e36c7bb4e3cc57422"
+          }
+        }
+      },
+      "stderr_sha256": "6384684322ac8d53c721987e31054e462d9a2afd9a9123f809b938a4416beda4",
+      "stdout_sha256": "60f394b261bd6fb6bc9bb505c6c229357afbcaaf2bddb9ec2f3bc5604de912ff",
+      "sys_path": [
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-004",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-003",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011b",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-011a",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-010c",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-007",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-005",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012",
+        "/tmp/tmpe60wzo5s/frozen/research/diy-ver-012a",
+        "/usr/lib/python313.zip",
+        "/usr/lib/python3.13",
+        "/usr/lib/python3.13/lib-dynload"
+      ],
+      "test_ids": [
+        "test_fixture.Checks.test_existing_output",
+        "test_fixture.Checks.test_inside_repo",
+        "test_fixture.Checks.test_keypair",
+        "test_fixture.Checks.test_unknown_claim",
+        "test_fixture.Checks.test_usage",
+        "test_fixture.Checks.test_write"
+      ]
+    }
+  ],
+  "test_count": 262
+}

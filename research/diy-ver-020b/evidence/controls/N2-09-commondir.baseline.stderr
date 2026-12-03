@@ -1,0 +1,1 @@
+REJECT: Command '['/usr/bin/git', '--no-replace-objects', '-c', 'core.fsmonitor=false', '-c', 'core.hooksPath=/dev/null', '-C', '/tmp/tmpktqo1orl/repo', 'cat-file', '-t', 'd0f7b6b2541c449020c8cfe6908e7e8371d19b1c']' returned non-zero exit status 128.
