@@ -34,6 +34,8 @@ MUTANTS=[
  ("M17","R9 unknown policy version accepted",A,'version in (1,2),"policy version or old anchor"','version in (1,2,3),"policy version or old anchor"',TESTS),
  ("M18","R9 schema-2 field not admitted",A,'+(("dissent_resolutions",) if version==2 else ())','+()',TESTS),
  ("M19","R9 schema-1 admits resolutions",A,'resolutions=resolutions_syntax(p["dissent_resolutions"]) if version==2 else []','resolutions=resolutions_syntax(raw_policy.get("dissent_resolutions",[]))',TESTS),
+ ("M19b","R9 schema-1 admits optional resolutions (key set and parse)",A,[('+(("dissent_resolutions",) if version==2 else ())','+(("dissent_resolutions",) if version==2 or (type(raw_policy) is dict and "dissent_resolutions" in raw_policy) else ())'),
+    ('resolutions=resolutions_syntax(p["dissent_resolutions"]) if version==2 else []','resolutions=resolutions_syntax(raw_policy.get("dissent_resolutions",[]))')],None,TESTS),
  ("M20","resolution applied but dissent not released",A,'resolved.add(prior[d]);applied.append(','applied.append(',TESTS),
  ("M21","relation: cosmetic and successor swapped",A,'x["commit"]==current["commit"] and x["artifact_anchor_sha256"]==current["artifact_anchor_sha256"]:return "COSMETIC_VARIANT"','x["commit"]!=current["commit"] or x["artifact_anchor_sha256"]!=current["artifact_anchor_sha256"]:return "COSMETIC_VARIANT"',TESTS),
  ("M22","repository key: host case kept",A,'(m.group(1)+m.group(2)).lower()','(m.group(1)+m.group(2))',TESTS),
@@ -45,6 +47,7 @@ MUTANTS=[
 # Equivalent (defense in depth), with the reason they cannot be killed through the public interface:
 EQUIVALENT={
  "M04":"Every CURRENT record belongs to the current subject: SET_SUBJECT retires all active slots, so a current review on another subject cannot exist.",
+ "M19":"Schema-1 policies pass review.obj with the exact schema-1 key set, which already rejects a dissent_resolutions field, so raw_policy.get(...) only ever yields []; M19b mutates the key set and the parse together.",
  "M09":"A current review cannot be signed by a revoked key (replay rejects AUTHORIZE of a revoked key and revocation retires its slots), so R6(d) already fails whenever the dissenting key is revoked.",
 }
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -64,10 +67,11 @@ def main(argv):
             return subprocess.run([sys.executable,"-B","-m","unittest","-q",*tests],cwd=root/"research/diy-ver-020d",env=env,capture_output=True,text=True,timeout=1800)
         b=run_tests(base,TESTS+["test_usage020d"]);baseline_ok=b.returncode==0
         for mid,desc,path,old,new,tests in MUTANTS:
-            src=sources[path]
-            if src.count(old)!=1:rows.append({"id":mid,"description":desc,"result":"ANCHOR_NOT_UNIQUE"});ok=False;continue
+            src=sources[path];edits=old if isinstance(old,list) else [(old,new)]
+            if any(src.count(o)!=1 for o,_ in edits):rows.append({"id":mid,"description":desc,"result":"ANCHOR_NOT_UNIQUE"});ok=False;continue
             root=Path(t)/mid;shutil.copytree(base,root)
-            (root/path).write_text(src.replace(old,new))
+            for o,n in edits:src=src.replace(o,n)
+            (root/path).write_text(src)
             p=run_tests(root,tests);killed=p.returncode!=0
             expected="SURVIVED_EQUIVALENT" if mid in EQUIVALENT else "KILLED"
             match=killed==(expected=="KILLED");ok&=match
