@@ -1,0 +1,387 @@
+{
+  "all_match_expectation": false,
+  "axis020d_sha256": "fcea2a36cf9b214d64084f15da269d9bb9bbf6a236dda828abc63e10c436e982",
+  "baseline_tests_pass": true,
+  "checkout": "1ad589d4c717641f264a2dc2488b975b97fae382",
+  "declared_equivalent": [
+    "M04",
+    "M09"
+  ],
+  "harness_sha256": "8de4194fe080f05ca4e8d577ade850d92944ea90947ea04479ca50c549233fc4",
+  "killed": 23,
+  "mutants": [
+    {
+      "description": "R1 prior-subject FAIL dropped (reintroduces N3)",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 23,
+      "failing_tests": [
+        "ERROR: test_retained_dissent_entry_schema_unchanged (test_axis020d.Original.test_retained_dissent_entry_schema_unchanged)",
+        "FAIL: test_N3_original_020d_retains (test_axis020d.Original.test_N3_original_020d_retains)",
+        "FAIL: test_dissent_on_intermediate_subject (test_axis020d.Transitions.test_dissent_on_intermediate_subject)",
+        "FAIL: test_repeated_transitions (test_axis020d.Transitions.test_repeated_transitions)",
+        "FAIL: test_revoked_auth_then_transition (test_axis020d.Transitions.test_revoked_auth_then_transition)",
+        "FAIL: test_successor_anchor (test_axis020d.Transitions.test_successor_anchor)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M01",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R8 presence check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 3,
+      "failing_tests": [
+        "ERROR: test_attacker_omits_only_the_dissent (test_axis020d.Original.test_attacker_omits_only_the_dissent)",
+        "ERROR: test_attacker_omits_prior_history (test_axis020d.Original.test_attacker_omits_prior_history)",
+        "ERROR: test_missing_same_subject_history (test_axis020d.F4.test_missing_same_subject_history)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M02",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R8 prior-subject history skipped (017e behaviour)",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 26,
+      "failing_tests": [
+        "ERROR: test_N3_original_020d_retains (test_axis020d.Original.test_N3_original_020d_retains)",
+        "ERROR: test_retained_dissent_entry_schema_unchanged (test_axis020d.Original.test_retained_dissent_entry_schema_unchanged)",
+        "ERROR: test_dissent_on_intermediate_subject (test_axis020d.Transitions.test_dissent_on_intermediate_subject)",
+        "ERROR: test_repeated_transitions (test_axis020d.Transitions.test_repeated_transitions)",
+        "ERROR: test_revoked_auth_then_transition (test_axis020d.Transitions.test_revoked_auth_then_transition)",
+        "ERROR: test_successor_anchor (test_axis020d.Transitions.test_successor_anchor)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M03",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R6(b) resolution must be on current subject",
+      "equivalence_reason": "Every CURRENT record belongs to the current subject: SET_SUBJECT retires all active slots, so a current review on another subject cannot exist.",
+      "expected": "SURVIVED_EQUIVALENT",
+      "failing_count": 0,
+      "failing_tests": [],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M04",
+      "matches": true,
+      "result": "SURVIVED"
+    },
+    {
+      "description": "R6(c) axis check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_wrong_axis (test_axis020d.Resolution.test_wrong_axis)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M05",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R6(c) PASS check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_pending_resolution (test_axis020d.Resolution.test_pending_resolution)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M06",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R6(d) credential check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 3,
+      "failing_tests": [
+        "FAIL: test_key_rotation_does_not_transfer (test_axis020d.Resolution.test_key_rotation_does_not_transfer)",
+        "FAIL: test_one_resolution_cannot_cover_two_dissents (test_axis020d.Resolution.test_one_resolution_cannot_cover_two_dissents)",
+        "FAIL: test_wrong_signer (test_axis020d.Resolution.test_wrong_signer)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M07",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R6(d) key comparison dropped (reviewer ID only)",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_key_rotation_does_not_transfer (test_axis020d.Resolution.test_key_rotation_does_not_transfer)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M08",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R6(f) revoked-key check removed",
+      "equivalence_reason": "A current review cannot be signed by a revoked key (replay rejects AUTHORIZE of a revoked key and revocation retires its slots), so R6(d) already fails whenever the dissenting key is revoked.",
+      "expected": "SURVIVED_EQUIVALENT",
+      "failing_count": 0,
+      "failing_tests": [],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M09",
+      "matches": true,
+      "result": "SURVIVED"
+    },
+    {
+      "description": "R6(e) citation check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_policy_without_citation (test_axis020d.Resolution.test_policy_without_citation)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M10",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R7 stale dissent reference check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 2,
+      "failing_tests": [
+        "ERROR: test_reference_to_current_subject_or_passing_review (test_axis020d.Resolution.test_reference_to_current_subject_or_passing_review)",
+        "ERROR: test_stale_dissent_reference (test_axis020d.Resolution.test_stale_dissent_reference)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M11",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R6(b) currentness filter removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 2,
+      "failing_tests": [
+        "FAIL: test_stale_resolution_envelope (test_axis020d.Resolution.test_stale_resolution_envelope)",
+        "FAIL: test_withdrawn_resolution (test_axis020d.Resolution.test_withdrawn_resolution)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M12",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R7 duplicate-entry check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_duplicate_entry (test_axis020d.Malformed.test_duplicate_entry)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M13",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R7 disposition vocabulary removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_disposition_vocabulary (test_axis020d.Malformed.test_disposition_vocabulary)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M14",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R7 rationale check removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_rationale_required (test_axis020d.Malformed.test_rationale_required)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M15",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R7 entry limit removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_too_many_entries (test_axis020d.Malformed.test_too_many_entries)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M16",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R9 unknown policy version accepted",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_unknown_policy_version (test_axis020d.Malformed.test_unknown_policy_version)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M17",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R9 schema-2 field not admitted",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 18,
+      "failing_tests": [
+        "ERROR: test_key_rotation_does_not_transfer (test_axis020d.Resolution.test_key_rotation_does_not_transfer)",
+        "ERROR: test_multiple_dissent_partial_and_full (test_axis020d.Resolution.test_multiple_dissent_partial_and_full)",
+        "ERROR: test_one_resolution_cannot_cover_two_dissents (test_axis020d.Resolution.test_one_resolution_cannot_cover_two_dissents)",
+        "ERROR: test_pending_resolution (test_axis020d.Resolution.test_pending_resolution)",
+        "ERROR: test_policy_without_citation (test_axis020d.Resolution.test_policy_without_citation)",
+        "ERROR: test_reference_to_current_subject_or_passing_review (test_axis020d.Resolution.test_reference_to_current_subject_or_passing_review)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M18",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R9 schema-1 admits resolutions",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 0,
+      "failing_tests": [],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M19",
+      "matches": false,
+      "result": "SURVIVED"
+    },
+    {
+      "description": "resolution applied but dissent not released",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 3,
+      "failing_tests": [
+        "FAIL: test_multiple_dissent_partial_and_full (test_axis020d.Resolution.test_multiple_dissent_partial_and_full)",
+        "FAIL: test_one_resolution_cannot_cover_two_dissents (test_axis020d.Resolution.test_one_resolution_cannot_cover_two_dissents)",
+        "FAIL: test_valid_signed_resolution (test_axis020d.Resolution.test_valid_signed_resolution)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M20",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "relation: cosmetic and successor swapped",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 5,
+      "failing_tests": [
+        "FAIL: test_N3_original_020d_retains (test_axis020d.Original.test_N3_original_020d_retains)",
+        "FAIL: test_repeated_transitions (test_axis020d.Transitions.test_repeated_transitions)",
+        "FAIL: test_successor_anchor (test_axis020d.Transitions.test_successor_anchor)",
+        "FAIL: test_successor_commit (test_axis020d.Transitions.test_successor_commit)",
+        "FAIL: test_relation (test_axis020d.Relation.test_relation)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M21",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "repository key: host case kept",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 2,
+      "failing_tests": [
+        "FAIL: test_repeated_transitions (test_axis020d.Transitions.test_repeated_transitions)",
+        "FAIL: test_repository_key (test_axis020d.Relation.test_repository_key)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M22",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "repository key: .git kept",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 4,
+      "failing_tests": [
+        "FAIL: test_N3_original_020d_retains (test_axis020d.Original.test_N3_original_020d_retains)",
+        "FAIL: test_repeated_transitions (test_axis020d.Transitions.test_repeated_transitions)",
+        "FAIL: test_relation (test_axis020d.Relation.test_relation)",
+        "FAIL: test_repository_key (test_axis020d.Relation.test_repository_key)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M23",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "R5 F4 citation requirement removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 1,
+      "failing_tests": [
+        "FAIL: test_unlinked_same_subject_pass_blocked (test_axis020d.F4.test_unlinked_same_subject_pass_blocked)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M24",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "usage exit 64 removed",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 7,
+      "failing_tests": [
+        "FAIL: test_cli (test_usage020d.Usage.test_cli)",
+        "FAIL: test_evaluator_routes_wrong_count_exit_64 (test_usage020d.Usage.test_evaluator_routes_wrong_count_exit_64) (action='axis', n=0)",
+        "FAIL: test_evaluator_routes_wrong_count_exit_64 (test_usage020d.Usage.test_evaluator_routes_wrong_count_exit_64) (action='axis', n=10)",
+        "FAIL: test_evaluator_routes_wrong_count_exit_64 (test_usage020d.Usage.test_evaluator_routes_wrong_count_exit_64) (action='axis', n=12)",
+        "FAIL: test_evaluator_routes_wrong_count_exit_64 (test_usage020d.Usage.test_evaluator_routes_wrong_count_exit_64) (action='integrated', n=0)",
+        "FAIL: test_evaluator_routes_wrong_count_exit_64 (test_usage020d.Usage.test_evaluator_routes_wrong_count_exit_64) (action='integrated', n=13)"
+      ],
+      "file": "scripts/verify.py",
+      "id": "M25",
+      "matches": true,
+      "result": "KILLED"
+    },
+    {
+      "description": "transition not recorded",
+      "equivalence_reason": null,
+      "expected": "KILLED",
+      "failing_count": 2,
+      "failing_tests": [
+        "FAIL: test_N3_original_020d_retains (test_axis020d.Original.test_N3_original_020d_retains)",
+        "FAIL: test_repeated_transitions (test_axis020d.Transitions.test_repeated_transitions)"
+      ],
+      "file": "research/diy-ver-020d/axis020d.py",
+      "id": "M26",
+      "matches": true,
+      "result": "KILLED"
+    }
+  ],
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "record": "DIY-VER-020d-MUTATION",
+  "total": 26,
+  "verify_sha256": "062ee5d213e47d4d1f957c4a26952c304651b276066ea2e18e62743561e4e810"
+}

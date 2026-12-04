@@ -1,0 +1,18 @@
+C-00-control-blocked: PASS rc=3 BLOCKED | 020c baseline BLOCKED
+N3-01-original-cosmetic-git-suffix: PASS rc=3 BLOCKED | 020c baseline RESOLVED
+N3-02-original-attacker-omits-prior-history: PASS rc=1 REJECTED | 020c baseline RESOLVED
+N3-03-successor-commit: PASS rc=3 BLOCKED | 020c baseline RESOLVED
+N3-04-uncorrelated-repository-in-stream: PASS rc=3 BLOCKED | 020c baseline RESOLVED
+N3-05-repeated-transitions: PASS rc=3 BLOCKED | 020c baseline RESOLVED
+N3-06-multiple-dissent-one-resolved: PASS rc=3 BLOCKED
+N3-07-valid-signed-resolution: PASS rc=0 RESOLVED
+N3-08-unauthorized-wrong-signer: PASS rc=3 BLOCKED
+N3-09-signature-without-policy: PASS rc=3 BLOCKED
+N3-10-key-rotation: PASS rc=3 BLOCKED
+N3-11-stale-resolution-reference: PASS rc=3 BLOCKED
+N3-12-malformed-duplicate-resolution: PASS rc=1 REJECTED
+N3-13-legitimate-new-stream: PASS rc=0 RESOLVED
+N3-I1-integrated-reverse-cosmetic: PASS rc=3 BLOCKED | 020c baseline RESOLVED
+N3-I2-integrated-reverse-attacker-omits-history: PASS rc=1 REJECTED | 020c baseline RESOLVED
+U-axis-wrong-argument-count: PASS
+U-integrated-wrong-argument-count: PASS

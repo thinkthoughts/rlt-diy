@@ -1,0 +1,83 @@
+{
+  "acceptance": "PENDING",
+  "cases": [
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "approved-pending-integrated",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "af3baae23008e01980227dba0226a990b1a24a9f564581d1fff2b57ce2023a32"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "approved-resolved-integrated",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "7e697348b828e95ce8a2f74448595a4dd510b53c37ad245b357ce916e641d2ef"
+    },
+    {
+      "actual_exit": 1,
+      "actual_status": null,
+      "case": "original-A8-integrated",
+      "expected_exit": 1,
+      "expected_status": null,
+      "passed": true,
+      "stderr_sha256": "5eee3464453fd13c00a57194e0b8d2d5736012eb3842c76710bae31ea3040c88",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "actual_exit": 1,
+      "actual_status": null,
+      "case": "original-A9-integrated",
+      "expected_exit": 1,
+      "expected_status": null,
+      "passed": true,
+      "stderr_sha256": "7ddced0a3f186e693f64edb398beb1ba80fc01f238bb6f618e0aa5b9daee1b2c",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "actual_exit": 1,
+      "actual_status": null,
+      "case": "unapproved-policy-integrated",
+      "expected_exit": 1,
+      "expected_status": null,
+      "passed": true,
+      "stderr_sha256": "0eacac4ec397b88aad26fb2a75cd96758bbe38687a22ee572970a1454cb7c182",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "actual_exit": 1,
+      "actual_status": null,
+      "case": "wrong-tree-integrated",
+      "expected_exit": 1,
+      "expected_status": null,
+      "passed": true,
+      "stderr_sha256": "d8f95ea7803d9496b55ecb5ec35843197e2f44ec5631eed946df5135770a7411",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "fabricated-runtime-disclosed-integrated",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "35abc0fde06e59789aca4e81df9fab0b6c8b3f712a946060131da188794aaeee"
+    }
+  ],
+  "checkout": "1ad589d4c717641f264a2dc2488b975b97fae382",
+  "controls": 7,
+  "evaluator": "diy-ver-017e",
+  "passed": 7,
+  "release_authority": false,
+  "schema_version": 1,
+  "status": "HISTORICAL_CHECKER_CONTROLS_MATCH",
+  "synthetic_keys": true
+}

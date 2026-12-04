@@ -1,0 +1,20 @@
+P-01-pristine-integrated: PASS rc=1 sentinel=0
+P-02-pristine-axis: PASS rc=0 sentinel=0
+N1-01-original-untracked-011a-separation: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=36
+N1-02-ignored-011a-separation: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=36
+N1-03-committed-011a-separation: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=36
+N1-04-committed-015b-separation: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=36
+N1-05-committed-010a-separation: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=36
+N1-06-committed-005-freshness: PASS rc=1 sentinel=0 | calibration rc=1 sentinel=34
+N1-07-committed-007-category: PASS rc=1 sentinel=0 | calibration rc=1 sentinel=33
+N1-08-axis-committed-pyc-017e-freshness: PASS rc=0 sentinel=0 | calibration rc=0 sentinel=35
+N1-09-axis-untracked-pyc-017e-evidence017a: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=38
+N1-10-committed-pyc-017e-separation: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=36
+S-01-modified-017e-separation: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=36
+S-02-modified-005-review: PASS rc=1 sentinel=0 | calibration rc=1 sentinel=31
+S-03-axis-modified-017e-decision: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=34
+S-04-modified-020c-runner: PASS rc=1 sentinel=0 | calibration rc=1 sentinel=0
+S-05-modified-020c-inventory: PASS rc=1 sentinel=0
+S-06-modified-020c-current: PASS rc=1 sentinel=0 | calibration rc=0 sentinel=0
+S-07-pythonpath-shadow: PASS rc=1 sentinel=0
+B-01-axis-n2-info-attributes: PASS rc=1 sentinel=0

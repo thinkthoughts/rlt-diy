@@ -1,0 +1,14 @@
+{
+  "acceptance": "PENDING",
+  "action": "provenance",
+  "boundary_commit": "f8b63c67fc369f7aa36b8d9d9dafbcdd916ac14e",
+  "boundary_record_sha256": "c3e7db38dcff8e272b3b3f6cd53da900875645c031de654b3751af60015ce7cb",
+  "boundary_tree": "790279f802ff30a95ccf98d9f49e08d50bea9c51",
+  "checkout": "1ad589d4c717641f264a2dc2488b975b97fae382",
+  "entrypoint_sha256": "062ee5d213e47d4d1f957c4a26952c304651b276066ea2e18e62743561e4e810",
+  "release_authority": false,
+  "schema_version": 1,
+  "status": "SUPPORTED_EXECUTION_MATCH",
+  "stderr_sha256": "2b0f34aeb8dcec6a4c671d273054de5e91e033609058076fc4ff3ea34d81096a",
+  "stdout_sha256": "90c39c9eb5558f728f503b2f071b81d8a185a6f25165fa14b90c2f29e9c0a84c"
+}

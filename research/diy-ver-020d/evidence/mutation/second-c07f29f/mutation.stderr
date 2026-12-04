@@ -1,0 +1,27 @@
+M01 KILLED (KILLED) R1 prior-subject FAIL dropped (reintroduces N3)
+M02 KILLED (KILLED) R8 presence check removed
+M03 KILLED (KILLED) R8 prior-subject history skipped (017e behaviour)
+M04 SURVIVED (SURVIVED_EQUIVALENT) R6(b) resolution must be on current subject
+M05 KILLED (KILLED) R6(c) axis check removed
+M06 KILLED (KILLED) R6(c) PASS check removed
+M07 KILLED (KILLED) R6(d) credential check removed
+M08 KILLED (KILLED) R6(d) key comparison dropped (reviewer ID only)
+M09 SURVIVED (SURVIVED_EQUIVALENT) R6(f) revoked-key check removed
+M10 KILLED (KILLED) R6(e) citation check removed
+M11 KILLED (KILLED) R7 stale dissent reference check removed
+M12 KILLED (KILLED) R6(b) currentness filter removed
+M13 KILLED (KILLED) R7 duplicate-entry check removed
+M14 KILLED (KILLED) R7 disposition vocabulary removed
+M15 KILLED (KILLED) R7 rationale check removed
+M16 KILLED (KILLED) R7 entry limit removed
+M17 KILLED (KILLED) R9 unknown policy version accepted
+M18 KILLED (KILLED) R9 schema-2 field not admitted
+M19 SURVIVED (SURVIVED_EQUIVALENT) R9 schema-1 admits resolutions
+M19b SURVIVED (KILLED) R9 schema-1 admits optional resolutions (key set and parse)
+M20 KILLED (KILLED) resolution applied but dissent not released
+M21 KILLED (KILLED) relation: cosmetic and successor swapped
+M22 KILLED (KILLED) repository key: host case kept
+M23 KILLED (KILLED) repository key: .git kept
+M24 KILLED (KILLED) R5 F4 citation requirement removed
+M25 KILLED (KILLED) usage exit 64 removed
+M26 KILLED (KILLED) transition not recorded

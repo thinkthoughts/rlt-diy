@@ -1,0 +1,104 @@
+# commit 1834b99f3333988df90f55fc9b61c08a28c8dd34; python 3.13.18; git 2.43.0
+test_acceptance_other_than_pending_rejected (test_current.Classify.test_acceptance_other_than_pending_rejected) ... ok
+test_duplicate_rows_and_keys (test_current.Classify.test_duplicate_rows_and_keys) ... ok
+test_exit_status_mismatch (test_current.Classify.test_exit_status_mismatch) ... ok
+test_four_decisions (test_current.Classify.test_four_decisions) ... ok
+test_fresh_checkout_must_be_materialized_commit (test_current.Classify.test_fresh_checkout_must_be_materialized_commit) ... ok
+test_human_independence_true_rejected (test_current.Classify.test_human_independence_true_rejected) ... ok
+test_nested_release_authority_rejected (test_current.Classify.test_nested_release_authority_rejected) ... ok
+test_physical_validation_claim_rejected (test_current.Classify.test_physical_validation_claim_rejected) ... ok
+test_reject_shape (test_current.Classify.test_reject_shape) ... ok
+test_release_authority_true_rejected (test_current.Classify.test_release_authority_true_rejected) ... ok
+test_scoped_pass_rejected (test_current.Classify.test_scoped_pass_rejected) ... ok
+test_violation_usage_unknown (test_current.Classify.test_violation_usage_unknown) ... ok
+test_current_pin_bytes (test_current.Entrypoint.test_current_pin_bytes) ... FAIL
+test_decision_exit_mapping (test_current.Entrypoint.test_decision_exit_mapping) ... ok
+test_plan (test_current.Entrypoint.test_plan) ... FAIL
+test_preflight_bytes_unchanged_from_020b (test_current.Entrypoint.test_preflight_bytes_unchanged_from_020b) ... ok
+test_routes_added_existing_unchanged (test_current.Entrypoint.test_routes_added_existing_unchanged) ... FAIL
+test_validate_each_decision (test_current.Entrypoint.test_validate_each_decision) ... ok
+test_validate_rejects_authority (test_current.Entrypoint.test_validate_rejects_authority) ... ok
+test_validate_rejects_decision_exit_mismatch (test_current.Entrypoint.test_validate_rejects_decision_exit_mismatch) ... ok
+test_validate_rejects_other_evaluator (test_current.Entrypoint.test_validate_rejects_other_evaluator) ... ok
+test_validate_rejects_scope (test_current.Entrypoint.test_validate_rejects_scope) ... ok
+test_observed_graph (test_current.Inventory.test_observed_graph) ... ok
+test_pins_match_git_objects (test_current.Inventory.test_pins_match_git_objects) ... ok
+test_schema_strict (test_current.Inventory.test_schema_strict) ... ok
+test_absent_platform_module_not_violation (test_current.Runner.test_absent_platform_module_not_violation) ... ok
+test_crash_is_violation_not_decision (test_current.Runner.test_crash_is_violation_not_decision) ... ok
+test_exit_codes_pass_through (test_current.Runner.test_exit_codes_pass_through) ... ok
+test_main_identity_mismatch (test_current.Runner.test_main_identity_mismatch) ... ok
+test_module_identity_mismatch_before_execution (test_current.Runner.test_module_identity_mismatch_before_execution) ... ok
+test_pycache_ignored (test_current.Runner.test_pycache_ignored) ... ok
+test_requires_isolated_flags (test_current.Runner.test_requires_isolated_flags) ... ok
+test_stdlib_name_shadow_ignored (test_current.Runner.test_stdlib_name_shadow_ignored) ... ok
+test_submodule_of_approved_never_loads (test_current.Runner.test_submodule_of_approved_never_loads) ... ok
+test_sys_path_shadow_of_approved_module_ignored (test_current.Runner.test_sys_path_shadow_of_approved_module_ignored) ... ok
+test_unapproved_module_on_sys_path_refused (test_current.Runner.test_unapproved_module_on_sys_path_refused) ... ok
+
+======================================================================
+FAIL: test_current_pin_bytes (test_current.Entrypoint.test_current_pin_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/ev4/units/research/diy-ver-020c/test_current.py", line 193, in test_current_pin_bytes
+    self.assertEqual((v.EVALUATOR,v.EVALUATOR_TREE),(INV["evaluator_commit"],INV["evaluator_tree"]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('a7f59bb5952ed9bc0df432758e4f095de19f38cf'[40 chars]515') != ('41caeb93c627b9fda8eb1660f1fe528e193961ec'[40 chars]1b9')
+
+First differing element 0:
+'a7f59bb5952ed9bc0df432758e4f095de19f38cf'
+'41caeb93c627b9fda8eb1660f1fe528e193961ec'
+
+- ('a7f59bb5952ed9bc0df432758e4f095de19f38cf',
+-  '1f3be12176b583d008ed8215bd1970600503d515')
++ ('41caeb93c627b9fda8eb1660f1fe528e193961ec',
++  'c59c7f94bb602766d7453916e737b9d2f9bc31b9')
+
+======================================================================
+FAIL: test_plan (test_current.Entrypoint.test_plan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/ev4/units/research/diy-ver-020c/test_current.py", line 196, in test_plan
+    self.assertEqual(cmd[4:9],[str(self.repo/"research/diy-ver-020c/current.py"),str(self.repo),self.pin,"integrated",str(self.out)])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['/tm[34 chars]r-020d/current.py', '/tmp/tmpqs9ppsgl/repo', '[75 chars]out'] != ['/tm[34 chars]r-020c/current.py', '/tmp/tmpqs9ppsgl/repo', '[75 chars]out']
+
+First differing element 0:
+'/tmp/tmpqs9ppsgl/repo/research/diy-ver-020d/current.py'
+'/tmp/tmpqs9ppsgl/repo/research/diy-ver-020c/current.py'
+
+- ['/tmp/tmpqs9ppsgl/repo/research/diy-ver-020d/current.py',
+?                                             ^
+
++ ['/tmp/tmpqs9ppsgl/repo/research/diy-ver-020c/current.py',
+?                                             ^
+
+   '/tmp/tmpqs9ppsgl/repo',
+   'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+   'integrated',
+   '/tmp/tmpqs9ppsgl/out']
+
+======================================================================
+FAIL: test_routes_added_existing_unchanged (test_current.Entrypoint.test_routes_added_existing_unchanged)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/ev4/units/research/diy-ver-020c/test_current.py", line 182, in test_routes_added_existing_unchanged
+    self.assertEqual(v.ROUTES["integrated"][:2],("research/diy-ver-020c/current.py",14))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('research/diy-ver-020d/current.py', 14) != ('research/diy-ver-020c/current.py', 14)
+
+First differing element 0:
+'research/diy-ver-020d/current.py'
+'research/diy-ver-020c/current.py'
+
+- ('research/diy-ver-020d/current.py', 14)
+?                       ^
+
++ ('research/diy-ver-020c/current.py', 14)
+?                       ^
+
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.493s
+
+FAILED (failures=3)

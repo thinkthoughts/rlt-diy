@@ -1,0 +1,238 @@
+{
+  "acceptance": "PENDING",
+  "adapter_sha256": "c44289c52eaa7e6d863fee39b7b7b9b0dbe2158ae738dec14e899f86f0ead2e8",
+  "checkout": "1ad589d4c717641f264a2dc2488b975b97fae382",
+  "controls": 122,
+  "human_independence_verified": false,
+  "kind": "supported_route_stage_replay",
+  "passed": 122,
+  "physical_validation_verified": false,
+  "release_authority": false,
+  "replay_files": {
+    "replay_016.py": "3c544d0cb06603a34ca8737c75b548128414536d5729cd14e5a9911f58dd9668",
+    "replay_016a.py": "d9c8f104957c00e7c83eb9d36991c53ecd3ee909d963e8dc66d0db79d3f3732f",
+    "replay_016b.py": "1aa48a24aaec8bea464d5ef59f670c0b886ce78f20536265b27913fc8f82a5ae",
+    "replay_016c.py": "169fb6dbda6aa5d4bd86d6fd28697b3499466607e9f61047fef75eca71a61129",
+    "replay_016d.py": "b755a70c5e9125278059a90278055e92257e918206e64287c3c94feb75ae74bf",
+    "replay_017.py": "3885bce42dec580a63140c03cc55466488008319cf30c966f42db9158883c65c",
+    "replay_017a.py": "1433a151a444426bd2980b46ae95690592abd8113fb121cfb60f7396f5943871",
+    "replay_017b.py": "01ac3a24b035ca37247620962546ef96e3895a7dae25a87d60759addaae46b73",
+    "replay_017d.py": "83d8cd85f26c7c179dc1646d2eb1ec887f21e75b257800f471d0359c30ce550d",
+    "replay_017e.py": "59d9aaa1d695ce54e2a9707276848a8d34f36f5439525f31584920e59ad50b98"
+  },
+  "schema_version": 1,
+  "stages": [
+    {
+      "controls": 6,
+      "controls_sha256": "16b9e5c499512c8c00f812727323fe05dc8f450f6da90e5329b02fbfb967b245",
+      "decisions": {
+        "BLOCKED": 2,
+        "PENDING": 2,
+        "RESOLVED": 2
+      },
+      "exit": 2,
+      "expected_status": "DECISION_EXIT_CONTROLS_MATCH",
+      "finding": "F3",
+      "ok": true,
+      "passed": 6,
+      "route_log_sha256": "f5a11befc189e7a2a627751ac1061f683ff32d1f2408ac438c9c50abf531a4e8",
+      "routed_calls": 6,
+      "stage": "016",
+      "status": "DECISION_EXIT_CONTROLS_MATCH",
+      "supported_executions": 6,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 16,
+      "controls_sha256": "ff7c7e201ee551c2d0e82dbd22a39c4630ad444c182c910805b20774e3363c9a",
+      "decisions": {
+        "BLOCKED": 10,
+        "REJECTED": 2,
+        "RESOLVED": 4
+      },
+      "exit": 2,
+      "expected_status": "DISSENT_CONTROLS_MATCH",
+      "finding": "F4",
+      "ok": true,
+      "passed": 16,
+      "route_log_sha256": "4884cd0d6c11f47533063c32084e07e742fef9516fbf6bfa47420ad4d0b095ba",
+      "routed_calls": 16,
+      "stage": "016a",
+      "status": "DISSENT_CONTROLS_MATCH",
+      "supported_executions": 16,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 8,
+      "controls_sha256": "b80edfde0c838869e1f7230802e9af4e98bae0052323f1f09255c79b691f5022",
+      "decisions": {
+        "PENDING": 1,
+        "REJECTED": 6,
+        "RESOLVED": 1
+      },
+      "exit": 2,
+      "expected_status": "OPERATOR_SEPARATION_CONTROLS_MATCH",
+      "finding": "F5",
+      "ok": true,
+      "passed": 8,
+      "route_log_sha256": "3832b3b888f9be01e0d9eea43b9525379efb4b2f3503511674f7c60090eb94ff",
+      "routed_calls": 8,
+      "stage": "016b",
+      "status": "OPERATOR_SEPARATION_CONTROLS_MATCH",
+      "supported_executions": 8,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 8,
+      "controls_sha256": "6ba154944eded226aebf599d77ebdc8e6d1614dfe2e289d194ce5c2622dfd93b",
+      "decisions": {
+        "PENDING": 1,
+        "REJECTED": 5,
+        "RESOLVED": 2
+      },
+      "exit": 2,
+      "expected_status": "CLAIM_CATEGORY_CONTROLS_MATCH",
+      "finding": "F6",
+      "ok": true,
+      "passed": 8,
+      "route_log_sha256": "bb113965fdd182833bfebbe93cc8715014bfc64e736a687bbbea0b2033f5ff0c",
+      "routed_calls": 8,
+      "stage": "016c",
+      "status": "CLAIM_CATEGORY_CONTROLS_MATCH",
+      "supported_executions": 8,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 18,
+      "controls_sha256": "d5e0b5a3faf53b643b1df4b1f518c9d1496045167048b6e3fc76fd34572a2349",
+      "decisions": {
+        "PENDING": 2,
+        "REJECTED": 10,
+        "RESOLVED": 4
+      },
+      "exit": 2,
+      "expected_status": "CURRENT_REFERENCE_CONTROLS_MATCH",
+      "finding": "F7",
+      "ok": true,
+      "passed": 18,
+      "route_log_sha256": "d91c4b0adb1c1c68b569be5ae7d70145d1b17d01e206866342445accae5ed833",
+      "routed_calls": 18,
+      "stage": "016d",
+      "status": "CURRENT_REFERENCE_CONTROLS_MATCH",
+      "supported_executions": 16,
+      "usage_direct": 2,
+      "usage_translations": 0
+    },
+    {
+      "controls": 7,
+      "controls_sha256": "ff1957c1fabef484d687c14bd86217e19d16bfcd74a9e42453029ed328c1b2bb",
+      "decisions": {
+        "PENDING": 2,
+        "REJECTED": 4,
+        "RESOLVED": 1
+      },
+      "exit": 2,
+      "expected_status": "HISTORICAL_CHECKER_CONTROLS_MATCH",
+      "finding": "F8",
+      "ok": true,
+      "passed": 7,
+      "route_log_sha256": "e7f5ae0791d61206004920d001b95501896b7b3cf84e7bd80369759f7198bb4b",
+      "routed_calls": 7,
+      "stage": "017",
+      "status": "HISTORICAL_CHECKER_CONTROLS_MATCH",
+      "supported_executions": 7,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 18,
+      "controls_sha256": "2f2124c6d004a83b02205e07175904f0933346252d3f84d769f85d0f9aeee5f3",
+      "decisions": {
+        "PENDING": 4,
+        "REJECTED": 12,
+        "RESOLVED": 2
+      },
+      "exit": 2,
+      "expected_status": "POLICY_EVIDENCE_CONTROLS_MATCH",
+      "finding": "F9",
+      "ok": true,
+      "passed": 18,
+      "route_log_sha256": "a920e729825df663bac82fc341e8fd2bfd2113ef7ca21fb9848717aa91931afd",
+      "routed_calls": 18,
+      "stage": "017a",
+      "status": "POLICY_EVIDENCE_CONTROLS_MATCH",
+      "supported_executions": 18,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 15,
+      "controls_sha256": "84565cff89fee7629429cc7b638ff238a68224bdec1344dbb62492e50692a1a5",
+      "decisions": {
+        "PENDING": 2,
+        "REJECTED": 13
+      },
+      "exit": 2,
+      "expected_status": "SUSTAINABILITY_GATE_CONTROLS_MATCH",
+      "finding": "F10",
+      "ok": true,
+      "passed": 15,
+      "route_log_sha256": "b1c7c73b84d56d7d7b19960cde9c1034a7c1090a874f352125ff556087117057",
+      "routed_calls": 15,
+      "stage": "017b",
+      "status": "SUSTAINABILITY_GATE_CONTROLS_MATCH",
+      "supported_executions": 15,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 14,
+      "controls_sha256": "18c38f968c5cbadefef232a98d22b0eb00f3b510829adabda70117454de4e643",
+      "decisions": {
+        "BLOCKED": 4,
+        "PENDING": 6,
+        "RESOLVED": 4
+      },
+      "exit": 2,
+      "expected_status": "VOCABULARY_CONTROLS_MATCH",
+      "finding": "F13",
+      "ok": true,
+      "passed": 14,
+      "route_log_sha256": "e22fbe6f63b965059a6353d6c16408013dcea583890a655194f63170fe0693b5",
+      "routed_calls": 14,
+      "stage": "017d",
+      "status": "VOCABULARY_CONTROLS_MATCH",
+      "supported_executions": 14,
+      "usage_direct": 0,
+      "usage_translations": 0
+    },
+    {
+      "controls": 12,
+      "controls_sha256": "418b6cb8c3816af2c1cd34bce25c007d9946e71ecafe6c0bf5bdf4458bc52066",
+      "decisions": {
+        "BLOCKED": 2,
+        "PENDING": 6,
+        "RESOLVED": 4
+      },
+      "exit": 2,
+      "expected_status": "CREDENTIAL_BOUNDARY_CONTROLS_MATCH",
+      "finding": "F14",
+      "ok": true,
+      "passed": 12,
+      "route_log_sha256": "c3b0cf33432781df5b1fc1de46450a78a01fcf92276d3a3c86f5deebd09037a8",
+      "routed_calls": 12,
+      "stage": "017e",
+      "status": "CREDENTIAL_BOUNDARY_CONTROLS_MATCH",
+      "supported_executions": 12,
+      "usage_direct": 0,
+      "usage_translations": 0
+    }
+  ],
+  "status": "SUPPORTED_ROUTE_REPLAY_MATCH",
+  "supported_executions": 120,
+  "synthetic_keys": true
+}

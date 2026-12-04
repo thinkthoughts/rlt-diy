@@ -1,0 +1,66 @@
+# commit 1834b99f3333988df90f55fc9b61c08a28c8dd34; python 3.13.18; git 2.43.0
+test_historical_evaluators_unchanged (test_axis020d.Bytes.test_historical_evaluators_unchanged) ... ok
+test_integrate020d_minimal_delta (test_axis020d.Bytes.test_integrate020d_minimal_delta) ... ok
+test_linked_clear_then_transition_stays_cleared (test_axis020d.F4.test_linked_clear_then_transition_stays_cleared) ... ok
+test_linked_same_subject_pass_clears (test_axis020d.F4.test_linked_same_subject_pass_clears) ... ok
+test_missing_same_subject_history (test_axis020d.F4.test_missing_same_subject_history) ... ok
+test_unlinked_same_subject_pass_blocked (test_axis020d.F4.test_unlinked_same_subject_pass_blocked) ... ok
+test_withdraw_revoke_keep_dissent (test_axis020d.F4.test_withdraw_revoke_keep_dissent) ... ok
+test_digest_syntax (test_axis020d.Malformed.test_digest_syntax) ... ok
+test_disposition_vocabulary (test_axis020d.Malformed.test_disposition_vocabulary) ... ok
+test_duplicate_entry (test_axis020d.Malformed.test_duplicate_entry) ... ok
+test_extra_key (test_axis020d.Malformed.test_extra_key) ... ok
+test_rationale_required (test_axis020d.Malformed.test_rationale_required) ... ok
+test_repolicy_control_still_resolves (test_axis020d.Malformed.test_repolicy_control_still_resolves) ... ok
+test_too_many_entries (test_axis020d.Malformed.test_too_many_entries) ... ok
+test_unknown_policy_version (test_axis020d.Malformed.test_unknown_policy_version) ... ok
+test_v1_with_resolutions_field_rejected (test_axis020d.Malformed.test_v1_with_resolutions_field_rejected) ... ok
+test_v2_without_resolutions_field_rejected (test_axis020d.Malformed.test_v2_without_resolutions_field_rejected) ... ok
+test_N3_original_020d_retains (test_axis020d.Original.test_N3_original_020d_retains) ... ok
+test_N3_original_frozen_017e_resolves (test_axis020d.Original.test_N3_original_frozen_017e_resolves) ... ok
+test_attacker_omits_only_the_dissent (test_axis020d.Original.test_attacker_omits_only_the_dissent) ... ok
+test_attacker_omits_prior_history (test_axis020d.Original.test_attacker_omits_prior_history) ... ok
+test_control_blocked (test_axis020d.Original.test_control_blocked) ... ok
+test_retained_dissent_entry_schema_unchanged (test_axis020d.Original.test_retained_dissent_entry_schema_unchanged) ... ok
+test_relation (test_axis020d.Relation.test_relation) ... ok
+test_repository_key (test_axis020d.Relation.test_repository_key) ... ok
+test_key_rotation_does_not_transfer (test_axis020d.Resolution.test_key_rotation_does_not_transfer) ... ok
+test_multiple_dissent_partial_and_full (test_axis020d.Resolution.test_multiple_dissent_partial_and_full) ... ok
+test_one_resolution_cannot_cover_two_dissents (test_axis020d.Resolution.test_one_resolution_cannot_cover_two_dissents) ... ok
+test_pending_resolution (test_axis020d.Resolution.test_pending_resolution) ... ok
+test_policy_without_citation (test_axis020d.Resolution.test_policy_without_citation) ... ok
+test_reference_to_current_subject_or_passing_review (test_axis020d.Resolution.test_reference_to_current_subject_or_passing_review) ... ok
+test_signature_without_policy_entry_v2 (test_axis020d.Resolution.test_signature_without_policy_entry_v2) ... ok
+test_signature_without_policy_v1 (test_axis020d.Resolution.test_signature_without_policy_v1) ... ok
+test_stale_dissent_reference (test_axis020d.Resolution.test_stale_dissent_reference) ... ok
+test_stale_resolution_envelope (test_axis020d.Resolution.test_stale_resolution_envelope) ... ok
+test_valid_signed_resolution (test_axis020d.Resolution.test_valid_signed_resolution) ... ok
+test_withdrawn_resolution (test_axis020d.Resolution.test_withdrawn_resolution) ... ok
+test_wrong_axis (test_axis020d.Resolution.test_wrong_axis) ... ok
+test_wrong_signer (test_axis020d.Resolution.test_wrong_signer) ... ok
+test_dissent_on_intermediate_subject (test_axis020d.Transitions.test_dissent_on_intermediate_subject) ... ok
+test_legitimate_new_stream (test_axis020d.Transitions.test_legitimate_new_stream) ... ok
+test_repeated_transitions (test_axis020d.Transitions.test_repeated_transitions) ... ok
+test_revoked_auth_then_transition (test_axis020d.Transitions.test_revoked_auth_then_transition) ... ok
+test_successor_anchor (test_axis020d.Transitions.test_successor_anchor) ... ok
+test_successor_commit (test_axis020d.Transitions.test_successor_commit) ... ok
+test_uncorrelated_repository_in_stream (test_axis020d.Transitions.test_uncorrelated_repository_in_stream) ... ok
+test_withdrawn_then_transition (test_axis020d.Transitions.test_withdrawn_then_transition) ... ok
+test_020b_boundary_unchanged (test_entrypoint020d.Registration.test_020b_boundary_unchanged) ... ok
+test_020c_registration_preserved_in_history (test_entrypoint020d.Registration.test_020c_registration_preserved_in_history) ... ok
+test_current_pin_bytes_and_tree (test_entrypoint020d.Registration.test_current_pin_bytes_and_tree) ... ok
+test_evaluator_pin (test_entrypoint020d.Registration.test_evaluator_pin) ... ok
+test_existing_routes_unchanged (test_entrypoint020d.Registration.test_existing_routes_unchanged) ... ok
+test_inventory_blobs (test_entrypoint020d.Registration.test_inventory_blobs) ... ok
+test_launcher_bytes_equal_020c (test_entrypoint020d.Registration.test_launcher_bytes_equal_020c) ... ok
+test_routes_use_020d_launcher (test_entrypoint020d.Registration.test_routes_use_020d_launcher) ... ok
+test_cli (test_usage020d.Usage.test_cli) ... ok
+test_correct_count_reaches_boundary (test_usage020d.Usage.test_correct_count_reaches_boundary) ... ok
+test_evaluator_routes_wrong_count_exit_64 (test_usage020d.Usage.test_evaluator_routes_wrong_count_exit_64) ... ok
+test_other_routes_unchanged (test_usage020d.Usage.test_other_routes_unchanged) ... ok
+test_plan_guard_retained (test_usage020d.Usage.test_plan_guard_retained) ... ok
+
+----------------------------------------------------------------------
+Ran 60 tests in 13.054s
+
+OK
