@@ -93,7 +93,7 @@ INTEGRATED={"N3-I1-integrated-reverse-cosmetic":(True,"BLOCKED",None,"RESOLVED")
             "N3-I2-integrated-reverse-attacker-omits-history":(False,"REJECTED","prior review evidence missing: ","RESOLVED")}
 def clone(repo,dest,commit):
     git(repo,"clone","-q","--no-local","--no-checkout",str(repo),str(dest));git(dest,"checkout","-q","--detach",commit)
-    git(dest,"fetch","-q","--no-tags",str(repo),"diy-d1-002","diy-s1-002")
+    git(dest,"fetch","-q","--no-tags",str(repo),"8c1eff6df4dcdec7007449e6b8704de12b4d9f66","5099cf7cabb073fb6fb60a2e086f78087aa366f7")
 def route(dest,commit,action,out,args):
     p=subprocess.run([sys.executable,"-I","-S","-B",str(dest/"scripts/verify.py"),str(dest),commit,action,str(out),*args],cwd=dest,env=ENV,capture_output=True,timeout=1800)
     row={"returncode":p.returncode,"stdout_sha256":sha(p.stdout),"stderr_sha256":sha(p.stderr),"stderr_last":(p.stderr.decode("utf-8","replace").strip().splitlines() or [""])[-1]}
