@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "candidate_commit": "daf72e82b73f4d293c7fa184a362db3d5859680c",
+  "predecessor_commit": "5099cf7cabb073fb6fb60a2e086f78087aa366f7",
+  "source": "operator-reported VPS transcript",
+  "results": {
+    "unit_003": {
+      "passed": 37,
+      "seconds": 0.286
+    },
+    "unit_002": {
+      "passed": 12,
+      "seconds": 0.01
+    },
+    "synthetic_gate": {
+      "exit": 2,
+      "status": "SYNTHETIC_ACCOUNTING",
+      "comparison": {
+        "energy_per_work": "STRICTLY_LOWER",
+        "emissions_per_work": "STRICTLY_LOWER"
+      },
+      "carbon_assumptions_identical": true,
+      "comparability_verified": false,
+      "digests_verified": false,
+      "physical_validation": false
+    },
+    "defect_probes": {
+      "expected_outcomes": 6,
+      "exit": 0,
+      "record_sha256": "9603093ac3465b7ac7de5714c2481b0a15688f4f098f10bda6ae52e4689deede"
+    },
+    "mutations": {
+      "killed": 20,
+      "survived": 1,
+      "survivor": "M16",
+      "equivalence": "developer-classified, independent assessment pending",
+      "combined_guard_variant": "M16b KILLED",
+      "exit": 0,
+      "record_sha256": "02ba7e16d7a15289d8390b2d36b2e26d006670bb6cab0ae26382a66487f462b3"
+    }
+  },
+  "limitations": [
+    "VPS manifest output not supplied",
+    "Raw VPS JSON bytes not inspected",
+    "Independent audit outstanding",
+    "No physical validation or authenticated source evidence",
+    "Claim-layer integration not performed"
+  ],
+  "acceptance": "PENDING",
+  "release": "HOLD",
+  "release_authority": false
+}
