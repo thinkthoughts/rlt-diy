@@ -12,8 +12,23 @@ CHILD_ENV={k:v for k,v in ENV.items() if not k.startswith("GIT_")}
 ROUTES={"regression":("research/diy-ver-015b/isolate.py",0,"ISOLATED_EXECUTION_MATCH","isolation.json"),
 "claim":("research/diy-ver-015b/isolate.py",6,"ISOLATED_EXECUTION_MATCH","isolation.json"),
 "fixture":("research/diy-ver-015b/isolate.py",5,"ISOLATED_EXECUTION_MATCH","isolation.json"),
-"provenance":("research/diy-ver-015c/provenance.py",0,"EXACT_TEST_INVENTORY_MATCH","provenance.json")}
+"provenance":("research/diy-ver-015c/provenance.py",0,"EXACT_TEST_INVENTORY_MATCH","provenance.json"),
+"integrated":("research/diy-ver-020c/current.py",14,"CURRENT_EVALUATOR_EXECUTION_MATCH","current.json"),
+"axis":("research/diy-ver-020c/current.py",11,"CURRENT_EVALUATOR_EXECUTION_MATCH","current.json")}
 DEPENDENCIES=("research/diy-ver-015b/isolate.py","research/diy-ver-015c/provenance.py","research/diy-ver-015c/driver.py","research/diy-ver-015c/inventory.json")
+# DIY-VER-020c (N1): current-evaluator launcher, runner and module inventory, pinned separately so the
+# VER-020b boundary pin above is unchanged. EVALUATOR is the frozen VER-019 candidate the inventory pins.
+CURRENT_PIN="c672e83d2141def453ee2bf10168ac13fe533cbe"
+CURRENT_TREE="3195beb955e83e06c7a71e6b9b7330b91cdc5883"
+CURRENT_DEPENDENCIES=("research/diy-ver-020c/current.py","research/diy-ver-020c/runner.py","research/diy-ver-020c/inventory.json")
+EVALUATOR="41caeb93c627b9fda8eb1660f1fe528e193961ec"
+EVALUATOR_TREE="c59c7f94bb602766d7453916e737b9d2f9bc31b9"
+EVALUATOR_ROUTES=("integrated","axis")
+EVALUATOR_PATHS={"integrated":(0,1,2,3,5,6,8,9,10,11),"axis":(0,1,3,4,6,7,8)}
+# Supported-route exit for each evaluator decision. Exit 0 is a scoped key-quorum resolution, never release.
+DECISION_EXIT={"RESOLVED":0,"PENDING":2,"BLOCKED":3,"REJECTED":1}
+EVALUATOR_EXIT={"RESOLVED":0,"PENDING":2,"BLOCKED":3,"REJECTED":1}
+FALSE_FLAGS=("release_authority","human_independence_verified","physical_validation_verified","semantic_validity_verified","operator_authenticated","historical_execution_authenticity_verified")
 def need(ok,msg):
     if not ok:raise ValueError(msg)
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -60,7 +75,7 @@ def plan(repo,pin,action,out,args):
     need(action in ROUTES,"unsupported action")
     script,count,status,record=ROUTES[action]
     need(len(args)==count,"argument count")
-    indices={"claim":(0,1,4),"fixture":(0,1,3,4)}.get(action,())
+    indices={"claim":(0,1,4),"fixture":(0,1,3,4),**EVALUATOR_PATHS}.get(action,())
     need(all(Path(args[i]).is_absolute() for i in indices),"absolute input paths required")
     need(out.is_absolute() and not out.exists() and not out.is_symlink(),"new absolute output required")
     need(repo not in (out.resolve(),*out.resolve().parents),"output inside repository")
@@ -79,12 +94,18 @@ def check_boundary(repo,pin):
         p=repo/n
         need(p.is_file() and not p.is_symlink() and all(not q.is_symlink() for q in p.parents),"nonregular boundary file")
         need(p.read_bytes()==git(repo,"show",PIN+":"+n),"boundary bytes mismatch: "+n)
+    need(git(repo,"cat-file","-t",CURRENT_PIN).strip()==b"commit","current boundary pin not commit")
+    need(git(repo,"rev-parse",CURRENT_PIN+"^{tree}").decode().strip()==CURRENT_TREE,"current boundary tree mismatch")
+    for n in CURRENT_DEPENDENCIES:
+        p=repo/n
+        need(p.is_file() and not p.is_symlink() and all(not q.is_symlink() for q in p.parents),"nonregular boundary file")
+        need(p.read_bytes()==git(repo,"show",CURRENT_PIN+":"+n),"boundary bytes mismatch: "+n)
     return fingerprint
 def validate_result(action,raw,out):
     script,count,status,record=ROUTES[action]
     rows=[json.loads(line) for line in raw.splitlines() if line.startswith(b"{")]
     need(rows and all(type(x) is dict for x in rows),"missing result")
-    expected_count=1 if action=="provenance" else 2
+    expected_count=1 if action in ("provenance",*EVALUATOR_ROUTES) else 2
     need(len(rows)==expected_count,"result inventory mismatch")
     result=rows[-1]
     need(result.get("status")==status and result.get("acceptance")=="PENDING" and result.get("release_authority") is False,"unexpected result")
@@ -93,7 +114,18 @@ def validate_result(action,raw,out):
     need(p.is_file() and not p.is_symlink(),"missing boundary record")
     digest=sha(p.read_bytes())
     need(result.get("record_sha256")==digest,"boundary record digest mismatch")
+    if action in EVALUATOR_ROUTES:validate_evaluation(action,result,p.read_bytes())
     return digest
+def validate_evaluation(action,result,raw):
+    """Decision vocabulary and authority of a current-evaluator record; never release authority."""
+    rec=json.loads(raw)
+    need(type(rec) is dict and rec.get("kind")=="current_evaluator_supported_execution","evaluation record kind")
+    d=result.get("decision")
+    need(d in DECISION_EXIT and rec.get("decision")==d,"evaluation decision mismatch")
+    need(result.get("evaluator_exit")==EVALUATOR_EXIT[d]==rec.get("evaluator_exit"),"evaluation exit mismatch")
+    need(rec.get("action")==action and rec.get("evaluator_commit")==EVALUATOR and rec.get("evaluator_tree")==EVALUATOR_TREE,"evaluation identity mismatch")
+    need(rec.get("acceptance")=="PENDING" and all(rec.get(k) is False for k in FALSE_FLAGS),"evaluation authority")
+    need(rec.get("resolution_scope")==("REQUIRED_KEY_QUORUMS_ONLY" if d=="RESOLVED" else None),"resolution scope")
 def run(repo,pin,action,out,args):
     need(sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode,"isolated invocation required")
     need(not any(k.startswith(("PYTHON","GIT_","LD_","DYLD_")) for k in os.environ),"unsafe inherited environment")
@@ -105,15 +137,23 @@ def run(repo,pin,action,out,args):
     need(check_boundary(repo,pin)==fingerprint,"repository metadata changed")
     digest=validate_result(action,p.stdout,out)
     record={"schema_version":1,"status":"SUPPORTED_EXECUTION_MATCH","action":action,"checkout":pin,"boundary_commit":PIN,"boundary_tree":TREE,"boundary_record_sha256":digest,"stdout_sha256":sha(p.stdout),"stderr_sha256":sha(p.stderr),"entrypoint_sha256":sha(Path(__file__).read_bytes()),"acceptance":"PENDING","release_authority":False}
+    extra={}
+    if action in EVALUATOR_ROUTES:
+        result=json.loads([x for x in p.stdout.splitlines() if x.startswith(b"{")][-1])
+        extra=dict(decision=result["decision"],evaluator_exit=result["evaluator_exit"])
+        record.update(extra,current_boundary_commit=CURRENT_PIN,current_boundary_tree=CURRENT_TREE,evaluator_commit=EVALUATOR,evaluator_tree=EVALUATOR_TREE,
+                      human_independence_verified=False,physical_validation_verified=False,semantic_validity_verified=False)
     raw=(json.dumps(record,sort_keys=True,indent=2)+"\n").encode()
     with (out/"entrypoint.json").open("xb") as f:f.write(raw)
-    return dict(status=record["status"],action=action,record_sha256=sha(raw),acceptance="PENDING",release_authority=False)
+    return dict(status=record["status"],action=action,record_sha256=sha(raw),acceptance="PENDING",release_authority=False,**extra)
 def main(argv):
     if len(argv)<5:
         print("usage: verify.py REPO EXPECTED_COMMIT ACTION ABSOLUTE_NEW_OUTPUT [ARGS...]",file=sys.stderr);return 64
     try:
         repo,pin,action,out,*args=argv[1:]
-        print(json.dumps(run(Path(repo).resolve(),pin,action,Path(out),args),sort_keys=True));return 2
+        r=run(Path(repo).resolve(),pin,action,Path(out),args)
+        print(json.dumps(r,sort_keys=True))
+        return DECISION_EXIT[r["decision"]] if action in EVALUATOR_ROUTES else 2
     except (ValueError,OSError,TypeError,KeyError,subprocess.SubprocessError) as e:
         print("REJECT: "+str(e),file=sys.stderr);return 1
 if __name__=="__main__":sys.exit(main(sys.argv))
