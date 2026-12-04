@@ -1,0 +1,220 @@
+{
+  "all_match_expectation": true,
+  "evidence_class": "synthetic",
+  "killed": 20,
+  "mutants": [
+    {
+      "description": "work record id uniqueness",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A01_duplicate_record_id_within_run (test_verify.DuplicatedWork.test_A01_duplicate_record_id_within_run)",
+        "FAIL: test_A02_duplicate_record_id_across_runs (test_verify.DuplicatedWork.test_A02_duplicate_record_id_across_runs)"
+      ],
+      "id": "M01",
+      "result": "KILLED"
+    },
+    {
+      "description": "work digest uniqueness",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A03_duplicate_digest_renamed_within_run (test_verify.DuplicatedWork.test_A03_duplicate_digest_renamed_within_run)",
+        "FAIL: test_A04_duplicate_digest_across_runs (test_verify.DuplicatedWork.test_A04_duplicate_digest_across_runs)"
+      ],
+      "id": "M02",
+      "result": "KILLED"
+    },
+    {
+      "description": "work unit equality",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A13_incompatible_work_unit (test_verify.Units.test_A13_incompatible_work_unit)",
+        "FAIL: test_unit_case_variant_rejected (test_verify.Units.test_unit_case_variant_rejected)"
+      ],
+      "id": "M03",
+      "result": "KILLED"
+    },
+    {
+      "description": "work inside energy window",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A05_work_after_energy_window (test_verify.Windows.test_A05_work_after_energy_window)",
+        "FAIL: test_A06_work_before_energy_window (test_verify.Windows.test_A06_work_before_energy_window)",
+        "FAIL: test_A22_R2_analogue_short_energy_long_work (test_verify.Windows.test_A22_R2_analogue_short_energy_long_work)"
+      ],
+      "id": "M04",
+      "result": "KILLED"
+    },
+    {
+      "description": "energy contiguity",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A07_energy_gap (test_verify.Windows.test_A07_energy_gap)",
+        "FAIL: test_A08_energy_overlap (test_verify.Windows.test_A08_energy_overlap)"
+      ],
+      "id": "M05",
+      "result": "KILLED"
+    },
+    {
+      "description": "resolution alignment",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A09_energy_misaligned_to_intensity_resolution (test_verify.Windows.test_A09_energy_misaligned_to_intensity_resolution)"
+      ],
+      "id": "M06",
+      "result": "KILLED"
+    },
+    {
+      "description": "evidence id uniqueness",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A10_duplicate_evidence_id_across_runs (test_verify.ReusedEnergy.test_A10_duplicate_evidence_id_across_runs)"
+      ],
+      "id": "M07",
+      "result": "KILLED"
+    },
+    {
+      "description": "energy digest uniqueness",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A11_reused_energy_digest_across_runs (test_verify.ReusedEnergy.test_A11_reused_energy_digest_across_runs)"
+      ],
+      "id": "M08",
+      "result": "KILLED"
+    },
+    {
+      "description": "cross-run meter overlap",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A12_R3_analogue_same_meter_overlapping_window (test_verify.ReusedEnergy.test_A12_R3_analogue_same_meter_overlapping_window)"
+      ],
+      "id": "M09",
+      "result": "KILLED"
+    },
+    {
+      "description": "evidence class synthetic",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A14_A15_non_synthetic_classes_rejected (test_verify.EvidenceClass.test_A14_A15_non_synthetic_classes_rejected) (cls='measured')",
+        "FAIL: test_A14_A15_non_synthetic_classes_rejected (test_verify.EvidenceClass.test_A14_A15_non_synthetic_classes_rejected) (cls='physical')",
+        "FAIL: test_A14_A15_non_synthetic_classes_rejected (test_verify.EvidenceClass.test_A14_A15_non_synthetic_classes_rejected) (cls='calibrated')",
+        "FAIL: test_A14_A15_non_synthetic_classes_rejected (test_verify.EvidenceClass.test_A14_A15_non_synthetic_classes_rejected) (cls='Synthetic')",
+        "FAIL: test_A14_A15_non_synthetic_classes_rejected (test_verify.EvidenceClass.test_A14_A15_non_synthetic_classes_rejected) (cls='synthetic ')"
+      ],
+      "id": "M10",
+      "result": "KILLED"
+    },
+    {
+      "description": "carbon region",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A17_region_mismatch (test_verify.Carbon.test_A17_region_mismatch)"
+      ],
+      "id": "M11",
+      "result": "KILLED"
+    },
+    {
+      "description": "carbon method set",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A18_unknown_method (test_verify.Carbon.test_A18_unknown_method)"
+      ],
+      "id": "M12",
+      "result": "KILLED"
+    },
+    {
+      "description": "carbon equality gate",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A19_R6_analogue_methods_differ_not_comparable (test_verify.Carbon.test_A19_R6_analogue_methods_differ_not_comparable)",
+        "FAIL: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='source')",
+        "FAIL: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='temporal_resolution_s')",
+        "FAIL: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='method')"
+      ],
+      "id": "M13",
+      "result": "KILLED"
+    },
+    {
+      "description": "carbon tuple drops source",
+      "expected": "KILLED",
+      "failing_tests": [
+        "ERROR: test_A17_region_mismatch (test_verify.Carbon.test_A17_region_mismatch)",
+        "ERROR: test_A19_R6_analogue_methods_differ_not_comparable (test_verify.Carbon.test_A19_R6_analogue_methods_differ_not_comparable)",
+        "ERROR: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='source')",
+        "ERROR: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='temporal_resolution_s')",
+        "ERROR: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='method')"
+      ],
+      "id": "M14",
+      "result": "KILLED"
+    },
+    {
+      "description": "overlap uses <=",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A12_R3_analogue_same_meter_overlapping_window (test_verify.ReusedEnergy.test_A12_R3_analogue_same_meter_overlapping_window)"
+      ],
+      "id": "M15",
+      "result": "KILLED"
+    },
+    {
+      "description": "positive work",
+      "expected": "SURVIVED_EQUIVALENT",
+      "failing_tests": [],
+      "id": "M16",
+      "result": "SURVIVED"
+    },
+    {
+      "description": "positive work, both guards",
+      "expected": "KILLED",
+      "failing_tests": [
+        "ERROR: test_positive_work (test_verify.Inputs.test_positive_work)"
+      ],
+      "id": "M16b",
+      "result": "KILLED"
+    },
+    {
+      "description": "digest form",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_A21_bad_digest_form (test_verify.ReusedEnergy.test_A21_bad_digest_form) (bad='sha256:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA')",
+        "FAIL: test_A21_bad_digest_form (test_verify.ReusedEnergy.test_A21_bad_digest_form) (bad='sha256:000000000000000000000000000000000000000000000000000000000000000')"
+      ],
+      "id": "M17",
+      "result": "KILLED"
+    },
+    {
+      "description": "utc bool",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_bool_and_float_times_rejected (test_verify.Windows.test_bool_and_float_times_rejected) (bad=True)"
+      ],
+      "id": "M18",
+      "result": "KILLED"
+    },
+    {
+      "description": "work list nonempty",
+      "expected": "KILLED",
+      "failing_tests": [
+        "FAIL: test_empty_work_and_energy_lists (test_verify.Windows.test_empty_work_and_energy_lists)"
+      ],
+      "id": "M19",
+      "result": "KILLED"
+    },
+    {
+      "description": "energy window reset across runs",
+      "expected": "KILLED",
+      "failing_tests": [
+        "ERROR: test_A19_R6_analogue_methods_differ_not_comparable (test_verify.Carbon.test_A19_R6_analogue_methods_differ_not_comparable)",
+        "ERROR: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='source')",
+        "ERROR: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='temporal_resolution_s')",
+        "ERROR: test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) (k='method')",
+        "ERROR: test_physical_labels_never_change_status (test_verify.EvidenceClass.test_physical_labels_never_change_status)"
+      ],
+      "id": "M20",
+      "result": "KILLED"
+    }
+  ],
+  "python": "3.13.18",
+  "record": "DIY-S1-003-MUTATION",
+  "total": 21,
+  "verify_py_sha256": "59945ec8780e35450c21c6b9f6800fbc0d1134ac311b013224f8e6e7b7533642"
+}

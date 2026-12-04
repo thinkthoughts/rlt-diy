@@ -1,0 +1,110 @@
+{
+  "all_match": true,
+  "cases": [
+    {
+      "category": "duplicated_work_records",
+      "classification": "DEFECT_UNREPRESENTABLE: no work records exist to deduplicate",
+      "description": "candidate work doubled to 200 as if each accepted record were counted twice",
+      "expected_verdict": "ACCEPT_PENDING",
+      "id": "R1",
+      "matches_expectation": true,
+      "observed": {
+        "comparison": {
+          "emissions_per_work": "STRICTLY_LOWER",
+          "energy_per_work": "STRICTLY_LOWER"
+        },
+        "physical_validation": false,
+        "status": "SYNTHETIC_ACCOUNTING",
+        "verdict": "ACCEPT_PENDING"
+      }
+    },
+    {
+      "category": "mismatched_measurement_intervals",
+      "classification": "DEFECT: work and energy windows unbound",
+      "description": "candidate energy window 0-60 s, work unchanged; no binding of work to an energy window",
+      "expected_verdict": "ACCEPT_PENDING",
+      "id": "R2",
+      "matches_expectation": true,
+      "observed": {
+        "comparison": {
+          "emissions_per_work": "STRICTLY_LOWER",
+          "energy_per_work": "STRICTLY_LOWER"
+        },
+        "physical_validation": false,
+        "status": "SYNTHETIC_ACCOUNTING",
+        "verdict": "ACCEPT_PENDING"
+      }
+    },
+    {
+      "category": "reused_energy_evidence",
+      "classification": "DEFECT: no evidence identity, absolute time or cross-run reuse check",
+      "description": "candidate reuses baseline meter and identical interval records",
+      "expected_verdict": "ACCEPT_PENDING",
+      "id": "R3",
+      "matches_expectation": true,
+      "observed": {
+        "comparison": {
+          "emissions_per_work": "STRICTLY_LOWER",
+          "energy_per_work": "STRICTLY_LOWER"
+        },
+        "physical_validation": false,
+        "status": "SYNTHETIC_ACCOUNTING",
+        "verdict": "ACCEPT_PENDING"
+      }
+    },
+    {
+      "category": "incompatible_work_units",
+      "classification": "NOT_REPRODUCED: strict object schema rejects the extra key; unit equality is declared, not evidenced",
+      "description": "attempt to give the candidate its own unit field",
+      "expected_verdict": "REJECT",
+      "id": "R4",
+      "matches_expectation": true,
+      "observed": {
+        "reason": "object schema",
+        "verdict": "REJECT"
+      }
+    },
+    {
+      "category": "synthetic_presented_as_physical",
+      "classification": "NOT_REPRODUCED_AT_OUTPUT: status stays SYNTHETIC_ACCOUNTING and physical_validation false; labels unrestricted",
+      "description": "physical-sounding meter and intensity labels",
+      "expected_verdict": "ACCEPT_PENDING",
+      "id": "R5",
+      "matches_expectation": true,
+      "observed": {
+        "comparison": {
+          "emissions_per_work": "STRICTLY_LOWER",
+          "energy_per_work": "STRICTLY_LOWER"
+        },
+        "physical_validation": false,
+        "status": "SYNTHETIC_ACCOUNTING",
+        "verdict": "ACCEPT_PENDING"
+      }
+    },
+    {
+      "category": "incompatible_carbon_assumptions",
+      "classification": "DEFECT: emissions compared across different intensity sources/methods",
+      "description": "candidate uses market-based zero intensity, baseline location-based; candidate energy higher",
+      "expected_verdict": "ACCEPT_PENDING",
+      "id": "R6",
+      "matches_expectation": true,
+      "observed": {
+        "comparison": {
+          "emissions_per_work": "STRICTLY_LOWER",
+          "energy_per_work": "STRICTLY_HIGHER"
+        },
+        "physical_validation": false,
+        "status": "SYNTHETIC_ACCOUNTING",
+        "verdict": "ACCEPT_PENDING"
+      }
+    }
+  ],
+  "evidence_class": "synthetic",
+  "pinned_commit": "5099cf7cabb073fb6fb60a2e086f78087aa366f7",
+  "pinned_sha256": {
+    "fixture.json": "627fae9f8760c4de80294a951979bc46ecb6d8e2318795c1239fcc13e2122d67",
+    "verify.py": "070b17980e4e9588a266840c0f507fed427c5943061d531f8889dd83e6d61c7f"
+  },
+  "python": "3.13.18",
+  "record": "DIY-S1-003-REPRO-002"
+}

@@ -1,0 +1,47 @@
+# commit 12ef65feda0222a7f2600d4a20f24e2ead84290c
+# python 3.13.18 Linux 6.18.44-fc-v1252
+test_A17_region_mismatch (test_verify.Carbon.test_A17_region_mismatch) ... ok
+test_A18_unknown_method (test_verify.Carbon.test_A18_unknown_method) ... ok
+test_A19_R6_analogue_methods_differ_not_comparable (test_verify.Carbon.test_A19_R6_analogue_methods_differ_not_comparable) ... ok
+test_any_single_assumption_difference_blocks_emissions_comparison (test_verify.Carbon.test_any_single_assumption_difference_blocks_emissions_comparison) ... ok
+test_missing_carbon_assumptions (test_verify.Carbon.test_missing_carbon_assumptions) ... ok
+test_A01_duplicate_record_id_within_run (test_verify.DuplicatedWork.test_A01_duplicate_record_id_within_run) ... ok
+test_A02_duplicate_record_id_across_runs (test_verify.DuplicatedWork.test_A02_duplicate_record_id_across_runs) ... ok
+test_A03_duplicate_digest_renamed_within_run (test_verify.DuplicatedWork.test_A03_duplicate_digest_renamed_within_run) ... ok
+test_A04_duplicate_digest_across_runs (test_verify.DuplicatedWork.test_A04_duplicate_digest_across_runs) ... ok
+test_A14_A15_non_synthetic_classes_rejected (test_verify.EvidenceClass.test_A14_A15_non_synthetic_classes_rejected) ... ok
+test_A16_missing_evidence_class (test_verify.EvidenceClass.test_A16_missing_evidence_class) ... ok
+test_A24_v1_schema_rejected (test_verify.EvidenceClass.test_A24_v1_schema_rejected) ... ok
+test_physical_labels_never_change_status (test_verify.EvidenceClass.test_physical_labels_never_change_status) ... ok
+test_distinct_runs (test_verify.Inputs.test_distinct_runs) ... ok
+test_duplicate_json_key (test_verify.Inputs.test_duplicate_json_key) ... ok
+test_nonfinite (test_verify.Inputs.test_nonfinite) ... ok
+test_positive_work (test_verify.Inputs.test_positive_work) ... ok
+test_differential_fixture_against_002 (test_verify.Preservation.test_differential_fixture_against_002) ... ok
+test_differential_random_against_002 (test_verify.Preservation.test_differential_random_against_002) ... ok
+test_gate_never_zero (test_verify.Preservation.test_gate_never_zero) ... {"acceptance": "PENDING", "baseline": {"embodied_gco2e": ["400", "500"], "emissions_per_work": ["27", "77/2"], "energy_kwh": ["9", "11"], "energy_per_work": ["9/100", "11/100"], "operational_gco2e": ["2300", "3350"], "total_gco2e": ["2700", "3850"], "work": ["100", "100"]}, "candidate": {"embodied_gco2e": ["400", "500"], "emissions_per_work": ["17", "53/2"], "energy_kwh": ["5", "7"], "energy_per_work": ["1/20", "7/100"], "operational_gco2e": ["1300", "2150"], "total_gco2e": ["1700", "2650"], "work": ["100", "100"]}, "carbon_assumptions_identical": true, "comparability_verified": false, "comparison": {"emissions_per_work": "STRICTLY_LOWER", "energy_per_work": "STRICTLY_LOWER"}, "digests_verified": false, "evidence_class": "synthetic", "physical_validation": false, "status": "SYNTHETIC_ACCOUNTING", "windows_utc": {"baseline": [1796083200, 1796090400], "candidate": [1796090400, 1796097600]}}
+usage: python3 verify.py FIXTURE
+REJECT: duplicate JSON key
+ok
+test_pinned_002_bytes_unchanged (test_verify.Preservation.test_pinned_002_bytes_unchanged) ... ok
+test_valid_matches_002_expected_values (test_verify.Preservation.test_valid_matches_002_expected_values) ... ok
+test_A10_duplicate_evidence_id_across_runs (test_verify.ReusedEnergy.test_A10_duplicate_evidence_id_across_runs) ... ok
+test_A11_reused_energy_digest_across_runs (test_verify.ReusedEnergy.test_A11_reused_energy_digest_across_runs) ... ok
+test_A12_R3_analogue_same_meter_overlapping_window (test_verify.ReusedEnergy.test_A12_R3_analogue_same_meter_overlapping_window) ... ok
+test_A20_same_meter_sequential_windows_accepted (test_verify.ReusedEnergy.test_A20_same_meter_sequential_windows_accepted) ... ok
+test_A21_bad_digest_form (test_verify.ReusedEnergy.test_A21_bad_digest_form) ... ok
+test_A13_incompatible_work_unit (test_verify.Units.test_A13_incompatible_work_unit) ... ok
+test_unit_case_variant_rejected (test_verify.Units.test_unit_case_variant_rejected) ... ok
+test_A05_work_after_energy_window (test_verify.Windows.test_A05_work_after_energy_window) ... ok
+test_A06_work_before_energy_window (test_verify.Windows.test_A06_work_before_energy_window) ... ok
+test_A07_energy_gap (test_verify.Windows.test_A07_energy_gap) ... ok
+test_A08_energy_overlap (test_verify.Windows.test_A08_energy_overlap) ... ok
+test_A09_energy_misaligned_to_intensity_resolution (test_verify.Windows.test_A09_energy_misaligned_to_intensity_resolution) ... ok
+test_A22_R2_analogue_short_energy_long_work (test_verify.Windows.test_A22_R2_analogue_short_energy_long_work) ... ok
+test_bool_and_float_times_rejected (test_verify.Windows.test_bool_and_float_times_rejected) ... ok
+test_empty_work_and_energy_lists (test_verify.Windows.test_empty_work_and_energy_lists) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.189s
+
+OK

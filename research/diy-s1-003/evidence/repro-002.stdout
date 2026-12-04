@@ -1,0 +1,6 @@
+R1 ACCEPT_PENDING {'energy_per_work': 'STRICTLY_LOWER', 'emissions_per_work': 'STRICTLY_LOWER'} | DEFECT_UNREPRESENTABLE: no work records exist to deduplicate
+R2 ACCEPT_PENDING {'energy_per_work': 'STRICTLY_LOWER', 'emissions_per_work': 'STRICTLY_LOWER'} | DEFECT: work and energy windows unbound
+R3 ACCEPT_PENDING {'energy_per_work': 'STRICTLY_LOWER', 'emissions_per_work': 'STRICTLY_LOWER'} | DEFECT: no evidence identity, absolute time or cross-run reuse check
+R4 REJECT object schema | NOT_REPRODUCED: strict object schema rejects the extra key; unit equality is declared, not evidenced
+R5 ACCEPT_PENDING {'energy_per_work': 'STRICTLY_LOWER', 'emissions_per_work': 'STRICTLY_LOWER'} | NOT_REPRODUCED_AT_OUTPUT: status stays SYNTHETIC_ACCOUNTING and physical_validation false; labels unrestricted
+R6 ACCEPT_PENDING {'energy_per_work': 'STRICTLY_HIGHER', 'emissions_per_work': 'STRICTLY_LOWER'} | DEFECT: emissions compared across different intensity sources/methods

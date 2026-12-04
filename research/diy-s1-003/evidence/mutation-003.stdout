@@ -1,0 +1,21 @@
+M01 KILLED work record id uniqueness
+M02 KILLED work digest uniqueness
+M03 KILLED work unit equality
+M04 KILLED work inside energy window
+M05 KILLED energy contiguity
+M06 KILLED resolution alignment
+M07 KILLED evidence id uniqueness
+M08 KILLED energy digest uniqueness
+M09 KILLED cross-run meter overlap
+M10 KILLED evidence class synthetic
+M11 KILLED carbon region
+M12 KILLED carbon method set
+M13 KILLED carbon equality gate
+M14 KILLED carbon tuple drops source
+M15 KILLED overlap uses <=
+M16 SURVIVED positive work
+M16b KILLED positive work, both guards
+M17 KILLED digest form
+M18 KILLED utc bool
+M19 KILLED work list nonempty
+M20 KILLED energy window reset across runs
