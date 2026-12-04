@@ -1,0 +1,156 @@
+{
+  "schema": "diy-s1-synthetic-v2",
+  "evidence_class": "synthetic",
+  "context": {
+    "workload": "synthetic-work-v1",
+    "quality": "same-accepted-criterion",
+    "functional_unit": "accepted-task",
+    "boundary": "synthetic-wall",
+    "region": "synthetic-region",
+    "period": "synthetic-period"
+  },
+  "baseline": {
+    "id": "base",
+    "hardware": "machine-a",
+    "software": "v1",
+    "embodied_source": "synthetic-inventory-a",
+    "embodied_gco2e": [
+      "400",
+      "500"
+    ],
+    "carbon_assumptions": {
+      "method": "location_based_average",
+      "source": "synthetic-grid",
+      "region": "synthetic-region",
+      "temporal_resolution_s": 3600
+    },
+    "work_records": [
+      {
+        "record_id": "base-work-0",
+        "unit": "accepted-task",
+        "digest": "sha256:2c6255d743dc217400c9113aa3c0760a9a30591e9a7fd2d70a72a1a11e8729a7",
+        "start_utc_s": 1796083200,
+        "end_utc_s": 1796086800,
+        "accepted": [
+          "60",
+          "60"
+        ]
+      },
+      {
+        "record_id": "base-work-1",
+        "unit": "accepted-task",
+        "digest": "sha256:2aed19171a5201a6accdd1c0f0a62d182d13a2b3a3c79fd4130d65f1042f6ffc",
+        "start_utc_s": 1796086800,
+        "end_utc_s": 1796090400,
+        "accepted": [
+          "40",
+          "40"
+        ]
+      }
+    ],
+    "energy_records": [
+      {
+        "evidence_id": "base-energy-0",
+        "meter": "synthetic-meter-a",
+        "digest": "sha256:5ad25e664192ce5035658397198e1b9ec6ce215a6680a0c60a8babb014c54012",
+        "start_utc_s": 1796083200,
+        "end_utc_s": 1796086800,
+        "energy_kwh": [
+          "4",
+          "5"
+        ],
+        "intensity_gco2e_per_kwh": [
+          "200",
+          "250"
+        ]
+      },
+      {
+        "evidence_id": "base-energy-1",
+        "meter": "synthetic-meter-a",
+        "digest": "sha256:4be1a3c4d07aadf5c181980419cd5178f0543c9af56fb91d6fdd29553189f0a6",
+        "start_utc_s": 1796086800,
+        "end_utc_s": 1796090400,
+        "energy_kwh": [
+          "5",
+          "6"
+        ],
+        "intensity_gco2e_per_kwh": [
+          "300",
+          "350"
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "id": "candidate",
+    "hardware": "machine-b",
+    "software": "v2",
+    "embodied_source": "synthetic-inventory-b",
+    "embodied_gco2e": [
+      "400",
+      "500"
+    ],
+    "carbon_assumptions": {
+      "method": "location_based_average",
+      "source": "synthetic-grid",
+      "region": "synthetic-region",
+      "temporal_resolution_s": 3600
+    },
+    "work_records": [
+      {
+        "record_id": "candidate-work-0",
+        "unit": "accepted-task",
+        "digest": "sha256:cfff7e2957ebf7fc14e07942392a50c6fce6ce06438d72b9e1dc1fc2e7660cb4",
+        "start_utc_s": 1796090400,
+        "end_utc_s": 1796094000,
+        "accepted": [
+          "50",
+          "50"
+        ]
+      },
+      {
+        "record_id": "candidate-work-1",
+        "unit": "accepted-task",
+        "digest": "sha256:ab12fe50f1a7be477dd8ed79d5b0bc024fda36bffdaf88c2726d083baa9b7c1e",
+        "start_utc_s": 1796094000,
+        "end_utc_s": 1796097600,
+        "accepted": [
+          "50",
+          "50"
+        ]
+      }
+    ],
+    "energy_records": [
+      {
+        "evidence_id": "candidate-energy-0",
+        "meter": "synthetic-meter-b",
+        "digest": "sha256:6d93f028ab931cb248fa7934b5510bdcce41eb72916d16a1602815de6244d428",
+        "start_utc_s": 1796090400,
+        "end_utc_s": 1796094000,
+        "energy_kwh": [
+          "2",
+          "3"
+        ],
+        "intensity_gco2e_per_kwh": [
+          "200",
+          "250"
+        ]
+      },
+      {
+        "evidence_id": "candidate-energy-1",
+        "meter": "synthetic-meter-b",
+        "digest": "sha256:c602c803bfb9356fddaa5103309837da6ebdbde2ad1f34be444e6b42f7bee458",
+        "start_utc_s": 1796094000,
+        "end_utc_s": 1796097600,
+        "energy_kwh": [
+          "3",
+          "4"
+        ],
+        "intensity_gco2e_per_kwh": [
+          "300",
+          "350"
+        ]
+      }
+    ]
+  }
+}
