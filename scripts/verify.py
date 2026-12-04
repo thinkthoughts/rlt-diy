@@ -155,6 +155,11 @@ def main(argv):
         print("usage: verify.py REPO EXPECTED_COMMIT ACTION ABSOLUTE_NEW_OUTPUT [ARGS...]",file=sys.stderr);return 64
     try:
         repo,pin,action,out,*args=argv[1:]
+        # DIY-VER-020d: an incorrect argument count on an evaluator route is a usage error (64), reported
+        # before any boundary work, matching the evaluators' own usage contract. Other routes are unchanged.
+        if action in EVALUATOR_ROUTES and len(args)!=ROUTES[action][1]:
+            print("usage: verify.py REPO EXPECTED_COMMIT "+action+" ABSOLUTE_NEW_OUTPUT followed by "+str(ROUTES[action][1])+" evaluator arguments (got "+str(len(args))+")",file=sys.stderr)
+            return 64
         r=run(Path(repo).resolve(),pin,action,Path(out),args)
         print(json.dumps(r,sort_keys=True))
         return DECISION_EXIT[r["decision"]] if action in EVALUATOR_ROUTES else 2
