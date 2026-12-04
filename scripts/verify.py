@@ -13,16 +13,20 @@ ROUTES={"regression":("research/diy-ver-015b/isolate.py",0,"ISOLATED_EXECUTION_M
 "claim":("research/diy-ver-015b/isolate.py",6,"ISOLATED_EXECUTION_MATCH","isolation.json"),
 "fixture":("research/diy-ver-015b/isolate.py",5,"ISOLATED_EXECUTION_MATCH","isolation.json"),
 "provenance":("research/diy-ver-015c/provenance.py",0,"EXACT_TEST_INVENTORY_MATCH","provenance.json"),
-"integrated":("research/diy-ver-020c/current.py",14,"CURRENT_EVALUATOR_EXECUTION_MATCH","current.json"),
-"axis":("research/diy-ver-020c/current.py",11,"CURRENT_EVALUATOR_EXECUTION_MATCH","current.json")}
+"integrated":("research/diy-ver-020d/current.py",14,"CURRENT_EVALUATOR_EXECUTION_MATCH","current.json"),
+"axis":("research/diy-ver-020d/current.py",11,"CURRENT_EVALUATOR_EXECUTION_MATCH","current.json")}
 DEPENDENCIES=("research/diy-ver-015b/isolate.py","research/diy-ver-015c/provenance.py","research/diy-ver-015c/driver.py","research/diy-ver-015c/inventory.json")
 # DIY-VER-020c (N1): current-evaluator launcher, runner and module inventory, pinned separately so the
-# VER-020b boundary pin above is unchanged. EVALUATOR is the frozen VER-019 candidate the inventory pins.
-CURRENT_PIN="c672e83d2141def453ee2bf10168ac13fe533cbe"
-CURRENT_TREE="3195beb955e83e06c7a71e6b9b7330b91cdc5883"
-CURRENT_DEPENDENCIES=("research/diy-ver-020c/current.py","research/diy-ver-020c/runner.py","research/diy-ver-020c/inventory.json")
-EVALUATOR="41caeb93c627b9fda8eb1660f1fe528e193961ec"
-EVALUATOR_TREE="c59c7f94bb602766d7453916e737b9d2f9bc31b9"
+# VER-020b boundary pin above is unchanged.
+# DIY-VER-020d (N3): registered successor pins. The launcher/runner bytes equal VER-020c's; the 020d
+# inventory pins the successor evaluator commit (axis020d, integrate020d). VER-020c's own pins were
+# c672e83d2141def453ee2bf10168ac13fe533cbe (tree 3195beb955e83e06c7a71e6b9b7330b91cdc5883) with evaluator
+# 41caeb93c627b9fda8eb1660f1fe528e193961ec (tree c59c7f94bb602766d7453916e737b9d2f9bc31b9); both unchanged.
+CURRENT_PIN="1aa2991e81623eb4b81a2c7f26a0700491de519f"
+CURRENT_TREE="5f8f44613003587628438aebf78dbb60bb93ea28"
+CURRENT_DEPENDENCIES=("research/diy-ver-020d/current.py","research/diy-ver-020d/runner.py","research/diy-ver-020d/inventory.json")
+EVALUATOR="a7f59bb5952ed9bc0df432758e4f095de19f38cf"
+EVALUATOR_TREE="1f3be12176b583d008ed8215bd1970600503d515"
 EVALUATOR_ROUTES=("integrated","axis")
 EVALUATOR_PATHS={"integrated":(0,1,2,3,5,6,8,9,10,11),"axis":(0,1,3,4,6,7,8)}
 # Supported-route exit for each evaluator decision. Exit 0 is a scoped key-quorum resolution, never release.
