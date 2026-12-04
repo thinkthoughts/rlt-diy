@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "baseline": "59b2d9c07fe6df8f0bae14d42594f0966e12b6fb",
+      "case": "control-pristine",
+      "fresh_execution_checkout": null,
+      "full_status": "",
+      "historical_checker_identity_verified": null,
+      "operator_credential_separation_verified": null,
+      "returncode": 1,
+      "review_status": null,
+      "sentinel_executions": 0,
+      "status": null,
+      "stderr": "REJECT: operator key absent from author keys",
+      "stderr_sha256": "623a1a49beed70fa21984060a18c86f8465309be8fb72fcc618167df5952a472",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tracked_status_seen_by_claim017b": ""
+    },
+    {
+      "baseline": "59b2d9c07fe6df8f0bae14d42594f0966e12b6fb",
+      "case": "shadowed-untracked-011a-separation",
+      "fresh_execution_checkout": {
+        "commit": "59b2d9c07fe6df8f0bae14d42594f0966e12b6fb",
+        "tree": "ec871761d07d965857d81dbb41ea9d24c32ac2f8"
+      },
+      "full_status": "?? research/diy-ver-011a/separation.py\n",
+      "historical_checker_identity_verified": true,
+      "operator_credential_separation_verified": true,
+      "returncode": 0,
+      "review_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "sentinel_executions": 1,
+      "status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+      "stderr": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "099e7edd180cef46994a1d893375ef27df32451789f1b52b4c2471e19853a27f",
+      "tracked_status_seen_by_claim017b": ""
+    }
+  ],
+  "n1_reproduced": true,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "record": "DIY-VER-020c-N1-BASELINE-REPRODUCTION",
+  "tool_sha256": "54d0913bbbb545a91aefcfa4a6021d102415caf789e2e5811fa30559d4dc20a7"
+}

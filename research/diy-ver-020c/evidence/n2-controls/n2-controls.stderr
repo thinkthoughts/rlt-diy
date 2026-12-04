@@ -1,0 +1,37 @@
+N2-01-original-info-attributes-clean-filter: PASS (baseline rc=2, sentinel=917)
+N2-02-clean-filter-untracked-gitattributes: PASS (baseline rc=1, sentinel=917)
+N2-03-process-filter: PASS (baseline rc=1, sentinel=1)
+N2-04-config-include: PASS (baseline rc=1, sentinel=917)
+N2-05-config-includeif: PASS (baseline rc=1, sentinel=917)
+N2-06-config-worktree-extension: PASS (baseline rc=1, sentinel=917)
+N2-07-gitfile-redirection: PASS (baseline rc=2, sentinel=917)
+N2-08-core-worktree: PASS (baseline rc=1, sentinel=0)
+N2-09-commondir: PASS (baseline rc=1, sentinel=0)
+N2-10-alternates: PASS (baseline rc=2, sentinel=0)
+N2-11-grafts: PASS (baseline rc=2, sentinel=0)
+N2-12-shallow: PASS (baseline rc=2, sentinel=0)
+N2-13-config-symlink: PASS (baseline rc=2, sentinel=0)
+N2-14-index-gitlink: PASS (baseline rc=1, sentinel=0)
+N2-15-fsmonitor-config: PASS (baseline rc=2, sentinel=0)
+N2-16-hookspath-config: PASS (baseline rc=2, sentinel=0)
+N2-17-partial-clone-promisor: PASS (baseline rc=2, sentinel=0)
+N2-18-inert-attributes-but-checkstat: PASS (baseline rc=2, sentinel=0)
+F1 C01-no-isolation: PASS
+F1 C02-pythonpath: PASS
+F1 C03-git-env: PASS
+F1 C04-wrong-pin: PASS
+F1 C05-symbolic-pin: PASS
+F1 C06-unsupported: PASS
+F1 C07-claim-arity: PASS
+F1 C08-fixture-arity: PASS
+F1 C09-relative-input: PASS
+F1 C10-relative-output: PASS
+F1 C11-existing-output: PASS
+F1 C12-inside-output: PASS
+F1 C13-dangling-output: PASS
+F1 C14-untracked: PASS
+F1 C15-ignored: PASS
+F1 C16-skip-worktree: PASS
+F1 C17-dirty-dependency: PASS
+F1 C18-committed-dependency: PASS
+F1 C19-other-checkout: PASS

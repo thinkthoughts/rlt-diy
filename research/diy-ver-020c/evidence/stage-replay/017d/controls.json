@@ -1,0 +1,153 @@
+{
+  "acceptance": "PENDING",
+  "cases": [
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "no-reviews-axis",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "6c711367169098c93cdd33723ca0238e7324c539d9f2474cde3233aade9d1bce"
+    },
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "no-reviews-integrated",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "5477e10e95658f39dfcd18a981b96646d7735ef39800eaf61a18492e112bffc0"
+    },
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "pending-axis",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "6b19f2ff715085b5a28116a576e93320ebc95a0f5bb26362a210e5ecf2a82177"
+    },
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "pending-integrated",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "0e13b114e932bd03a944ba1d808c0676f9d24b68908ad96de5c28cdbae5d370f"
+    },
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "partial-pass-axis",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d70f270b4150b086a68c9e5337df97dd40be9bb0bb512be3dce3b8ccd6296533"
+    },
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "partial-pass-integrated",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "db8d1881c577c14e1c62c39d43885d9ef3db07b19a182bf4690438799e0df493"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "resolved-axis",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "77f0870877d392a6ee74575eff98ee7bbdb0b083aa4d3f90e846dc59ff5fd94f"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "resolved-integrated",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ba65ab11ebbd89194e2f9cd15901423b13a9880389e0d316b304036863877b59"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "reported-fail-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "6776accc8f9b698dc48375001853378ed9b9832f3108a3232ab937bf35375b4e"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "reported-fail-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "04c8d08dc110a871d4ac48332acb5ebab1c3eefff19e674f4b730c221ae9dde9"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "retained-fail-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "43834ab294f81408acf59f574d1a518c5cfe69922e960fa9d7857a2f8d3961a1"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "retained-fail-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "1518a597911e0545464116f9ee330cde2993f4883dfb618eeca253fd0480990a"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "inapplicable-axis",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "1fbfbfec5ad225bebb7fe8921d094afbae4bc9437a7ad3445c93c030f30f8af6"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "inapplicable-integrated",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f754cdcf9692b7d6aef61350c174e7aeff6e2a39d1a960840495870bcad5e7d7"
+    }
+  ],
+  "checkout": "f47ea3fc4b8cc5f40de2e1694b61b3b50973b95f",
+  "controls": 14,
+  "evaluator": "diy-ver-017e",
+  "passed": 14,
+  "release_authority": false,
+  "schema_version": 1,
+  "status": "VOCABULARY_CONTROLS_MATCH",
+  "synthetic_keys": true
+}

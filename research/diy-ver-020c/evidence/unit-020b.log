@@ -1,0 +1,37 @@
+# commit f47ea3fc4b8cc5f40de2e1694b61b3b50973b95f; python 3.13.18; git 2.43.0
+test_alternates (test_preflight.Preflight.test_alternates) ... ok
+test_attr_nosystem (test_preflight.Preflight.test_attr_nosystem) ... ok
+test_autocrlf (test_preflight.Preflight.test_autocrlf) ... ok
+test_bare (test_preflight.Preflight.test_bare) ... ok
+test_check_stat (test_preflight.Preflight.test_check_stat) ... ok
+test_clean_filter_config (test_preflight.Preflight.test_clean_filter_config) ... ok
+test_clean_repository (test_preflight.Preflight.test_clean_repository) ... ok
+test_clone_shape_accepted (test_preflight.Preflight.test_clone_shape_accepted) ... ok
+test_commondir (test_preflight.Preflight.test_commondir) ... ok
+test_config_symlink (test_preflight.Preflight.test_config_symlink) ... ok
+test_config_worktree (test_preflight.Preflight.test_config_worktree) ... ok
+test_core_worktree (test_preflight.Preflight.test_core_worktree) ... ok
+test_extensions (test_preflight.Preflight.test_extensions) ... ok
+test_fingerprint_change (test_preflight.Preflight.test_fingerprint_change) ... ok
+test_format_version (test_preflight.Preflight.test_format_version) ... ok
+test_fsmonitor (test_preflight.Preflight.test_fsmonitor) ... ok
+test_git_symlink (test_preflight.Preflight.test_git_symlink) ... ok
+test_gitfile_redirection (test_preflight.Preflight.test_gitfile_redirection) ... ok
+test_gitlink (test_preflight.Preflight.test_gitlink) ... ok
+test_grafts (test_preflight.Preflight.test_grafts) ... ok
+test_hooks_path (test_preflight.Preflight.test_hooks_path) ... ok
+test_include (test_preflight.Preflight.test_include) ... ok
+test_include_if (test_preflight.Preflight.test_include_if) ... ok
+test_info_symlink (test_preflight.Preflight.test_info_symlink) ... ok
+test_missing_git (test_preflight.Preflight.test_missing_git) ... ok
+test_modules (test_preflight.Preflight.test_modules) ... ok
+test_n2_info_attributes (test_preflight.Preflight.test_n2_info_attributes) ... ok
+test_process_filter (test_preflight.Preflight.test_process_filter) ... ok
+test_promisor (test_preflight.Preflight.test_promisor) ... ok
+test_shallow (test_preflight.Preflight.test_shallow) ... ok
+test_textconv (test_preflight.Preflight.test_textconv) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.684s
+
+OK

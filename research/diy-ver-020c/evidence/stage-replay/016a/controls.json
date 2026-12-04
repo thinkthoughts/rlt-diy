@@ -1,0 +1,173 @@
+{
+  "acceptance": "PENDING",
+  "cases": [
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "current-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "412c9afa3bec9b61fc4ac79b08180a97c268d8f3340e715ca84257c5e1cccdd9"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "current-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "61d8d5a7d6c2258ff3e23393404cf0817e0fcd43fc17741e7046e4d7c6656073"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "withdraw-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "61c2688e826a34e079a97f3f1fa92f826709334083b41ff2d1f5cd94211076cf"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "withdraw-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "1b9628cc856caec7896f3eef870d953b130b7085cb02b57fdd2e653a525fe4c6"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "revoke-auth-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "9f603f57d636482b4fb8dfb7a2398ded5356312af9f2b8a2ad32fba40ed6bad8"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "revoke-auth-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "5c6014719e30aedbaad35d775d8458ff58755115f6510f971c0bdbea6cac3e12"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "revoke-key-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "740aaa592cc28c1b33c7862b533da16db616a55ef9b7fa55a733df2140d9ad02"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "revoke-key-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "85bb393df264497d532d6ebd4772d62c638fcbada81ee3861c59ef520933494a"
+    },
+    {
+      "actual_exit": 1,
+      "actual_status": null,
+      "case": "missing-history-axis",
+      "expected_exit": 1,
+      "expected_status": null,
+      "passed": true,
+      "stderr_sha256": "a0b9007428933e4de7803e2a66974f1717d3f029687ab5455dec285089fc8efc",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "actual_exit": 1,
+      "actual_status": null,
+      "case": "missing-history-integrated",
+      "expected_exit": 1,
+      "expected_status": null,
+      "passed": true,
+      "stderr_sha256": "a0b9007428933e4de7803e2a66974f1717d3f029687ab5455dec285089fc8efc",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "linked-pass-axis",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d37e397a470b5473e969d2e81ab9a553a785464e15b756a25975332478219dcb"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "linked-pass-integrated",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "048c42761ffadc6e35f912e354c70fb1cad9a647e3a21439a99da3bee74c49b2"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "unlinked-pass-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "974838a320c01aa17c2336dd3b792717288693c033453affa02b56bf12819b8b"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "unlinked-pass-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "9c7cbceb0c8b2097cc5b9beee232dc4abee65d5c504448f434d5d8f8625917b8"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "no-dissent-axis",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "fe18759a09de9741761d5f76e61c88f6082f3d1f92558c4b585e6a55baf45104"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "no-dissent-integrated",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "6200a0cf15bef98d91570fc22db67ee4dd40ffac866d905f08ec9c61da40ce79"
+    }
+  ],
+  "checkout": "f47ea3fc4b8cc5f40de2e1694b61b3b50973b95f",
+  "controls": 16,
+  "evaluator": "diy-ver-017e",
+  "passed": 16,
+  "release_authority": false,
+  "schema_version": 1,
+  "status": "DISSENT_CONTROLS_MATCH",
+  "synthetic_keys": true
+}

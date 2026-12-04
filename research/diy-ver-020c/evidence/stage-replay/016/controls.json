@@ -1,0 +1,73 @@
+{
+  "acceptance": "PENDING",
+  "cases": [
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "pending-axis",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "7ca60c8193d026b4c6191124ad80d6d9ee9b3b3b8f69b7dc07ca03ad187b6114"
+    },
+    {
+      "actual_exit": 2,
+      "actual_status": "PENDING_REQUIRED_QUORUMS",
+      "case": "pending-integrated",
+      "expected_exit": 2,
+      "expected_status": "PENDING_REQUIRED_QUORUMS",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "9246798bf5d0bdd1cc6f33fcc2565afc225d35c64748fef622b8aa36ba31e8bb"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "blocked-axis",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "88052ac9ed35f3096bac3f70f0c4414c65c28361366922fb17988f1a65eb2065"
+    },
+    {
+      "actual_exit": 3,
+      "actual_status": "BLOCKED_REPORTED_FAILURE",
+      "case": "blocked-integrated",
+      "expected_exit": 3,
+      "expected_status": "BLOCKED_REPORTED_FAILURE",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "8e6bd1caabe45be92ad4501296df666e30752e653fc13b67b84833c45c53605e"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "resolved-axis",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "2abaf40d6097b05ee905b1b78359fcfdff9d0732373f459ca0e829a5043640c9"
+    },
+    {
+      "actual_exit": 0,
+      "actual_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "case": "resolved-integrated",
+      "expected_exit": 0,
+      "expected_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "passed": true,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "1acbf241878b05f8a32b1a4b314645b0f97d8b73bbb17807f4613f6bc3a61ccb"
+    }
+  ],
+  "checkout": "f47ea3fc4b8cc5f40de2e1694b61b3b50973b95f",
+  "controls": 6,
+  "evaluator": "diy-ver-017e",
+  "passed": 6,
+  "release_authority": false,
+  "schema_version": 1,
+  "status": "DECISION_EXIT_CONTROLS_MATCH",
+  "synthetic_keys": true
+}

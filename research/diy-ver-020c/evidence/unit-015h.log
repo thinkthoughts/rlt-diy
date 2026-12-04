@@ -1,0 +1,23 @@
+# commit f47ea3fc4b8cc5f40de2e1694b61b3b50973b95f; python 3.13.18; git 2.43.0
+test_actual_child_environment (test_entrypoint.Checks.test_actual_child_environment) ... ok
+test_arity (test_entrypoint.Checks.test_arity) ... ok
+test_authority (test_entrypoint.Checks.test_authority) ... ok
+test_child_environment (test_entrypoint.Checks.test_child_environment) ... ok
+test_claim (test_entrypoint.Checks.test_claim) ... ok
+test_digest (test_entrypoint.Checks.test_digest) ... ok
+test_duplicate (test_entrypoint.Checks.test_duplicate) ... ok
+test_existing (test_entrypoint.Checks.test_existing) ... ok
+test_fixture (test_entrypoint.Checks.test_fixture) ... ok
+test_git_environment_retained (test_entrypoint.Checks.test_git_environment_retained) ... ok
+test_inside (test_entrypoint.Checks.test_inside) ... ok
+test_pin (test_entrypoint.Checks.test_pin) ... ok
+test_provenance (test_entrypoint.Checks.test_provenance) ... ok
+test_regression (test_entrypoint.Checks.test_regression) ... ok
+test_relative (test_entrypoint.Checks.test_relative) ... ok
+test_result (test_entrypoint.Checks.test_result) ... ok
+test_unknown (test_entrypoint.Checks.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.060s
+
+OK

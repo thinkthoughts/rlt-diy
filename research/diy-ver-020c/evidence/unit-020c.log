@@ -1,0 +1,42 @@
+# commit f47ea3fc4b8cc5f40de2e1694b61b3b50973b95f; python 3.13.18; git 2.43.0
+test_acceptance_other_than_pending_rejected (test_current.Classify.test_acceptance_other_than_pending_rejected) ... ok
+test_duplicate_rows_and_keys (test_current.Classify.test_duplicate_rows_and_keys) ... ok
+test_exit_status_mismatch (test_current.Classify.test_exit_status_mismatch) ... ok
+test_four_decisions (test_current.Classify.test_four_decisions) ... ok
+test_fresh_checkout_must_be_materialized_commit (test_current.Classify.test_fresh_checkout_must_be_materialized_commit) ... ok
+test_human_independence_true_rejected (test_current.Classify.test_human_independence_true_rejected) ... ok
+test_nested_release_authority_rejected (test_current.Classify.test_nested_release_authority_rejected) ... ok
+test_physical_validation_claim_rejected (test_current.Classify.test_physical_validation_claim_rejected) ... ok
+test_reject_shape (test_current.Classify.test_reject_shape) ... ok
+test_release_authority_true_rejected (test_current.Classify.test_release_authority_true_rejected) ... ok
+test_scoped_pass_rejected (test_current.Classify.test_scoped_pass_rejected) ... ok
+test_violation_usage_unknown (test_current.Classify.test_violation_usage_unknown) ... ok
+test_current_pin_bytes (test_current.Entrypoint.test_current_pin_bytes) ... ok
+test_decision_exit_mapping (test_current.Entrypoint.test_decision_exit_mapping) ... ok
+test_plan (test_current.Entrypoint.test_plan) ... ok
+test_preflight_bytes_unchanged_from_020b (test_current.Entrypoint.test_preflight_bytes_unchanged_from_020b) ... ok
+test_routes_added_existing_unchanged (test_current.Entrypoint.test_routes_added_existing_unchanged) ... ok
+test_validate_each_decision (test_current.Entrypoint.test_validate_each_decision) ... ok
+test_validate_rejects_authority (test_current.Entrypoint.test_validate_rejects_authority) ... ok
+test_validate_rejects_decision_exit_mismatch (test_current.Entrypoint.test_validate_rejects_decision_exit_mismatch) ... ok
+test_validate_rejects_other_evaluator (test_current.Entrypoint.test_validate_rejects_other_evaluator) ... ok
+test_validate_rejects_scope (test_current.Entrypoint.test_validate_rejects_scope) ... ok
+test_observed_graph (test_current.Inventory.test_observed_graph) ... ok
+test_pins_match_git_objects (test_current.Inventory.test_pins_match_git_objects) ... ok
+test_schema_strict (test_current.Inventory.test_schema_strict) ... ok
+test_absent_platform_module_not_violation (test_current.Runner.test_absent_platform_module_not_violation) ... ok
+test_crash_is_violation_not_decision (test_current.Runner.test_crash_is_violation_not_decision) ... ok
+test_exit_codes_pass_through (test_current.Runner.test_exit_codes_pass_through) ... ok
+test_main_identity_mismatch (test_current.Runner.test_main_identity_mismatch) ... ok
+test_module_identity_mismatch_before_execution (test_current.Runner.test_module_identity_mismatch_before_execution) ... ok
+test_pycache_ignored (test_current.Runner.test_pycache_ignored) ... ok
+test_requires_isolated_flags (test_current.Runner.test_requires_isolated_flags) ... ok
+test_stdlib_name_shadow_ignored (test_current.Runner.test_stdlib_name_shadow_ignored) ... ok
+test_submodule_of_approved_never_loads (test_current.Runner.test_submodule_of_approved_never_loads) ... ok
+test_sys_path_shadow_of_approved_module_ignored (test_current.Runner.test_sys_path_shadow_of_approved_module_ignored) ... ok
+test_unapproved_module_on_sys_path_refused (test_current.Runner.test_unapproved_module_on_sys_path_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.706s
+
+OK
