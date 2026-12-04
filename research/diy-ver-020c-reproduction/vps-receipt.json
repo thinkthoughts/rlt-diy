@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "candidate_commit": "7d152f77555c182225867ef5f1faa154c3585601",
+  "execution_checkout": "f47ea3fc4b8cc5f40de2e1694b61b3b50973b95f",
+  "implementation_commit": "aaf8439cccca509db9384189966ead816a1fa42c",
+  "implementation_tree": "e9071d7d6357cffa7d3978cb287c8421ce5e5be1",
+  "source": "operator-reported VPS transcripts",
+  "environment": {
+    "python": "3.10.12",
+    "git": "2.34.1",
+    "interpreter": "/usr/bin/python3"
+  },
+  "results": {
+    "unit_tests": {
+      "ver020c": 36,
+      "ver020b": 31,
+      "ver015h": 17
+    },
+    "registrations": {
+      "d1": "a7870ab48d7e5864c101e0e765a23dd2e15cd16b184e9aa2f40ab685ce30a348",
+      "s1": "90890d99475f57880582b1b7a89a01edbf16ed89fef8a5a52dce5d531f8f4973"
+    },
+    "claim_exits": {
+      "d1": 2,
+      "s1": 2
+    },
+    "s1_claim_record_sha256": "cb715a08c17df97e06a167ead7d126c9509501f770a9d669250a3f4172f12d97",
+    "n1": {
+      "controls": 20,
+      "passed": 20,
+      "calibrated": 20,
+      "status": "N1_BOUNDARY_CONTROLS_MATCH",
+      "record_sha256": "6d3584cb418e5c2447189bdbc7ba68c007b2bb2d05e2d1b83b3d3c823235e6d9",
+      "harness_sha256": "044acd9c8fe5383232f8b16783b4cf17d84a20129355e383a8d6becb14760b8d"
+    },
+    "n2": {
+      "passed": 18,
+      "calibrated": 18,
+      "f1_passed": 19,
+      "exit": 2,
+      "record_sha256": "6d99664a90cdd97b1b33fbed1f9573e46daa068bf158d067cdc51c8cd119f6fc"
+    },
+    "replay": {
+      "passed": 122,
+      "supported_executions": 120,
+      "usage_translations": 2,
+      "resolved": 24,
+      "pending": 26,
+      "blocked": 18,
+      "rejected": 52,
+      "exit": 2,
+      "record_sha256": "f4c61599248e92ed74d4e70fe2e360cd8b2dd06e9b2b03eca092f82b4b337c45"
+    },
+    "regression": {
+      "passed": 262,
+      "suites": 18,
+      "exit": 2,
+      "record_sha256": "de184d48a444e2ce8246284f14717636d9e1075d7bf66ba92fd47082a503b6da"
+    },
+    "provenance": {
+      "exact_ids": 262,
+      "suites": 18,
+      "exit": 2,
+      "record_sha256": "6737c5c0567826a1975c93c5724def5eb75d42bddc4f9cb208d7490185667eeb"
+    }
+  },
+  "limitations": [
+    "Raw VPS records not independently inspected",
+    "N1 exit not separately pasted; record reports match",
+    "D1 claim exit only supplied",
+    "Two adapter usage translations",
+    "Inventory coverage observed, not proven complete",
+    "Evaluator subprocesses outside module inventory checks",
+    "N3 and N4 open",
+    "Independent audit outstanding",
+    "S1-003 not integrated"
+  ],
+  "acceptance": "PENDING",
+  "release": "HOLD",
+  "release_authority": false,
+  "operator_authenticated": false
+}
