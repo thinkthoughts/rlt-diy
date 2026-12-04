@@ -1,0 +1,89 @@
+{
+  "baseline": "7d152f77555c182225867ef5f1faa154c3585601",
+  "cases": [
+    {
+      "case": "direct-axis-control",
+      "decision": null,
+      "retained_dissent": [
+        {
+          "axis": "software_execution",
+          "envelope_sha256": "dbfb675dace4fa9f8b377ec6b0d5c63b72049c0dc9ccf740d6df631b458153b2",
+          "review_id": "fail-a",
+          "state": "CURRENT"
+        }
+      ],
+      "returncode": 3,
+      "status": "BLOCKED_REPORTED_FAILURE",
+      "stderr_last": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "edde68722683c6e5f877ee8a267988376785729275bf4b0bad53e3235737e2ae"
+    },
+    {
+      "case": "direct-axis-cosmetic-git-suffix",
+      "decision": null,
+      "fail_envelope": "99b2f70218807ed2383e993946e43437a2e1587719cfba0947112065ec0f330d",
+      "retained_dissent": [],
+      "returncode": 0,
+      "status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "stderr_last": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "b365514ed4009ab7bc90e63f5bcf956828c1bb9646fc60f44241c876fc0e31e6"
+    },
+    {
+      "case": "route020c-axis-control-free-cosmetic",
+      "decision": "RESOLVED",
+      "evaluator_commit": "41caeb93c627b9fda8eb1660f1fe528e193961ec",
+      "evaluator_stdout_retained_dissent": [],
+      "retained_dissent": null,
+      "returncode": 0,
+      "status": "SUPPORTED_EXECUTION_MATCH",
+      "stderr_last": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "74cf7535a4dfab9f9b2e6af138095031e5b90027fa134191fc2f86606d4482e8"
+    },
+    {
+      "case": "route020c-axis-control",
+      "decision": "BLOCKED",
+      "retained_dissent": null,
+      "returncode": 3,
+      "status": "SUPPORTED_EXECUTION_MATCH",
+      "stderr_last": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ae293b09854fbc388f16b98c61dd317647ba40493872fce66bdb80751eafb017"
+    },
+    {
+      "case": "route020c-integrated-reverse-cosmetic",
+      "decision": "RESOLVED",
+      "evaluator_retained_dissent": [],
+      "evaluator_status": "INTEGRATED_RESEARCH_REPRODUCTION_MATCH",
+      "fail_envelope": "9c7b3db5ad4b5ea2760aa0b2b145f4aa4a5257d9c768caf0368ad20b0cebb78e",
+      "operator_credential_separation_verified": true,
+      "retained_dissent": null,
+      "returncode": 0,
+      "review_status": "REQUIRED_KEY_QUORUMS_RESOLVED",
+      "status": "SUPPORTED_EXECUTION_MATCH",
+      "stderr_last": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "4febe16b152b956d910f186a799e1326475e46b9cb9e1dbd9173169406b6f0d8"
+    },
+    {
+      "case": "route020c-integrated-reverse-with-prior-history",
+      "decision": "REJECTED",
+      "retained_dissent": null,
+      "returncode": 1,
+      "status": "SUPPORTED_EXECUTION_MATCH",
+      "stderr_last": "",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f2f9c8bafc2e4810cef4ad50a6239f3a66559930dca65b23c6ffa7b826a68287"
+    }
+  ],
+  "checkout_clean": true,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "reachable": {
+    "direct_axis": true,
+    "supported_axis_020c": true,
+    "supported_integrated_020c_reverse": true
+  },
+  "record": "DIY-VER-020d-N3-BASELINE",
+  "tool_sha256": "62bea1d390b451434a6a885cda7ee20d23a2f89786ba5346c4472151c274af93"
+}
