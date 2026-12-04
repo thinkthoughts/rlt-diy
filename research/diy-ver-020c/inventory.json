@@ -1,0 +1,158 @@
+{
+  "derivation": "Observed import graph of the 017e evaluators at 59b2d9c (identical blobs at the evaluator commit); top-level module names, no packages.",
+  "evaluator_commit": "41caeb93c627b9fda8eb1660f1fe528e193961ec",
+  "evaluator_tree": "c59c7f94bb602766d7453916e737b9d2f9bc31b9",
+  "fetch_pins": [
+    "14541fdc1377c31982d96d7f226a101b1fa25ba9",
+    "41caeb93c627b9fda8eb1660f1fe528e193961ec",
+    "5099cf7cabb073fb6fb60a2e086f78087aa366f7",
+    "87c66477c51d3e33adee74c03ebace8bb2a136ff",
+    "8c1eff6df4dcdec7007449e6b8704de12b4d9f66",
+    "fb8910a334b1d4ef7da0202683def9a5f93e8ad3"
+  ],
+  "kind": "current_evaluator_module_inventory",
+  "modules": {
+    "axis017e": {
+      "blob": "8cb3107caccefd3eb16b04e0d9226377b8161091",
+      "path": "research/diy-ver-017e/axis017e.py",
+      "sha256": "fb83ca27ee2a0cd7bf4e7ed51ede6f0ce25e78e4776a23f68f0cecadd6f41b63"
+    },
+    "axis_review": {
+      "blob": "8035c8d978f3801477411aff082d1d0c31dbb5e8",
+      "path": "research/diy-ver-011a/axis_review.py",
+      "sha256": "77aac1d97151281d3fcf50ae5133cf564c78a674b8b456b77cf451e23aef896c"
+    },
+    "category": {
+      "blob": "009e40b8bfdf694268a54a71aac9bab95cb78313",
+      "path": "research/diy-ver-017e/category.py",
+      "sha256": "b6b2001876ea7dad0bd342d16932e96e4fb0b19aae9bbaba3f373857daf9b25e"
+    },
+    "claim": {
+      "blob": "9276c13636fb8e19e7fb98d125715f1c08299d89",
+      "path": "research/diy-ver-011b/claim.py",
+      "sha256": "c8b7af3463c3ccd3e173d590be466742e38378b2f32fbc1a027d49cf3dee409a"
+    },
+    "claim017b": {
+      "blob": "f3346ae8e5e21a220ece499863c398d3d6adcf88",
+      "path": "research/diy-ver-017e/claim017b.py",
+      "sha256": "2b25b4d48d4bc55c860d11b58d73a1078b2212288a32b1c9fd220769cd6ee430"
+    },
+    "decision": {
+      "blob": "a246dc2131617304b76d922482c40e67141aa83d",
+      "path": "research/diy-ver-017e/decision.py",
+      "sha256": "3f871ab77362beae4ae5b29b06f6ea60013b3a5b72bf39bf5175e15eae5e5716"
+    },
+    "evidence017a": {
+      "blob": "354bb97e95ec0bdef8ba6addcbb16099f77adc17",
+      "path": "research/diy-ver-017e/evidence017a.py",
+      "sha256": "9a7be66ac4411caefcc6d19d9414a9488079bfa6a99a8fd0df1e84a7e8dc584a"
+    },
+    "freshness": {
+      "blob": "955b04fe1bbd815e2e454da56958654bee4498de",
+      "path": "research/diy-ver-017e/freshness.py",
+      "sha256": "ae143b0317b6c411c1422adc5eeeb0d5806d59c5a7f37a3ea2f61d66f870f97e"
+    },
+    "independence017e": {
+      "blob": "ece596e6d73b305c9797e99ba300fa784e9c5978",
+      "path": "research/diy-ver-017e/independence017e.py",
+      "sha256": "21a9bf2aae11a1e2756237e607c6e5e3f9271f635574cb58f4ab5edd2c612762"
+    },
+    "integrate017e": {
+      "blob": "08cf45e2b1a75dbe3945c350d98a258f5d57652f",
+      "path": "research/diy-ver-017e/integrate017e.py",
+      "sha256": "9488fc510cbead873e2695a425a59ab7d0dd9d5055fd6643caa4587ed2faa8cc"
+    },
+    "isolate": {
+      "blob": "f5034a129a5e8b5c2b3e9363ccd88bb3593b0f16",
+      "path": "research/diy-ver-015b/isolate.py",
+      "sha256": "e0e6fe215da5313c402d6b0a0753fa35bdea9c2358655e4fa29c8d1b36997b53"
+    },
+    "lifecycle": {
+      "blob": "a728563caef05405bd12ee07a9ad44d0a744fc5a",
+      "path": "research/diy-ver-007/lifecycle.py",
+      "sha256": "f337cc95b7664033bb85db95749ff1e643dfb165ebc52f7eddd67cde8bc7ec3e"
+    },
+    "offline": {
+      "blob": "2afaf0d39634855671e0e73be784381796165c17",
+      "path": "research/diy-ver-004/offline.py",
+      "sha256": "b40cfd11dc4db49339e5c1f40b44a14391ec5fd91854cb61e0f5db1bdefbb189"
+    },
+    "package": {
+      "blob": "5c97242b32b15956be4073fed06f7d8f6be99e8f",
+      "path": "research/diy-ver-003/package.py",
+      "sha256": "5c92f9f800b185120b8c6a813718817d3807fcf7eca1c1ba2bcaadf7e39148ed"
+    },
+    "profile_check": {
+      "blob": "9c8fa14905d108720a30d1b16ea9ce78ab2b4fa3",
+      "path": "research/diy-ver-010c/profile_check.py",
+      "sha256": "0b590812927ee3e73785b6ddca09f31c1eda76d115407450aef2e10584e09c49"
+    },
+    "provenance017": {
+      "blob": "8a8ca52b88ac37db2e523e3416850508f6a95ef9",
+      "path": "research/diy-ver-017e/provenance017.py",
+      "sha256": "f961a8e7b45148675a46c5b8f586ffee960f7eaad5d4c96e7b99ed7b0aec57fc"
+    },
+    "reproduce": {
+      "blob": "15e0f25a524cfb34235667a3c37a3855eed7e288",
+      "path": "research/diy-ver-010a/reproduce.py",
+      "sha256": "2ed3248e9a5145205eebfab041a79f7c85c23ed52433a7e58a674af5c7251880"
+    },
+    "review": {
+      "blob": "65bc9fe023e6563c9ca2810aa0c2fa64b196a7e6",
+      "path": "research/diy-ver-005/review.py",
+      "sha256": "f57c8c95ed1c332cc73a20ef96c30b07ec9d5323895ce029786ff419141513bc"
+    },
+    "separation": {
+      "blob": "72c70552ae3f7cf7ed9ca66d52f230443e3a185e",
+      "path": "research/diy-ver-017e/separation.py",
+      "sha256": "db74b6d99e602729c0d501bcf760347e1eb86644819df8bfaab408f92d07e180"
+    },
+    "vocabulary017d": {
+      "blob": "76002c1b1cceb6b25911d78fa212db03bcea034b",
+      "path": "research/diy-ver-017e/vocabulary017d.py",
+      "sha256": "c7627cd9a1f4f1b2409354f675d397740596291c00d723d79e026ce6448033ac"
+    }
+  },
+  "routes": {
+    "axis": {
+      "arguments": 11,
+      "main": "axis017e",
+      "modules": [
+        "decision",
+        "evidence017a",
+        "freshness",
+        "independence017e",
+        "lifecycle",
+        "profile_check",
+        "review",
+        "vocabulary017d"
+      ]
+    },
+    "integrated": {
+      "arguments": 14,
+      "main": "integrate017e",
+      "modules": [
+        "axis017e",
+        "axis_review",
+        "category",
+        "claim",
+        "claim017b",
+        "decision",
+        "evidence017a",
+        "freshness",
+        "independence017e",
+        "isolate",
+        "lifecycle",
+        "offline",
+        "package",
+        "profile_check",
+        "provenance017",
+        "reproduce",
+        "review",
+        "separation",
+        "vocabulary017d"
+      ]
+    }
+  },
+  "schema_version": 1
+}
