@@ -33,6 +33,7 @@ class Stream:
         self.work=Path(work);self.work.mkdir(parents=True)
         self.rv=self.work/"reviews";self.rv.mkdir()
         self.kd=Path(keys or tempfile.mkdtemp(prefix="n3keys-"));self.own_keys=keys is None
+        self.kd.mkdir(parents=True,exist_ok=True)
         self.stream=stream_id;self.events=[];self.keys={};self.env={};self.signer={}
         self.cur=None;self.subjects=[];self.auth_info={}
         self.evidence={a:[sha(review.canonical({"axis":a,"n3":True}))] for a in AXES}
