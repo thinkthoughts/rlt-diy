@@ -160,6 +160,13 @@ class Resolution(Base):
         r=run(A20,s.finish(FINAL3,policy_version=2,resolutions=[self.entry(s.fail_env,e),self.entry(f2,e)]))
         self.blocked(r,1);self.assertEqual(r["dissent_resolutions_ineffective"][0]["reason"],"resolution not signed by dissenting credential")
 
+def repolicy(a,mutate):
+    """Rewrite the axis policy and re-anchor both its argument digest and the trusted reference,
+    so the evaluator reaches the policy checks instead of failing the reference binding."""
+    p=Path(a[1]);x=json.loads(p.read_text());mutate(x);raw=S.W(p,x);a[2]=S.sha(raw)
+    r=Path(a[8]);ref=json.loads(r.read_text());ref["axis_policy_sha256"]=S.sha(raw);a[9]=S.sha(S.W(r,ref))
+    return a
+
 class Malformed(Base):
     def resolvable(self):
         s=self.stream();S.transition(s,GIT);s.auth("b2","rev-2","k2");return s,self.resolution(s)
@@ -179,13 +186,20 @@ class Malformed(Base):
         s,e=self.resolvable();x=dict(self.entry(s.fail_env,e),signer="policy-owner")
         with self.assertRaises(ValueError):run(A20,s.finish(FINAL3,policy_version=2,resolutions=[x]))
     def test_v1_with_resolutions_field_rejected(self):
+        # A valid resolution entry inside a schema-1 policy must be rejected by the schema-1 key set (R9),
+        # not applied and not rejected for an unrelated reason.
         s,e=self.resolvable();a=s.finish(FINAL3,policy_version=2,resolutions=[self.entry(s.fail_env,e)])
-        p=Path(a[1]);x=json.loads(p.read_text());x["schema_version"]=1;raw=S.W(p,x)
-        a[2]=S.sha(raw)
-        with self.assertRaises(ValueError):run(A20,a)
+        self.rejects(repolicy(a,lambda x:x.__setitem__("schema_version",1)),"schema mismatch")
+    def test_v2_without_resolutions_field_rejected(self):
+        s,e=self.resolvable();a=s.finish(FINAL3,policy_version=2,resolutions=[])
+        self.rejects(repolicy(a,lambda x:x.pop("dissent_resolutions")),"schema mismatch")
+    def test_repolicy_control_still_resolves(self):
+        # Control for the helper: re-anchoring alone leaves a valid schema-2 resolution effective.
+        s,e=self.resolvable();a=s.finish(FINAL3,policy_version=2,resolutions=[self.entry(s.fail_env,e)])
+        self.resolved(run(A20,repolicy(a,lambda x:None)))
     def test_unknown_policy_version(self):
-        s,e=self.resolvable();a=s.finish(FINAL3);p=Path(a[1]);x=json.loads(p.read_text());x["schema_version"]=3;a[2]=S.sha(S.W(p,x))
-        self.rejects(a,"policy version or old anchor")
+        s,e=self.resolvable();a=s.finish(FINAL3)
+        self.rejects(repolicy(a,lambda x:x.__setitem__("schema_version",3)),"policy version or old anchor")
     def test_too_many_entries(self):
         s,e=self.resolvable()
         self.rejects(s.finish(FINAL3,policy_version=2,resolutions=[self.entry("%064x"%i,e) for i in range(101)]),"dissent resolution syntax")
