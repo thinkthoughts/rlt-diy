@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conflicts — AI Development and Verification | immunesystem.now</title>
+<meta name="description" content="Five physical and local RLT reading points for examining conflicts in recursive AI development: authorization, attribution, reproducibility, formal verification and physical evidence.">
+<link rel="canonical" href="https://immunesystem.now/conflicts/">
+<link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/feed.css">
+<script src="/feed-theme.js"></script>
+<script src="/mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<style>
+/* Page-specific layout only; typography, colors, header, controls and theme use the homepage CSS. */
+.conflicts .conflict-hero{padding-bottom:47px}
+.conflicts .conflict-hero h1{font-size:clamp(2.4rem,5vw,4.2rem);font-weight:450;line-height:1.12;letter-spacing:-.052em}
+.conflicts .conflict-hero .subtitle{max-width:890px}
+.conflicts .conflict-hero .lead{max-width:920px}
+.conflicts .checkpoints{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin:22px 0}
+.conflicts .checkpoint{border:1px solid var(--line);border-radius:14px;padding:18px 15px;background:var(--paper)}
+.conflicts .checkpoint .ordinal{display:block;color:var(--gold);font-size:.76rem;letter-spacing:.1em;font-weight:760}
+.conflicts .checkpoint h3{font-size:1.04rem;line-height:1.3;margin:10px 0}
+.conflicts .checkpoint p{font-size:.89rem;color:var(--muted);margin:0}
+.conflicts .math{background:var(--paper2);border:1px solid var(--line);border-radius:12px;padding:24px 12px;overflow-x:auto;margin:18px 0}
+.conflicts .math-caption{color:var(--muted);font-size:.92rem;margin:0 0 20px}
+.conflicts .table-wrap{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:5px 14px;overflow-x:auto}
+.conflicts .audit-table{width:100%;border-collapse:collapse}
+.conflicts .audit-table th,.conflicts .audit-table td{padding:13px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.conflicts .audit-table tr:last-child td{border-bottom:0}
+.conflicts .audit-table th{color:var(--muted);font-size:.77rem;letter-spacing:.08em;text-transform:uppercase}
+.conflicts .meta{color:var(--muted);font-size:.86rem;margin-top:19px}
+.conflicts .links{margin:17px 0}
+@media(max-width:970px){.conflicts .checkpoints{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.conflicts .checkpoints{grid-template-columns:1fr}.conflicts .audit-table th,.conflicts .audit-table td{padding:11px 6px;font-size:.87rem}}
+</style>
+</head>
+<body class="conflicts">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container header-inner">
+<nav class="nav" aria-label="Main navigation">
+<a href="/">Home</a><a href="/#pilots">Pilots</a><a href="https://rlt-fro.now/diy/">Research</a>
+<a href="/foundations/">Foundations</a><a href="/methodology/">Methodology</a><a href="/about/">About</a>
+<a href="https://rlt-fro.now/">RLT-FRO</a><button type="button" class="theme-toggle" id="theme-toggle">◐ Theme</button>
+</nav><a class="brand" href="/">immunesystem<span>.now</span></a>
+</div></header>
+<main id="main" class="container">
+<section class="hero feed-hero conflict-hero">
+<span class="eyebrow">AI development · Human accountability · RLT reading points</span>
+<h1>Conflicts.</h1>
+<p class="subtitle">Recursive AI development creates conflicts among capability, authorization, evidence and responsibility.</p>
+<p class="lead">This research pilot investigates the proposal to prohibit autonomous recursive self-improvement while allowing specified, authorized and verifiable research. It distinguishes AI-assisted changes from systems that autonomously train, modify, evaluate or deploy successor systems.</p>
+<div class="actions"><a class="btn primary" href="#questions">Four conflicts</a><a class="btn" href="#mathematics">Mathematical specification</a><a class="btn" href="#reading-points">Five reading points</a></div>
+<p class="meta">December 5, 2026 · Proposed verification protocol · No autonomous self-improving system evaluated here</p>
+</section>
+<section class="section" id="questions">
+<span class="eyebrow">Reading point · Identify the question</span>
+<h2>What conflicts need checking?</h2>
+<div class="grid">
+<article class="card"><span class="tag">Capability / authorization</span><h3>Who permits the change?</h3><p>Generating a new model, patch or training run is distinct from authorizing its execution or deployment. A system may be technically capable of actions for which it has no human approval.</p></article>
+<article class="card"><span class="tag">Speed / verification</span><h3>What was actually tested?</h3><p>Automated iteration can exceed the pace of review. Passing a test suite is narrower than demonstrating reproducibility, security and acceptable consequences of a capability-increasing change.</p></article>
+<article class="card"><span class="tag">Federation / attribution</span><h3>Whose contribution and decision?</h3><p>People, models and agents may contribute parts of a system. The record must distinguish the origins of proposed changes, evidence reviews and final authorization.</p></article>
+<article class="card"><span class="tag">Theory / observation</span><h3>What happened physically and locally?</h3><p>Formal proofs can establish relationships under assumptions; simulations test models. Physical outcomes and harms require local evidence, source identity, measurement and uncertainty.</p></article>
+</div>
+<p class="note"><strong>Scope distinction:</strong> A ban on all AI-assisted development is different from restricting autonomous, capability-increasing recursive improvement. Each proposal requires an exact definition of the prohibited action and a way to test compliance.</p>
+</section>
+<section class="section" id="mathematics">
+<span class="eyebrow">MathJax · Proposed policy predicates</span>
+<h2>Generation is not permission.</h2>
+<p>Let \(c\) denote a proposed change, and \(s\) and \(s'\) denote the original and successor systems. The following are proposed verification or policy requirements, not completed mathematical safety theorems.</p>
+<div class="math">\[\operatorname{Generated}(c)\not\Rightarrow\operatorname{Authorized}(c)\]</div>
+<p class="math-caption">The ability to generate a change does not grant permission to execute or deploy it.</p>
+<div class="math">\[\operatorname{Deploy}(s\to s')\Rightarrow\operatorname{Authorized}(s')\land\operatorname{Reviewed}(s')\land\operatorname{EvidenceQualified}(s')\]</div>
+<p class="math-caption">A proposed release gate records authorization, review and evidence qualification. Meeting these predicates alone would not guarantee general safety.</p>
+<div class="math">\[\operatorname{Approved}(s')\not\equiv\operatorname{ProvedSafe}(s')\]</div>
+<p class="math-caption">Approval is a decision made by an accountable authority. A formal proof establishes only a precisely specified property relative to its assumptions.</p>
+<p class="note"><strong>Open definition:</strong> “Recursive improvement” could mean any self-authored change, a model modifying its own training process, or a sequence of capability-increasing successor generations. Those are different predicates requiring different observations.</p>
+</section>
+<section class="section" id="reading-points">
+<span class="eyebrow">Physical · Local · Proposed five-check interpretation</span>
+<h2>Five RLT reading points</h2>
+<p class="section-intro">RLT's existing published architecture has four correspondence layers. These five local checks make the physical starting situation explicit alongside those layers; they are a proposed operational expansion, not five previously established kernel rules.</p>
+<div class="checkpoints">
+<article class="checkpoint"><span class="ordinal">01 / LOCAL</span><h3>Physical situation</h3><p>Identify the people, actual systems and particular event being discussed.</p></article>
+<article class="checkpoint"><span class="ordinal">02 / SOURCE</span><h3>Written expression</h3><p>Preserve the claim's wording, attribution, date, revision and scope.</p></article>
+<article class="checkpoint"><span class="ordinal">03 / MEANING</span><h3>Convention</h3><p>Register definitions, assumptions, permissions and intended interpretation.</p></article>
+<article class="checkpoint"><span class="ordinal">04 / CHECK</span><h3>Checked relationship</h3><p>Replay relevant formal derivations and software tests under recorded dependencies.</p></article>
+<article class="checkpoint"><span class="ordinal">05 / EVIDENCE</span><h3>Physical correspondence</h3><p>Compare the claimed outcome with local observations, measurements and uncertainty.</p></article>
+</div>
+</section>
+<section class="section" id="gates">
+<span class="eyebrow">Proposed specification · Auditable implementation</span>
+<h2>Minimum records before accepting a change</h2>
+<div class="table-wrap"><table class="audit-table">
+<thead><tr><th>Gate</th><th>Required evidence</th><th>Example defect</th></tr></thead><tbody>
+<tr><td><strong>Identity</strong></td><td>Pinned model, code, configuration and successor revisions.</td><td>Candidate replaced after review.</td></tr>
+<tr><td><strong>Authorization</strong></td><td>Named approving authority, permissions, scope and timestamp.</td><td>An automated test result treated as deployment approval.</td></tr>
+<tr><td><strong>Attribution</strong></td><td>Recorded origin of code, models, training assets, contributors and reviewer decisions.</td><td>Hidden dependency or missing human approver.</td></tr>
+<tr><td><strong>Reproduction</strong></td><td>Toolchains, evaluation inputs, result hashes, negative controls and replay procedure.</td><td>A performance claim that cannot be reproduced.</td></tr>
+<tr><td><strong>Capability and risk</strong></td><td>Measured changes, abuse tests, remaining uncertainty and release limits.</td><td>One benchmark interpreted as proof of general safety.</td></tr>
+<tr><td><strong>Local evidence</strong></td><td>Observed real-world effects, provenance, uncertainty and scope wherever physical claims are made.</td><td>Simulation described as physical measurement.</td></tr>
+</tbody></table></div>
+<p class="small">All gates above are proposed; this page reports no verified autonomous recursive improvement and no deployed enforcement mechanism.</p>
+</section>
+<section class="section" id="status">
+<span class="eyebrow">Research status · Related pilots</span>
+<h2>Open specification, explicit limits</h2>
+<p>This page proposes distinctions and testable acceptance criteria. It does not establish a general proof of AI safety, a rate of autonomous improvement, or an evaluation of a particular deployed AI system.</p>
+<div class="links">
+<a href="https://rlt-fro.now/RLT-FED-001/">Federated Verifiable Utility →</a>
+<a href="https://rlt-fro.now/RLT-LEAN-001/">Lean proof checking →</a>
+<a href="https://rlt-fro.now/rlt/#method">RLT's four-layer architecture →</a>
+<a href="/methodology/">Immunesystem methodology →</a>
+</div>
+</section>
+</main>
+<footer class="footer"><div class="container footer-inner"><span>Leading specifications verify trailing generalizations.</span><div class="links"><a href="/">immunesystem.now</a><a href="https://rlt-fro.now/">RLT-FRO</a></div></div></footer>
+</body></html>
